@@ -133,6 +133,8 @@ def find_fermi_level(
     if not res.converged:
         raise ValueError("Root finding for Fermi level did not converge")
 
+    # print("Fermi Level:", Ef)
+
     if plot:
         _plot_fermi_level_determination(params, Ef, out_dir)
 

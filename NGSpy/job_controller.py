@@ -7,7 +7,9 @@ from main_fast import main
 
 NUM_PROCESSES = 2
 
-base_dir = "outputs/main_sweep"
+# base_dir = "outputs/main_sweep"
+# base_dir = "outputs/pulse_afm"
+base_dir = "outputs/minus_2.6_volt"
 if not os.path.exists(base_dir):
     os.makedirs(base_dir)
 
@@ -29,10 +31,12 @@ NGSPY_JSON_ARGS = {
     "silent": True,
 }
 
-V_tip_list = ["0:8:0.2", "-8:0:0.5"]
-tip_radius_list = [2.0 * i + 24.0 for i in range(19)]  # 24.0 to 60.0 n
+# V_tip_list = ["0:8:0.2", "-8:0:0.5"]
+V_tip_list = ["-2.6:-0.2:0.4"]
+# tip_radius_list = [2.0 * i + 24.0 for i in range(19)]  # 24.0 to 60.0 n
 tip_height_list = [0.5 * i + 3.0 for i in range(31)]  # 3.0 to 18.0 nm
-
+tip_radius_list = [40]
+# tip_height_list = [4.25]
 
 args_list = []
 for tip_radius in tip_radius_list:
