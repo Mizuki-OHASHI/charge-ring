@@ -83,7 +83,9 @@ class PhysicalParameters:
         self.Nd_c = self.Nd * self.Ed_ratio_c_to_h / total_ratio
         self.n0 = (self.Nd + np.sqrt(self.Nd**2 + 4 * self.ni**2)) / 2
         self.p0 = self.ni**2 / self.n0
-        self.Nc = 2 * (2 * np.pi * self.m_de * const.k * self.T / (const.h**2)) ** 1.5
+        self.Nc = (
+            3 * 2 * (2 * np.pi * self.m_de * const.k * self.T / (const.h**2)) ** 1.5
+        )
         self.Nv = 2 * (2 * np.pi * self.m_dh * const.k * self.T / (const.h**2)) ** 1.5
         self.Ev = 0
         self.Ec = self.Ev + self.Eg
@@ -1104,9 +1106,9 @@ def main(args_dict: dict = {}):
         Nd=args_dict["Nd"] * 1e6,  # cm^-3 -> m^-3
         sigma_s=args_dict["sigma_s"] * 1e4,  # cm^-2 -> m^-2
         point_charge_enabled=args_dict["point_charge"],
-        point_charge_value=args_dict.get("point_charge_value"), # type: ignore
-        point_charge_z=args_dict.get("point_charge_z"), # type: ignore
-        point_charge_r=args_dict.get("point_charge_r"), # type: ignore
+        point_charge_value=args_dict.get("point_charge_value"),  # type: ignore
+        point_charge_z=args_dict.get("point_charge_z"),  # type: ignore
+        point_charge_r=args_dict.get("point_charge_r"),  # type: ignore
     )
 
     # Calculate Fermi level

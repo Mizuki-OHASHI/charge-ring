@@ -9,7 +9,8 @@ NUM_PROCESSES = 2
 
 # base_dir = "outputs/main_sweep"
 # base_dir = "outputs/pulse_afm"
-base_dir = "outputs/minus_2.6_volt"
+# base_dir = "outputs/minus_2.6_volt"
+base_dir = "outputs/sweep_low_sigma_5e11"
 if not os.path.exists(base_dir):
     os.makedirs(base_dir)
 
@@ -19,7 +20,7 @@ NGSPY_JSON_ARGS = {
     "tip_height": 8.0,
     "l_sio2": 5.0,
     "Nd": 1e16,
-    "sigma_s": 1e12,
+    "sigma_s": 5e11,
     "T": 300.0,
     "out_dir": "out",
     "plot_fermi": False,
@@ -31,11 +32,11 @@ NGSPY_JSON_ARGS = {
     "silent": True,
 }
 
-# V_tip_list = ["0:8:0.2", "-8:0:0.5"]
-V_tip_list = ["-2.6:-0.2:0.4"]
-# tip_radius_list = [2.0 * i + 24.0 for i in range(19)]  # 24.0 to 60.0 n
+V_tip_list = ["0:8:0.5", "-8:0:0.5"]
+# V_tip_list = ["-2.6:-0.2:0.4"]
+tip_radius_list = [4.0 * i + 24.0 for i in range(10)]  # 24.0 to 60.0 nm
 tip_height_list = [0.5 * i + 3.0 for i in range(31)]  # 3.0 to 18.0 nm
-tip_radius_list = [40]
+# tip_radius_list = [40]
 # tip_height_list = [4.25]
 
 args_list = []
@@ -137,7 +138,9 @@ def run_parallel_jobs(args_list, num_processes=NUM_PROCESSES, resume=True):
     if resume:
         args_list, already_completed, _ = filter_incomplete_jobs(args_list)
         if already_completed > 0:
-            print(f"[Resume] Skipping {already_completed}/{total_original} completed jobs")
+            print(
+                f"[Resume] Skipping {already_completed}/{total_original} completed jobs"
+            )
 
     total_jobs = len(args_list)
 
@@ -149,7 +152,10 @@ def run_parallel_jobs(args_list, num_processes=NUM_PROCESSES, resume=True):
 
     print("=" * 80)
     print("Parallel Job Controller")
-    print(f"Jobs to run: {total_jobs}" + (f" (of {total_original} total)" if resume else ""))
+    print(
+        f"Jobs to run: {total_jobs}"
+        + (f" (of {total_original} total)" if resume else "")
+    )
     print(f"CPU cores: {num_processes} / {mp.cpu_count()}")
     print(f"Started: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     print("=" * 80)
