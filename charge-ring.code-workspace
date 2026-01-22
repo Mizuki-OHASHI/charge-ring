@@ -1,13 +1,16 @@
 {
-    "folders": [
-        {
-            "path": ".", "name": "root"
-        },
-        {
-            "path": "FEniCS", "name": "FEniCS"
-        },
-        {
-            "path": "NGSpy", "name": "NGSpy"
-        }
-    ],
+  "folders": [
+    {
+      "path": ".",
+      "name": "root",
+    },
+    {
+      "path": "FEniCS",
+      "name": "FEniCS",
+    },
+    {
+      "path": "NGSpy",
+      "name": "NGSpy",
+    },
+  ],
 }

@@ -30,6 +30,8 @@ NGSPY_JSON_ARGS = {
     "maxerr": 1e-11,
     "point_charge": False,
     "silent": True,
+    "Nc": 1.66e19,  # cm^-3
+    "Nv": 3.3e19,  # cm^-3
 }
 
 V_tip_list = ["0:8:0.5", "-8:0:0.5"]

@@ -83,10 +83,11 @@ class PhysicalParameters:
         self.Nd_c = self.Nd * self.Ed_ratio_c_to_h / total_ratio
         self.n0 = (self.Nd + np.sqrt(self.Nd**2 + 4 * self.ni**2)) / 2
         self.p0 = self.ni**2 / self.n0
-        self.Nc = (
-            3 * 2 * (2 * np.pi * self.m_de * const.k * self.T / (const.h**2)) ** 1.5
-        )
-        self.Nv = 2 * (2 * np.pi * self.m_dh * const.k * self.T / (const.h**2)) ** 1.5
+        # Nc/Nv: 引数として与えられていれば（0.0 以外）そちらを使用、そうでなければ自動計算
+        if self.Nc == 0.0:
+            self.Nc = 2 * (2 * np.pi * self.m_de * const.k * self.T / (const.h**2)) ** 1.5
+        if self.Nv == 0.0:
+            self.Nv = 2 * (2 * np.pi * self.m_dh * const.k * self.T / (const.h**2)) ** 1.5
         self.Ev = 0
         self.Ec = self.Ev + self.Eg
         self.Edh = self.Ec - self.Ed_offset_hex
@@ -1051,6 +1052,18 @@ def main(args_dict: dict = {}):
                 default=-1.0,
                 help="Point charge value in units of elementary charge (default: -1 for single electron).",
             )
+            parser.add_argument(
+                "--Nc",
+                type=float,
+                default=0.0,
+                help="Effective density of states in conduction band in cm^-3 (default: auto-calculated).",
+            )
+            parser.add_argument(
+                "--Nv",
+                type=float,
+                default=0.0,
+                help="Effective density of states in valence band in cm^-3 (default: auto-calculated).",
+            )
             args, unkown = parser.parse_known_args()
             if unkown:
                 raise ValueError(f"Unknown arguments: {unkown}")
@@ -1109,6 +1122,8 @@ def main(args_dict: dict = {}):
         point_charge_value=args_dict.get("point_charge_value"),  # type: ignore
         point_charge_z=args_dict.get("point_charge_z"),  # type: ignore
         point_charge_r=args_dict.get("point_charge_r"),  # type: ignore
+        Nc=args_dict.get("Nc", 0.0) * 1e6 if args_dict.get("Nc", 0.0) != 0.0 else 0.0,  # cm^-3 -> m^-3, 0.0 なら自動計算
+        Nv=args_dict.get("Nv", 0.0) * 1e6 if args_dict.get("Nv", 0.0) != 0.0 else 0.0,  # cm^-3 -> m^-3, 0.0 なら自動計算
     )
 
     # Calculate Fermi level
