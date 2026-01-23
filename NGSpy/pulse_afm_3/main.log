@@ -1,24 +1,24 @@
-2026-01-22 16:51:24 [INFO] Started simulation at 2026-01-22 16:51:24.534400
-2026-01-22 16:51:24 [INFO] Processing V_tip values in order: [0.0, -0.2, -0.4, -0.6, -0.8, -1.0, -1.2, -1.4, -1.6, -1.8, -2.0, -2.2, -2.4, -2.6]
-2026-01-22 16:51:24 [INFO] Creating mesh (this will be reused for all V_tip values)...
-2026-01-22 16:51:24 [INFO] Geometry defined with:
-2026-01-22 16:51:24 [INFO]   - Domain radius: 500.00
-2026-01-22 16:51:24 [INFO]   - SiC depth: 195.00
-2026-01-22 16:51:24 [INFO]   - SiO2 thickness: 5.00
-2026-01-22 16:51:24 [INFO]   - Vacuum height: 200.00
-2026-01-22 16:51:24 [INFO]   - Tip radius: 40.00
-2026-01-22 16:51:24 [INFO]   - Tip height: 4.25
-2026-01-22 16:51:24 [INFO] Checking geometry integrity...
-2026-01-22 16:51:24 [INFO]   - Number of points defined: 17
-2026-01-22 16:51:24 [INFO] Starting mesh generation...
-2026-01-22 16:51:24 [INFO]   (This may take a while for complex geometries...)
-2026-01-22 16:51:24 [INFO] Mesh generation completed
-2026-01-22 16:51:24 [INFO] Mesh generated with 15294 elements and 7816 vertices
-2026-01-22 16:51:24 [INFO] {
+2026-01-22 19:41:56 [INFO] Started simulation at 2026-01-22 19:41:56.229226
+2026-01-22 19:41:56 [INFO] Processing V_tip values in order: [0.0, -0.2, -0.4, -0.6, -0.8, -1.0, -1.2, -1.4, -1.6, -1.8, -2.0, -2.2, -2.4, -2.6]
+2026-01-22 19:41:56 [INFO] Creating mesh (this will be reused for all V_tip values)...
+2026-01-22 19:41:56 [INFO] Geometry defined with:
+2026-01-22 19:41:56 [INFO]   - Domain radius: 500.00
+2026-01-22 19:41:56 [INFO]   - SiC depth: 195.00
+2026-01-22 19:41:56 [INFO]   - SiO2 thickness: 5.00
+2026-01-22 19:41:56 [INFO]   - Vacuum height: 200.00
+2026-01-22 19:41:56 [INFO]   - Tip radius: 40.00
+2026-01-22 19:41:56 [INFO]   - Tip height: 4.25
+2026-01-22 19:41:56 [INFO] Checking geometry integrity...
+2026-01-22 19:41:56 [INFO]   - Number of points defined: 17
+2026-01-22 19:41:56 [INFO] Starting mesh generation...
+2026-01-22 19:41:56 [INFO]   (This may take a while for complex geometries...)
+2026-01-22 19:41:56 [INFO] Mesh generation completed
+2026-01-22 19:41:56 [INFO] Mesh generated with 15294 elements and 7816 vertices
+2026-01-22 19:41:56 [INFO] {
   "L_c": 1e-09,
   "V_c": 0.025851999786435535,
   "C0": 6.999508091037586e-25,
-  "Ef_dimless": 118.5492690159057,
+  "Ef_dimless": 118.7499598963959,
   "Ec_dimless": 126.10243025417755,
   "Ev_dimless": 0.0,
   "Edh_dimless": 121.30589609727016,
@@ -27,102 +27,102 @@
   "sigma_s_target": 6.999508091037585,
   "Feenstra": true
 }
-2026-01-22 16:51:24 [INFO] ============================================================
-2026-01-22 16:51:24 [INFO] Solving for V_tip = 0.000 V (1/14)
-2026-01-22 16:51:24 [INFO] ============================================================
-2026-01-22 16:51:24 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:24 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:25 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:25 [INFO] Saved results to pulse_afm_3/V_tip_+0.00V
-2026-01-22 16:51:25 [INFO] ============================================================
-2026-01-22 16:51:25 [INFO] Solving for V_tip = -0.200 V (2/14)
-2026-01-22 16:51:25 [INFO] ============================================================
-2026-01-22 16:51:25 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:25 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:25 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:25 [INFO] Saved results to pulse_afm_3/V_tip_-0.20V
-2026-01-22 16:51:25 [INFO] ============================================================
-2026-01-22 16:51:25 [INFO] Solving for V_tip = -0.400 V (3/14)
-2026-01-22 16:51:25 [INFO] ============================================================
-2026-01-22 16:51:25 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:25 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:26 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:26 [INFO] Saved results to pulse_afm_3/V_tip_-0.40V
-2026-01-22 16:51:26 [INFO] ============================================================
-2026-01-22 16:51:26 [INFO] Solving for V_tip = -0.600 V (4/14)
-2026-01-22 16:51:26 [INFO] ============================================================
-2026-01-22 16:51:26 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:26 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:26 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:26 [INFO] Saved results to pulse_afm_3/V_tip_-0.60V
-2026-01-22 16:51:26 [INFO] ============================================================
-2026-01-22 16:51:26 [INFO] Solving for V_tip = -0.800 V (5/14)
-2026-01-22 16:51:26 [INFO] ============================================================
-2026-01-22 16:51:26 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:26 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:27 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:27 [INFO] Saved results to pulse_afm_3/V_tip_-0.80V
-2026-01-22 16:51:27 [INFO] ============================================================
-2026-01-22 16:51:27 [INFO] Solving for V_tip = -1.000 V (6/14)
-2026-01-22 16:51:27 [INFO] ============================================================
-2026-01-22 16:51:27 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:27 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:27 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:27 [INFO] Saved results to pulse_afm_3/V_tip_-1.00V
-2026-01-22 16:51:27 [INFO] ============================================================
-2026-01-22 16:51:27 [INFO] Solving for V_tip = -1.200 V (7/14)
-2026-01-22 16:51:27 [INFO] ============================================================
-2026-01-22 16:51:27 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:27 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:28 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:28 [INFO] Saved results to pulse_afm_3/V_tip_-1.20V
-2026-01-22 16:51:28 [INFO] ============================================================
-2026-01-22 16:51:28 [INFO] Solving for V_tip = -1.400 V (8/14)
-2026-01-22 16:51:28 [INFO] ============================================================
-2026-01-22 16:51:28 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:28 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:28 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:28 [INFO] Saved results to pulse_afm_3/V_tip_-1.40V
-2026-01-22 16:51:28 [INFO] ============================================================
-2026-01-22 16:51:28 [INFO] Solving for V_tip = -1.600 V (9/14)
-2026-01-22 16:51:28 [INFO] ============================================================
-2026-01-22 16:51:28 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:28 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:29 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:29 [INFO] Saved results to pulse_afm_3/V_tip_-1.60V
-2026-01-22 16:51:29 [INFO] ============================================================
-2026-01-22 16:51:29 [INFO] Solving for V_tip = -1.800 V (10/14)
-2026-01-22 16:51:29 [INFO] ============================================================
-2026-01-22 16:51:29 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:29 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:29 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:29 [INFO] Saved results to pulse_afm_3/V_tip_-1.80V
-2026-01-22 16:51:29 [INFO] ============================================================
-2026-01-22 16:51:29 [INFO] Solving for V_tip = -2.000 V (11/14)
-2026-01-22 16:51:29 [INFO] ============================================================
-2026-01-22 16:51:29 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:29 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:30 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:30 [INFO] Saved results to pulse_afm_3/V_tip_-2.00V
-2026-01-22 16:51:30 [INFO] ============================================================
-2026-01-22 16:51:30 [INFO] Solving for V_tip = -2.200 V (12/14)
-2026-01-22 16:51:30 [INFO] ============================================================
-2026-01-22 16:51:30 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:30 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:30 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:30 [INFO] Saved results to pulse_afm_3/V_tip_-2.20V
-2026-01-22 16:51:30 [INFO] ============================================================
-2026-01-22 16:51:30 [INFO] Solving for V_tip = -2.400 V (13/14)
-2026-01-22 16:51:30 [INFO] ============================================================
-2026-01-22 16:51:30 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:30 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:31 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:31 [INFO] Saved results to pulse_afm_3/V_tip_-2.40V
-2026-01-22 16:51:31 [INFO] ============================================================
-2026-01-22 16:51:31 [INFO] Solving for V_tip = -2.600 V (14/14)
-2026-01-22 16:51:31 [INFO] ============================================================
-2026-01-22 16:51:31 [INFO] Using previous solution as warm start...
-2026-01-22 16:51:31 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
-2026-01-22 16:51:31 [INFO]   [Direct Newton] Converged in 13 iterations.
-2026-01-22 16:51:31 [INFO] Saved results to pulse_afm_3/V_tip_-2.60V
-2026-01-22 16:51:31 [INFO] Finished simulation at 2026-01-22 16:51:31.566425, duration: 0:00:07.032025
+2026-01-22 19:41:56 [INFO] ============================================================
+2026-01-22 19:41:56 [INFO] Solving for V_tip = 0.000 V (1/14)
+2026-01-22 19:41:56 [INFO] ============================================================
+2026-01-22 19:41:56 [INFO] Using previous solution as warm start...
+2026-01-22 19:41:56 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:41:57 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:41:57 [INFO] Saved results to pulse_afm_3/V_tip_+0.00V
+2026-01-22 19:41:57 [INFO] ============================================================
+2026-01-22 19:41:57 [INFO] Solving for V_tip = -0.200 V (2/14)
+2026-01-22 19:41:57 [INFO] ============================================================
+2026-01-22 19:41:57 [INFO] Using previous solution as warm start...
+2026-01-22 19:41:57 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:41:57 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:41:57 [INFO] Saved results to pulse_afm_3/V_tip_-0.20V
+2026-01-22 19:41:57 [INFO] ============================================================
+2026-01-22 19:41:57 [INFO] Solving for V_tip = -0.400 V (3/14)
+2026-01-22 19:41:57 [INFO] ============================================================
+2026-01-22 19:41:57 [INFO] Using previous solution as warm start...
+2026-01-22 19:41:57 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:41:58 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:41:58 [INFO] Saved results to pulse_afm_3/V_tip_-0.40V
+2026-01-22 19:41:58 [INFO] ============================================================
+2026-01-22 19:41:58 [INFO] Solving for V_tip = -0.600 V (4/14)
+2026-01-22 19:41:58 [INFO] ============================================================
+2026-01-22 19:41:58 [INFO] Using previous solution as warm start...
+2026-01-22 19:41:58 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:41:58 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:41:58 [INFO] Saved results to pulse_afm_3/V_tip_-0.60V
+2026-01-22 19:41:58 [INFO] ============================================================
+2026-01-22 19:41:58 [INFO] Solving for V_tip = -0.800 V (5/14)
+2026-01-22 19:41:58 [INFO] ============================================================
+2026-01-22 19:41:58 [INFO] Using previous solution as warm start...
+2026-01-22 19:41:58 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:41:59 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:41:59 [INFO] Saved results to pulse_afm_3/V_tip_-0.80V
+2026-01-22 19:41:59 [INFO] ============================================================
+2026-01-22 19:41:59 [INFO] Solving for V_tip = -1.000 V (6/14)
+2026-01-22 19:41:59 [INFO] ============================================================
+2026-01-22 19:41:59 [INFO] Using previous solution as warm start...
+2026-01-22 19:41:59 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:41:59 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:41:59 [INFO] Saved results to pulse_afm_3/V_tip_-1.00V
+2026-01-22 19:41:59 [INFO] ============================================================
+2026-01-22 19:41:59 [INFO] Solving for V_tip = -1.200 V (7/14)
+2026-01-22 19:41:59 [INFO] ============================================================
+2026-01-22 19:41:59 [INFO] Using previous solution as warm start...
+2026-01-22 19:41:59 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:42:00 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:42:00 [INFO] Saved results to pulse_afm_3/V_tip_-1.20V
+2026-01-22 19:42:00 [INFO] ============================================================
+2026-01-22 19:42:00 [INFO] Solving for V_tip = -1.400 V (8/14)
+2026-01-22 19:42:00 [INFO] ============================================================
+2026-01-22 19:42:00 [INFO] Using previous solution as warm start...
+2026-01-22 19:42:00 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:42:00 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:42:00 [INFO] Saved results to pulse_afm_3/V_tip_-1.40V
+2026-01-22 19:42:00 [INFO] ============================================================
+2026-01-22 19:42:00 [INFO] Solving for V_tip = -1.600 V (9/14)
+2026-01-22 19:42:00 [INFO] ============================================================
+2026-01-22 19:42:00 [INFO] Using previous solution as warm start...
+2026-01-22 19:42:00 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:42:01 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:42:01 [INFO] Saved results to pulse_afm_3/V_tip_-1.60V
+2026-01-22 19:42:01 [INFO] ============================================================
+2026-01-22 19:42:01 [INFO] Solving for V_tip = -1.800 V (10/14)
+2026-01-22 19:42:01 [INFO] ============================================================
+2026-01-22 19:42:01 [INFO] Using previous solution as warm start...
+2026-01-22 19:42:01 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:42:01 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:42:01 [INFO] Saved results to pulse_afm_3/V_tip_-1.80V
+2026-01-22 19:42:01 [INFO] ============================================================
+2026-01-22 19:42:01 [INFO] Solving for V_tip = -2.000 V (11/14)
+2026-01-22 19:42:01 [INFO] ============================================================
+2026-01-22 19:42:01 [INFO] Using previous solution as warm start...
+2026-01-22 19:42:01 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:42:02 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:42:02 [INFO] Saved results to pulse_afm_3/V_tip_-2.00V
+2026-01-22 19:42:02 [INFO] ============================================================
+2026-01-22 19:42:02 [INFO] Solving for V_tip = -2.200 V (12/14)
+2026-01-22 19:42:02 [INFO] ============================================================
+2026-01-22 19:42:02 [INFO] Using previous solution as warm start...
+2026-01-22 19:42:02 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:42:02 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:42:02 [INFO] Saved results to pulse_afm_3/V_tip_-2.20V
+2026-01-22 19:42:02 [INFO] ============================================================
+2026-01-22 19:42:02 [INFO] Solving for V_tip = -2.400 V (13/14)
+2026-01-22 19:42:02 [INFO] ============================================================
+2026-01-22 19:42:02 [INFO] Using previous solution as warm start...
+2026-01-22 19:42:02 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:42:03 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:42:03 [INFO] Saved results to pulse_afm_3/V_tip_-2.40V
+2026-01-22 19:42:03 [INFO] ============================================================
+2026-01-22 19:42:03 [INFO] Solving for V_tip = -2.600 V (14/14)
+2026-01-22 19:42:03 [INFO] ============================================================
+2026-01-22 19:42:03 [INFO] Using previous solution as warm start...
+2026-01-22 19:42:03 [INFO] --- Attempting direct Newton solve (homotopy = 1.0) ---
+2026-01-22 19:42:03 [INFO]   [Direct Newton] Converged in 13 iterations.
+2026-01-22 19:42:03 [INFO] Saved results to pulse_afm_3/V_tip_-2.60V
+2026-01-22 19:42:03 [INFO] Finished simulation at 2026-01-22 19:42:03.592202, duration: 0:00:07.362976
