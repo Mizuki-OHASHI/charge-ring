@@ -1,0 +1,1015 @@
+2026-01-23 23:42:23 [INFO] Started simulation at 2026-01-23 23:42:23.259689
+2026-01-23 23:42:23 [INFO] Processing V_tip values in order: [0.0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0, 2.2, 2.4, 2.6, 2.8, 3.0, 3.2, 3.4, 3.6, 3.8, 4.0, 4.2, 4.4, 4.6, 4.8, 5.0, 5.2, 5.4, 5.6, 5.8, 6.0, 6.2, 6.4, 6.6, 6.8, 7.0, 7.2, 7.4, 7.6, 7.8, 8.0]
+2026-01-23 23:42:23 [INFO] Creating mesh (this will be reused for all V_tip values)...
+2026-01-23 23:42:23 [INFO] Geometry defined with:
+2026-01-23 23:42:23 [INFO]   - Domain radius: 500.00
+2026-01-23 23:42:23 [INFO]   - SiC depth: 195.00
+2026-01-23 23:42:23 [INFO]   - SiO2 thickness: 5.00
+2026-01-23 23:42:23 [INFO]   - Vacuum height: 200.00
+2026-01-23 23:42:23 [INFO]   - Tip radius: 40.00
+2026-01-23 23:42:23 [INFO]   - Tip height: 4.00
+2026-01-23 23:42:23 [INFO] Checking geometry integrity...
+2026-01-23 23:42:23 [INFO]   - Number of points defined: 17
+2026-01-23 23:42:23 [INFO] Starting mesh generation...
+2026-01-23 23:42:23 [INFO]   (This may take a while for complex geometries...)
+2026-01-23 23:42:23 [INFO] Mesh generation completed
+2026-01-23 23:42:23 [INFO] Mesh generated with 15327 elements and 7833 vertices
+2026-01-23 23:42:23 [INFO] Loading DOS interpolators from /Users/m_ohashi/Projects/sugimoto-lab/mp_api/dos_csv/carrier_vs_phi_qe.csv
+2026-01-23 23:42:23 [INFO] DOS interpolators loaded successfully
+2026-01-23 23:42:23 [INFO] ============================================================
+2026-01-23 23:42:23 [INFO] Solving for V_tip = 0.000 V (1/41)
+2026-01-23 23:42:23 [INFO] ============================================================
+2026-01-23 23:42:23 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:23 [INFO]   [Newton iter 1] Error = 1.884044e+03, phi_SiC = [0.000, 0.690] V, α_max = 7.00e-03
+2026-01-23 23:42:23 [INFO]   [Newton iter 11] Error = 7.371647e+01, phi_SiC = [-0.000, 0.434] V, α_max = 1.10e+03
+2026-01-23 23:42:24 [INFO]   [Newton iter 21] Error = 5.624279e+01, phi_SiC = [-0.001, 0.187] V, α_max = 1.92e+01
+2026-01-23 23:42:24 [INFO]   [Newton iter 31] Error = 1.602238e-05, phi_SiC = [-0.001, 0.152] V, α_max = 2.72e+00
+2026-01-23 23:42:24 [INFO]   [Newton iter 39] Error = 4.965674e-12, phi_SiC = [-0.001, 0.152] V, α_max = 2.72e+00
+2026-01-23 23:42:24 [INFO]   [Newton] Converged in 39 iterations (err = 4.965674e-12)
+2026-01-23 23:42:24 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+0.00V
+2026-01-23 23:42:24 [INFO] ============================================================
+2026-01-23 23:42:24 [INFO] Solving for V_tip = 0.200 V (2/41)
+2026-01-23 23:42:24 [INFO] ============================================================
+2026-01-23 23:42:24 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:24 [INFO]   [Newton iter 1] Error = 1.922902e+03, phi_SiC = [0.000, 0.690] V, α_max = 7.00e-03
+2026-01-23 23:42:25 [INFO]   [Newton iter 11] Error = 7.374972e+01, phi_SiC = [-0.000, 0.434] V, α_max = 1.10e+03
+2026-01-23 23:42:25 [INFO]   [Newton iter 21] Error = 5.727753e+01, phi_SiC = [-0.001, 0.187] V, α_max = 1.94e+01
+2026-01-23 23:42:25 [INFO]   [Newton iter 31] Error = 1.738028e-05, phi_SiC = [-0.001, 0.155] V, α_max = 2.98e+00
+2026-01-23 23:42:25 [INFO]   [Newton iter 39] Error = 5.913329e-12, phi_SiC = [-0.001, 0.155] V, α_max = 2.98e+00
+2026-01-23 23:42:25 [INFO]   [Newton] Converged in 39 iterations (err = 5.913329e-12)
+2026-01-23 23:42:25 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+0.20V
+2026-01-23 23:42:25 [INFO] ============================================================
+2026-01-23 23:42:25 [INFO] Solving for V_tip = 0.400 V (3/41)
+2026-01-23 23:42:25 [INFO] ============================================================
+2026-01-23 23:42:25 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:25 [INFO]   [Newton iter 1] Error = 1.974069e+03, phi_SiC = [0.000, 0.690] V, α_max = 7.00e-03
+2026-01-23 23:42:26 [INFO]   [Newton iter 11] Error = 7.377748e+01, phi_SiC = [-0.000, 0.434] V, α_max = 1.10e+03
+2026-01-23 23:42:26 [INFO]   [Newton iter 21] Error = 5.859193e+01, phi_SiC = [-0.001, 0.188] V, α_max = 1.96e+01
+2026-01-23 23:42:26 [INFO]   [Newton iter 31] Error = 1.925409e-05, phi_SiC = [-0.001, 0.162] V, α_max = 3.80e+00
+2026-01-23 23:42:26 [INFO]   [Newton iter 39] Error = 7.191581e-12, phi_SiC = [-0.001, 0.162] V, α_max = 3.80e+00
+2026-01-23 23:42:26 [INFO]   [Newton] Converged in 39 iterations (err = 7.191581e-12)
+2026-01-23 23:42:26 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+0.40V
+2026-01-23 23:42:26 [INFO] ============================================================
+2026-01-23 23:42:26 [INFO] Solving for V_tip = 0.600 V (4/41)
+2026-01-23 23:42:26 [INFO] ============================================================
+2026-01-23 23:42:26 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:26 [INFO]   [Newton iter 1] Error = 2.036617e+03, phi_SiC = [0.000, 0.691] V, α_max = 7.00e-03
+2026-01-23 23:42:27 [INFO]   [Newton iter 11] Error = 7.380275e+01, phi_SiC = [-0.000, 0.435] V, α_max = 1.10e+03
+2026-01-23 23:42:27 [INFO]   [Newton iter 21] Error = 6.025142e+01, phi_SiC = [-0.001, 0.188] V, α_max = 1.99e+01
+2026-01-23 23:42:27 [INFO]   [Newton iter 31] Error = 2.184639e-05, phi_SiC = [-0.001, 0.169] V, α_max = 4.58e+00
+2026-01-23 23:42:27 [INFO]   [Newton iter 40] Error = 1.771152e-12, phi_SiC = [-0.001, 0.169] V, α_max = 4.58e+00
+2026-01-23 23:42:27 [INFO]   [Newton] Converged in 40 iterations (err = 1.771152e-12)
+2026-01-23 23:42:27 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+0.60V
+2026-01-23 23:42:27 [INFO] ============================================================
+2026-01-23 23:42:27 [INFO] Solving for V_tip = 0.800 V (5/41)
+2026-01-23 23:42:27 [INFO] ============================================================
+2026-01-23 23:42:27 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:27 [INFO]   [Newton iter 1] Error = 2.109533e+03, phi_SiC = [0.000, 0.716] V, α_max = 7.00e-03
+2026-01-23 23:42:28 [INFO]   [Newton iter 11] Error = 7.382276e+01, phi_SiC = [-0.000, 0.460] V, α_max = 1.27e+03
+2026-01-23 23:42:28 [INFO]   [Newton iter 21] Error = 6.139340e+01, phi_SiC = [-0.001, 0.218] V, α_max = 4.59e+01
+2026-01-23 23:42:28 [INFO]   [Newton iter 31] Error = 2.436176e-05, phi_SiC = [-0.001, 0.176] V, α_max = 5.80e+00
+2026-01-23 23:42:28 [INFO]   [Newton iter 40] Error = 2.551135e-12, phi_SiC = [-0.001, 0.176] V, α_max = 5.80e+00
+2026-01-23 23:42:28 [INFO]   [Newton] Converged in 40 iterations (err = 2.551135e-12)
+2026-01-23 23:42:28 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+0.80V
+2026-01-23 23:42:28 [INFO] ============================================================
+2026-01-23 23:42:28 [INFO] Solving for V_tip = 1.000 V (6/41)
+2026-01-23 23:42:28 [INFO] ============================================================
+2026-01-23 23:42:28 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:28 [INFO]   [Newton iter 1] Error = 2.191784e+03, phi_SiC = [0.000, 0.761] V, α_max = 7.00e-03
+2026-01-23 23:42:29 [INFO]   [Newton iter 11] Error = 7.383548e+01, phi_SiC = [-0.000, 0.505] V, α_max = 1.57e+03
+2026-01-23 23:42:29 [INFO]   [Newton iter 21] Error = 6.211113e+01, phi_SiC = [-0.001, 0.259] V, α_max = 1.27e+02
+2026-01-23 23:42:29 [INFO]   [Newton iter 31] Error = 6.208604e-05, phi_SiC = [-0.001, 0.181] V, α_max = 7.64e+00
+2026-01-23 23:42:29 [INFO]   [Newton iter 40] Error = 2.568593e-12, phi_SiC = [-0.001, 0.181] V, α_max = 7.64e+00
+2026-01-23 23:42:29 [INFO]   [Newton] Converged in 40 iterations (err = 2.568593e-12)
+2026-01-23 23:42:29 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+1.00V
+2026-01-23 23:42:29 [INFO] ============================================================
+2026-01-23 23:42:29 [INFO] Solving for V_tip = 1.200 V (7/41)
+2026-01-23 23:42:29 [INFO] ============================================================
+2026-01-23 23:42:29 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:29 [INFO]   [Newton iter 1] Error = 2.282360e+03, phi_SiC = [0.000, 0.806] V, α_max = 7.00e-03
+2026-01-23 23:42:30 [INFO]   [Newton iter 11] Error = 7.384644e+01, phi_SiC = [-0.000, 0.550] V, α_max = 1.91e+03
+2026-01-23 23:42:30 [INFO]   [Newton iter 21] Error = 6.256848e+01, phi_SiC = [-0.001, 0.302] V, α_max = 2.82e+02
+2026-01-23 23:42:30 [INFO]   [Newton iter 31] Error = 8.269115e-03, phi_SiC = [-0.001, 0.186] V, α_max = 9.47e+00
+2026-01-23 23:42:31 [INFO]   [Newton iter 41] Error = 4.182231e-11, phi_SiC = [-0.001, 0.186] V, α_max = 9.46e+00
+2026-01-23 23:42:31 [INFO]   [Newton iter 42] Error = 6.290685e-12, phi_SiC = [-0.001, 0.186] V, α_max = 9.46e+00
+2026-01-23 23:42:31 [INFO]   [Newton] Converged in 42 iterations (err = 6.290685e-12)
+2026-01-23 23:42:31 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+1.20V
+2026-01-23 23:42:31 [INFO] ============================================================
+2026-01-23 23:42:31 [INFO] Solving for V_tip = 1.400 V (8/41)
+2026-01-23 23:42:31 [INFO] ============================================================
+2026-01-23 23:42:31 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:31 [INFO]   [Newton iter 1] Error = 2.380311e+03, phi_SiC = [0.000, 0.852] V, α_max = 7.00e-03
+2026-01-23 23:42:31 [INFO]   [Newton iter 11] Error = 7.385734e+01, phi_SiC = [-0.000, 0.596] V, α_max = 2.28e+03
+2026-01-23 23:42:31 [INFO]   [Newton iter 21] Error = 6.290743e+01, phi_SiC = [-0.001, 0.345] V, α_max = 5.05e+02
+2026-01-23 23:42:31 [INFO]   [Newton iter 31] Error = 7.160040e+00, phi_SiC = [-0.001, 15.489] V, α_max = 3.94e+05
+2026-01-23 23:42:32 [INFO]   [Newton iter 41] Error = 1.309215e+00, phi_SiC = [-0.001, 15.369] V, α_max = 3.94e+05
+2026-01-23 23:42:32 [INFO]   [Newton iter 51] Error = 5.259436e-01, phi_SiC = [-0.001, 15.331] V, α_max = 3.94e+05
+2026-01-23 23:42:32 [INFO]   [Newton iter 61] Error = 1.746041e-01, phi_SiC = [-0.001, 15.326] V, α_max = 3.94e+05
+2026-01-23 23:42:32 [INFO]   [Newton iter 71] Error = 1.153722e-01, phi_SiC = [-0.001, 15.334] V, α_max = 3.94e+05
+2026-01-23 23:42:33 [INFO]   [Newton iter 81] Error = 6.718144e-02, phi_SiC = [-0.001, 15.336] V, α_max = 3.94e+05
+2026-01-23 23:42:33 [INFO]   [Newton iter 91] Error = 3.751910e-02, phi_SiC = [-0.001, 15.333] V, α_max = 3.94e+05
+2026-01-23 23:42:33 [INFO]   [Newton iter 101] Error = 1.730092e-02, phi_SiC = [-0.001, 15.333] V, α_max = 3.94e+05
+2026-01-23 23:42:33 [INFO]   [Newton iter 111] Error = 1.012144e-02, phi_SiC = [-0.001, 15.333] V, α_max = 3.94e+05
+2026-01-23 23:42:34 [INFO]   [Newton iter 121] Error = 4.560632e-03, phi_SiC = [-0.001, 15.333] V, α_max = 3.94e+05
+2026-01-23 23:42:34 [INFO]   [Newton iter 131] Error = 2.848681e-03, phi_SiC = [-0.001, 15.333] V, α_max = 3.94e+05
+2026-01-23 23:42:34 [INFO]   [Newton iter 141] Error = 1.205527e-03, phi_SiC = [-0.001, 15.333] V, α_max = 3.94e+05
+2026-01-23 23:42:35 [INFO]   [Newton iter 151] Error = 7.915201e-04, phi_SiC = [-0.001, 15.333] V, α_max = 3.94e+05
+2026-01-23 23:42:35 [INFO]   [Newton iter 161] Error = 3.220010e-04, phi_SiC = [-0.001, 15.333] V, α_max = 3.94e+05
+2026-01-23 23:42:35 [INFO]   [Newton iter 171] Error = 2.200602e-04, phi_SiC = [-0.001, 15.333] V, α_max = 3.94e+05
+2026-01-23 23:42:35 [INFO]   [Newton iter 181] Error = 8.596758e-05, phi_SiC = [-0.001, 15.333] V, α_max = 3.94e+05
+2026-01-23 23:42:36 [INFO]   [Newton iter 191] Error = 6.098345e-05, phi_SiC = [-0.001, 15.333] V, α_max = 3.94e+05
+2026-01-23 23:42:36 [WARNING]   [Newton] Did not converge after 200 iterations (err = 2.592217e-05)
+2026-01-23 23:42:36 [WARNING] Stabilized Newton did not converge for V_tip = 1.4
+2026-01-23 23:42:36 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+1.40V
+2026-01-23 23:42:36 [INFO] ============================================================
+2026-01-23 23:42:36 [INFO] Solving for V_tip = 1.600 V (9/41)
+2026-01-23 23:42:36 [INFO] ============================================================
+2026-01-23 23:42:36 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:36 [INFO]   [Newton iter 1] Error = 2.484765e+03, phi_SiC = [0.000, 0.897] V, α_max = 7.00e-03
+2026-01-23 23:42:36 [INFO]   [Newton iter 11] Error = 7.386325e+01, phi_SiC = [-0.000, 0.641] V, α_max = 2.72e+03
+2026-01-23 23:42:37 [INFO]   [Newton iter 21] Error = 6.323950e+01, phi_SiC = [-0.001, 0.413] V, α_max = 7.91e+02
+2026-01-23 23:42:37 [INFO]   [Newton iter 31] Error = 4.710561e+00, phi_SiC = [-0.001, 15.454] V, α_max = 3.94e+05
+2026-01-23 23:42:37 [INFO]   [Newton iter 41] Error = 8.334673e+00, phi_SiC = [-0.001, 15.361] V, α_max = 3.94e+05
+2026-01-23 23:42:37 [INFO]   [Newton iter 51] Error = 4.324053e+00, phi_SiC = [-0.001, 15.247] V, α_max = 3.94e+05
+2026-01-23 23:42:38 [INFO]   [Newton iter 61] Error = 2.544327e+00, phi_SiC = [-0.001, 15.152] V, α_max = 3.94e+05
+2026-01-23 23:42:38 [INFO]   [Newton iter 71] Error = 1.076572e+00, phi_SiC = [-0.001, 15.130] V, α_max = 3.94e+05
+2026-01-23 23:42:38 [INFO]   [Newton iter 81] Error = 1.037041e+01, phi_SiC = [-0.001, 15.228] V, α_max = 3.94e+05
+2026-01-23 23:42:38 [INFO]   [Newton iter 91] Error = 7.813997e+01, phi_SiC = [-0.001, 15.472] V, α_max = 3.94e+05
+2026-01-23 23:42:39 [INFO]   [Newton iter 101] Error = 9.117124e-01, phi_SiC = [-0.001, 15.474] V, α_max = 3.94e+05
+2026-01-23 23:42:39 [INFO]   [Newton iter 111] Error = 6.094799e-01, phi_SiC = [-0.001, 15.458] V, α_max = 3.94e+05
+2026-01-23 23:42:39 [INFO]   [Newton iter 121] Error = 2.894847e-01, phi_SiC = [-0.001, 15.448] V, α_max = 3.94e+05
+2026-01-23 23:42:39 [INFO]   [Newton iter 131] Error = 1.201525e-01, phi_SiC = [-0.001, 15.443] V, α_max = 3.94e+05
+2026-01-23 23:42:40 [INFO]   [Newton iter 141] Error = 4.167123e-02, phi_SiC = [-0.001, 15.442] V, α_max = 3.94e+05
+2026-01-23 23:42:40 [INFO]   [Newton iter 151] Error = 1.041607e-02, phi_SiC = [-0.001, 15.441] V, α_max = 3.94e+05
+2026-01-23 23:42:40 [INFO]   [Newton iter 161] Error = 1.622366e-03, phi_SiC = [-0.001, 15.441] V, α_max = 3.94e+05
+2026-01-23 23:42:41 [INFO]   [Newton iter 171] Error = 2.684367e-04, phi_SiC = [-0.001, 15.441] V, α_max = 3.94e+05
+2026-01-23 23:42:41 [INFO]   [Newton iter 181] Error = 1.863506e-04, phi_SiC = [-0.001, 15.441] V, α_max = 3.94e+05
+2026-01-23 23:42:41 [INFO]   [Newton iter 191] Error = 7.134455e-05, phi_SiC = [-0.001, 15.441] V, α_max = 3.94e+05
+2026-01-23 23:42:41 [WARNING]   [Newton] Did not converge after 200 iterations (err = 2.170432e-05)
+2026-01-23 23:42:41 [WARNING] Stabilized Newton did not converge for V_tip = 1.6
+2026-01-23 23:42:41 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+1.60V
+2026-01-23 23:42:41 [INFO] ============================================================
+2026-01-23 23:42:41 [INFO] Solving for V_tip = 1.800 V (10/41)
+2026-01-23 23:42:41 [INFO] ============================================================
+2026-01-23 23:42:41 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:41 [INFO]   [Newton iter 1] Error = 2.594937e+03, phi_SiC = [0.000, 0.942] V, α_max = 7.00e-03
+2026-01-23 23:42:42 [INFO]   [Newton iter 11] Error = 7.386614e+01, phi_SiC = [-0.000, 0.687] V, α_max = 3.22e+03
+2026-01-23 23:42:42 [INFO]   [Newton iter 21] Error = 6.352957e+01, phi_SiC = [-0.001, 0.460] V, α_max = 1.09e+03
+2026-01-23 23:42:42 [INFO]   [Newton iter 31] Error = 2.365654e+02, phi_SiC = [-0.001, 15.516] V, α_max = 3.94e+05
+2026-01-23 23:42:42 [INFO]   [Newton iter 41] Error = 3.529920e+00, phi_SiC = [-0.001, 15.390] V, α_max = 3.94e+05
+2026-01-23 23:42:43 [INFO]   [Newton iter 51] Error = 3.126925e+00, phi_SiC = [-0.001, 15.314] V, α_max = 3.94e+05
+2026-01-23 23:42:43 [INFO]   [Newton iter 61] Error = 2.458239e+00, phi_SiC = [-0.001, 15.234] V, α_max = 3.94e+05
+2026-01-23 23:42:43 [INFO]   [Newton iter 71] Error = 1.473212e+00, phi_SiC = [-0.001, 15.183] V, α_max = 3.94e+05
+2026-01-23 23:42:43 [INFO]   [Newton iter 81] Error = 2.444662e+00, phi_SiC = [-0.001, 15.171] V, α_max = 3.94e+05
+2026-01-23 23:42:44 [INFO]   [Newton iter 91] Error = 1.089446e+02, phi_SiC = [-0.001, 15.232] V, α_max = 3.94e+05
+2026-01-23 23:42:44 [INFO]   [Newton iter 101] Error = 3.356665e+00, phi_SiC = [-0.001, 15.313] V, α_max = 3.94e+05
+2026-01-23 23:42:44 [INFO]   [Newton iter 111] Error = 2.254849e+01, phi_SiC = [-0.001, 15.336] V, α_max = 3.94e+05
+2026-01-23 23:42:45 [INFO]   [Newton iter 121] Error = 1.150830e+00, phi_SiC = [-0.001, 15.400] V, α_max = 3.94e+05
+2026-01-23 23:42:45 [INFO]   [Newton iter 131] Error = 1.345503e-01, phi_SiC = [-0.001, 15.406] V, α_max = 3.94e+05
+2026-01-23 23:42:45 [INFO]   [Newton iter 141] Error = 4.476004e-02, phi_SiC = [-0.001, 15.408] V, α_max = 3.94e+05
+2026-01-23 23:42:45 [INFO]   [Newton iter 151] Error = 1.593189e-02, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:46 [INFO]   [Newton iter 161] Error = 5.637943e-03, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:46 [INFO]   [Newton iter 171] Error = 1.994448e-03, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:46 [INFO]   [Newton iter 181] Error = 7.055055e-04, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:46 [INFO]   [Newton iter 191] Error = 2.495568e-04, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:47 [WARNING]   [Newton] Did not converge after 200 iterations (err = 9.794195e-05)
+2026-01-23 23:42:47 [WARNING] Stabilized Newton did not converge for V_tip = 1.8
+2026-01-23 23:42:47 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+1.80V
+2026-01-23 23:42:47 [INFO] ============================================================
+2026-01-23 23:42:47 [INFO] Solving for V_tip = 2.000 V (11/41)
+2026-01-23 23:42:47 [INFO] ============================================================
+2026-01-23 23:42:47 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:47 [INFO]   [Newton iter 1] Error = 2.710130e+03, phi_SiC = [0.000, 0.987] V, α_max = 7.00e-03
+2026-01-23 23:42:47 [INFO]   [Newton iter 11] Error = 7.387073e+01, phi_SiC = [-0.000, 0.733] V, α_max = 3.79e+03
+2026-01-23 23:42:47 [INFO]   [Newton iter 21] Error = 6.375556e+01, phi_SiC = [-0.001, 0.480] V, α_max = 1.40e+03
+2026-01-23 23:42:47 [INFO]   [Newton iter 31] Error = 1.220767e+01, phi_SiC = [-0.001, 15.476] V, α_max = 3.94e+05
+2026-01-23 23:42:48 [INFO]   [Newton iter 41] Error = 3.395669e+00, phi_SiC = [-0.001, 15.383] V, α_max = 3.94e+05
+2026-01-23 23:42:48 [INFO]   [Newton iter 51] Error = 3.068057e+00, phi_SiC = [-0.001, 15.309] V, α_max = 3.94e+05
+2026-01-23 23:42:48 [INFO]   [Newton iter 61] Error = 2.403700e+00, phi_SiC = [-0.001, 15.230] V, α_max = 3.94e+05
+2026-01-23 23:42:48 [INFO]   [Newton iter 71] Error = 1.435063e+00, phi_SiC = [-0.001, 15.181] V, α_max = 3.94e+05
+2026-01-23 23:42:49 [INFO]   [Newton iter 81] Error = 2.826955e+00, phi_SiC = [-0.001, 15.171] V, α_max = 3.94e+05
+2026-01-23 23:42:49 [INFO]   [Newton iter 91] Error = 7.033535e+00, phi_SiC = [-0.001, 15.232] V, α_max = 3.94e+05
+2026-01-23 23:42:49 [INFO]   [Newton iter 101] Error = 6.650421e+00, phi_SiC = [-0.001, 15.311] V, α_max = 3.94e+05
+2026-01-23 23:42:49 [INFO]   [Newton iter 111] Error = 3.107525e+01, phi_SiC = [-0.001, 15.343] V, α_max = 3.94e+05
+2026-01-23 23:42:50 [INFO]   [Newton iter 121] Error = 1.097361e+00, phi_SiC = [-0.001, 15.399] V, α_max = 3.94e+05
+2026-01-23 23:42:50 [INFO]   [Newton iter 131] Error = 1.424920e-01, phi_SiC = [-0.001, 15.406] V, α_max = 3.94e+05
+2026-01-23 23:42:50 [INFO]   [Newton iter 141] Error = 4.831623e-02, phi_SiC = [-0.001, 15.408] V, α_max = 3.94e+05
+2026-01-23 23:42:51 [INFO]   [Newton iter 151] Error = 1.720566e-02, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:51 [INFO]   [Newton iter 161] Error = 6.089572e-03, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:51 [INFO]   [Newton iter 171] Error = 2.154229e-03, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:51 [INFO]   [Newton iter 181] Error = 7.620279e-04, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:52 [INFO]   [Newton iter 191] Error = 2.695506e-04, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:52 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.057888e-04)
+2026-01-23 23:42:52 [WARNING] Stabilized Newton did not converge for V_tip = 2.0
+2026-01-23 23:42:52 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+2.00V
+2026-01-23 23:42:52 [INFO] ============================================================
+2026-01-23 23:42:52 [INFO] Solving for V_tip = 2.200 V (12/41)
+2026-01-23 23:42:52 [INFO] ============================================================
+2026-01-23 23:42:52 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:52 [INFO]   [Newton iter 1] Error = 2.829731e+03, phi_SiC = [0.000, 1.033] V, α_max = 7.00e-03
+2026-01-23 23:42:52 [INFO]   [Newton iter 11] Error = 7.387045e+01, phi_SiC = [-0.000, 0.778] V, α_max = 4.44e+03
+2026-01-23 23:42:52 [INFO]   [Newton iter 21] Error = 6.395743e+01, phi_SiC = [-0.001, 0.525] V, α_max = 1.72e+03
+2026-01-23 23:42:53 [INFO]   [Newton iter 31] Error = 1.462497e+01, phi_SiC = [-0.001, 15.473] V, α_max = 3.94e+05
+2026-01-23 23:42:53 [INFO]   [Newton iter 41] Error = 3.386925e+00, phi_SiC = [-0.001, 15.380] V, α_max = 3.94e+05
+2026-01-23 23:42:53 [INFO]   [Newton iter 51] Error = 3.055636e+00, phi_SiC = [-0.001, 15.303] V, α_max = 3.94e+05
+2026-01-23 23:42:53 [INFO]   [Newton iter 61] Error = 2.334720e+00, phi_SiC = [-0.001, 15.226] V, α_max = 3.94e+05
+2026-01-23 23:42:54 [INFO]   [Newton iter 71] Error = 1.383775e+00, phi_SiC = [-0.001, 15.179] V, α_max = 3.94e+05
+2026-01-23 23:42:54 [INFO]   [Newton iter 81] Error = 3.598846e+00, phi_SiC = [-0.001, 15.173] V, α_max = 3.94e+05
+2026-01-23 23:42:54 [INFO]   [Newton iter 91] Error = 9.049516e+00, phi_SiC = [-0.001, 15.237] V, α_max = 3.94e+05
+2026-01-23 23:42:54 [INFO]   [Newton iter 101] Error = 6.802574e+00, phi_SiC = [-0.001, 15.310] V, α_max = 3.94e+05
+2026-01-23 23:42:55 [INFO]   [Newton iter 111] Error = 5.076652e+01, phi_SiC = [-0.001, 15.365] V, α_max = 3.94e+05
+2026-01-23 23:42:55 [INFO]   [Newton iter 121] Error = 9.269390e-01, phi_SiC = [-0.001, 15.401] V, α_max = 3.94e+05
+2026-01-23 23:42:55 [INFO]   [Newton iter 131] Error = 1.208432e-01, phi_SiC = [-0.001, 15.406] V, α_max = 3.94e+05
+2026-01-23 23:42:56 [INFO]   [Newton iter 141] Error = 4.188204e-02, phi_SiC = [-0.001, 15.408] V, α_max = 3.94e+05
+2026-01-23 23:42:56 [INFO]   [Newton iter 151] Error = 1.490719e-02, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:56 [INFO]   [Newton iter 161] Error = 5.274872e-03, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:56 [INFO]   [Newton iter 171] Error = 1.866011e-03, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:57 [INFO]   [Newton iter 181] Error = 6.600752e-04, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:57 [INFO]   [Newton iter 191] Error = 2.334878e-04, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:42:57 [WARNING]   [Newton] Did not converge after 200 iterations (err = 9.163585e-05)
+2026-01-23 23:42:57 [WARNING] Stabilized Newton did not converge for V_tip = 2.2
+2026-01-23 23:42:57 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+2.20V
+2026-01-23 23:42:57 [INFO] ============================================================
+2026-01-23 23:42:57 [INFO] Solving for V_tip = 2.400 V (13/41)
+2026-01-23 23:42:57 [INFO] ============================================================
+2026-01-23 23:42:57 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:42:57 [INFO]   [Newton iter 1] Error = 2.953203e+03, phi_SiC = [0.000, 1.078] V, α_max = 7.00e-03
+2026-01-23 23:42:57 [INFO]   [Newton iter 11] Error = 7.386993e+01, phi_SiC = [-0.000, 0.824] V, α_max = 5.18e+03
+2026-01-23 23:42:58 [INFO]   [Newton iter 21] Error = 6.415204e+01, phi_SiC = [-0.001, 0.571] V, α_max = 2.07e+03
+2026-01-23 23:42:58 [INFO]   [Newton iter 31] Error = 1.608656e+01, phi_SiC = [-0.001, 15.485] V, α_max = 3.94e+05
+2026-01-23 23:42:58 [INFO]   [Newton iter 41] Error = 3.482640e+00, phi_SiC = [-0.001, 15.381] V, α_max = 3.94e+05
+2026-01-23 23:42:58 [INFO]   [Newton iter 51] Error = 3.073920e+00, phi_SiC = [-0.001, 15.299] V, α_max = 3.94e+05
+2026-01-23 23:42:59 [INFO]   [Newton iter 61] Error = 2.289047e+00, phi_SiC = [-0.001, 15.221] V, α_max = 3.94e+05
+2026-01-23 23:42:59 [INFO]   [Newton iter 71] Error = 1.339724e+00, phi_SiC = [-0.001, 15.177] V, α_max = 3.94e+05
+2026-01-23 23:42:59 [INFO]   [Newton iter 81] Error = 4.849132e+00, phi_SiC = [-0.001, 15.175] V, α_max = 3.94e+05
+2026-01-23 23:42:59 [INFO]   [Newton iter 91] Error = 1.309468e+01, phi_SiC = [-0.001, 15.247] V, α_max = 3.94e+05
+2026-01-23 23:43:00 [INFO]   [Newton iter 101] Error = 3.948647e+00, phi_SiC = [-0.001, 15.308] V, α_max = 3.94e+05
+2026-01-23 23:43:00 [INFO]   [Newton iter 111] Error = 7.624843e+01, phi_SiC = [-0.001, 15.382] V, α_max = 3.94e+05
+2026-01-23 23:43:00 [INFO]   [Newton iter 121] Error = 7.773187e-01, phi_SiC = [-0.001, 15.402] V, α_max = 3.94e+05
+2026-01-23 23:43:00 [INFO]   [Newton iter 131] Error = 9.317438e-02, phi_SiC = [-0.001, 15.407] V, α_max = 3.94e+05
+2026-01-23 23:43:01 [INFO]   [Newton iter 141] Error = 3.264899e-02, phi_SiC = [-0.001, 15.408] V, α_max = 3.94e+05
+2026-01-23 23:43:01 [INFO]   [Newton iter 151] Error = 1.161680e-02, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:43:01 [INFO]   [Newton iter 161] Error = 4.109868e-03, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:43:01 [INFO]   [Newton iter 171] Error = 1.453859e-03, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:43:02 [INFO]   [Newton iter 181] Error = 5.142789e-04, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:43:02 [INFO]   [Newton iter 191] Error = 1.819150e-04, phi_SiC = [-0.001, 15.409] V, α_max = 3.94e+05
+2026-01-23 23:43:02 [WARNING]   [Newton] Did not converge after 200 iterations (err = 7.139525e-05)
+2026-01-23 23:43:02 [WARNING] Stabilized Newton did not converge for V_tip = 2.4
+2026-01-23 23:43:02 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+2.40V
+2026-01-23 23:43:02 [INFO] ============================================================
+2026-01-23 23:43:02 [INFO] Solving for V_tip = 2.600 V (14/41)
+2026-01-23 23:43:02 [INFO] ============================================================
+2026-01-23 23:43:02 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:43:02 [INFO]   [Newton iter 1] Error = 3.080083e+03, phi_SiC = [0.000, 1.123] V, α_max = 7.00e-03
+2026-01-23 23:43:03 [INFO]   [Newton iter 11] Error = 7.386771e+01, phi_SiC = [-0.000, 0.869] V, α_max = 6.04e+03
+2026-01-23 23:43:03 [INFO]   [Newton iter 21] Error = 6.433876e+01, phi_SiC = [-0.001, 0.617] V, α_max = 2.48e+03
+2026-01-23 23:43:03 [INFO]   [Newton iter 31] Error = 2.916698e+02, phi_SiC = [-0.001, 15.542] V, α_max = 3.94e+05
+2026-01-23 23:43:03 [INFO]   [Newton iter 41] Error = 5.519739e+00, phi_SiC = [-0.001, 15.400] V, α_max = 3.94e+05
+2026-01-23 23:43:04 [INFO]   [Newton iter 51] Error = 9.130081e+00, phi_SiC = [-0.001, 15.319] V, α_max = 3.94e+05
+2026-01-23 23:43:04 [INFO]   [Newton iter 61] Error = 2.074723e+01, phi_SiC = [-0.001, 15.125] V, α_max = 3.94e+05
+2026-01-23 23:43:04 [INFO]   [Newton iter 71] Error = 8.500966e+01, phi_SiC = [-0.001, 14.603] V, α_max = 3.94e+05
+2026-01-23 23:43:04 [INFO]   [Newton iter 81] Error = 2.245402e+02, phi_SiC = [-0.001, 15.040] V, α_max = 3.94e+05
+2026-01-23 23:43:05 [INFO]   [Newton iter 91] Error = 7.345808e+01, phi_SiC = [-0.001, 15.042] V, α_max = 3.94e+05
+2026-01-23 23:43:05 [INFO]   [Newton iter 101] Error = 3.431065e+02, phi_SiC = [-0.001, 15.319] V, α_max = 3.94e+05
+2026-01-23 23:43:05 [INFO]   [Newton iter 111] Error = 1.064947e+02, phi_SiC = [-0.001, 15.425] V, α_max = 3.94e+05
+2026-01-23 23:43:06 [INFO]   [Newton iter 121] Error = 6.771368e+01, phi_SiC = [-0.001, 15.283] V, α_max = 3.94e+05
+2026-01-23 23:43:06 [INFO]   [Newton iter 131] Error = 3.720576e+01, phi_SiC = [-0.001, 15.312] V, α_max = 3.94e+05
+2026-01-23 23:43:06 [INFO]   [Newton iter 141] Error = 1.525011e+00, phi_SiC = [-0.001, 15.361] V, α_max = 3.94e+05
+2026-01-23 23:43:06 [INFO]   [Newton iter 151] Error = 5.308031e-01, phi_SiC = [-0.001, 15.378] V, α_max = 3.94e+05
+2026-01-23 23:43:07 [INFO]   [Newton iter 161] Error = 1.840534e-01, phi_SiC = [-0.001, 15.384] V, α_max = 3.94e+05
+2026-01-23 23:43:07 [INFO]   [Newton iter 171] Error = 6.125756e-02, phi_SiC = [-0.001, 15.386] V, α_max = 3.94e+05
+2026-01-23 23:43:07 [INFO]   [Newton iter 181] Error = 2.021976e-02, phi_SiC = [-0.001, 15.387] V, α_max = 3.94e+05
+2026-01-23 23:43:07 [INFO]   [Newton iter 191] Error = 6.672226e-03, phi_SiC = [-0.001, 15.387] V, α_max = 3.94e+05
+2026-01-23 23:43:08 [WARNING]   [Newton] Did not converge after 200 iterations (err = 2.458716e-03)
+2026-01-23 23:43:08 [WARNING] Stabilized Newton did not converge for V_tip = 2.6
+2026-01-23 23:43:08 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+2.60V
+2026-01-23 23:43:08 [INFO] ============================================================
+2026-01-23 23:43:08 [INFO] Solving for V_tip = 2.800 V (15/41)
+2026-01-23 23:43:08 [INFO] ============================================================
+2026-01-23 23:43:08 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:43:08 [INFO]   [Newton iter 1] Error = 3.209964e+03, phi_SiC = [0.000, 1.168] V, α_max = 7.00e-03
+2026-01-23 23:43:08 [INFO]   [Newton iter 11] Error = 7.386833e+01, phi_SiC = [-0.000, 0.914] V, α_max = 7.03e+03
+2026-01-23 23:43:08 [INFO]   [Newton iter 21] Error = 6.449587e+01, phi_SiC = [-0.001, 0.663] V, α_max = 2.94e+03
+2026-01-23 23:43:09 [INFO]   [Newton iter 31] Error = 5.784307e+01, phi_SiC = [-0.001, 15.525] V, α_max = 3.94e+05
+2026-01-23 23:43:09 [INFO]   [Newton iter 41] Error = 7.874069e+00, phi_SiC = [-0.001, 15.400] V, α_max = 3.94e+05
+2026-01-23 23:43:09 [INFO]   [Newton iter 51] Error = 8.520296e+00, phi_SiC = [-0.001, 15.324] V, α_max = 3.94e+05
+2026-01-23 23:43:09 [INFO]   [Newton iter 61] Error = 1.985450e+01, phi_SiC = [-0.001, 15.194] V, α_max = 3.94e+05
+2026-01-23 23:43:10 [INFO]   [Newton iter 71] Error = 2.116275e+02, phi_SiC = [-0.001, 15.208] V, α_max = 3.94e+05
+2026-01-23 23:43:10 [INFO]   [Newton iter 81] Error = 6.157587e+01, phi_SiC = [-0.001, 15.174] V, α_max = 3.94e+05
+2026-01-23 23:43:10 [INFO]   [Newton iter 91] Error = 1.598918e+02, phi_SiC = [-0.001, 15.302] V, α_max = 3.94e+05
+2026-01-23 23:43:10 [INFO]   [Newton iter 101] Error = 1.875388e+02, phi_SiC = [-0.001, 15.298] V, α_max = 3.94e+05
+2026-01-23 23:43:11 [INFO]   [Newton iter 111] Error = 3.300167e+01, phi_SiC = [-0.001, 15.408] V, α_max = 3.94e+05
+2026-01-23 23:43:11 [INFO]   [Newton iter 121] Error = 6.038801e+01, phi_SiC = [-0.001, 15.465] V, α_max = 3.94e+05
+2026-01-23 23:43:11 [INFO]   [Newton iter 131] Error = 8.830003e+01, phi_SiC = [-0.001, 15.489] V, α_max = 3.94e+05
+2026-01-23 23:43:12 [INFO]   [Newton iter 141] Error = 7.203222e+01, phi_SiC = [-0.001, 15.315] V, α_max = 3.94e+05
+2026-01-23 23:43:12 [INFO]   [Newton iter 151] Error = 5.537992e+01, phi_SiC = [-0.001, 15.087] V, α_max = 3.94e+05
+2026-01-23 23:43:12 [INFO]   [Newton iter 161] Error = 4.997334e+01, phi_SiC = [-0.001, 14.709] V, α_max = 3.94e+05
+2026-01-23 23:43:12 [INFO]   [Newton iter 171] Error = 4.173654e+01, phi_SiC = [-0.001, 14.013] V, α_max = 3.94e+05
+2026-01-23 23:43:13 [INFO]   [Newton iter 181] Error = 4.095083e+01, phi_SiC = [-0.001, 13.629] V, α_max = 3.94e+05
+2026-01-23 23:43:13 [INFO]   [Newton iter 191] Error = 2.775140e+01, phi_SiC = [-0.001, 13.634] V, α_max = 3.94e+05
+2026-01-23 23:43:13 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.888767e+02)
+2026-01-23 23:43:13 [WARNING] Stabilized Newton did not converge for V_tip = 2.8
+2026-01-23 23:43:13 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+2.80V
+2026-01-23 23:43:13 [INFO] ============================================================
+2026-01-23 23:43:13 [INFO] Solving for V_tip = 3.000 V (16/41)
+2026-01-23 23:43:13 [INFO] ============================================================
+2026-01-23 23:43:13 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:43:13 [INFO]   [Newton iter 1] Error = 3.342498e+03, phi_SiC = [0.000, 1.214] V, α_max = 7.00e-03
+2026-01-23 23:43:13 [INFO]   [Newton iter 11] Error = 7.386640e+01, phi_SiC = [-0.000, 0.959] V, α_max = 8.11e+03
+2026-01-23 23:43:14 [INFO]   [Newton iter 21] Error = 6.466059e+01, phi_SiC = [-0.001, 0.709] V, α_max = 3.48e+03
+2026-01-23 23:43:14 [INFO]   [Newton iter 31] Error = 1.107964e+02, phi_SiC = [-0.001, 15.526] V, α_max = 3.94e+05
+2026-01-23 23:43:14 [INFO]   [Newton iter 41] Error = 1.002182e+01, phi_SiC = [-0.001, 15.401] V, α_max = 3.94e+05
+2026-01-23 23:43:15 [INFO]   [Newton iter 51] Error = 1.205552e+01, phi_SiC = [-0.001, 15.329] V, α_max = 3.94e+05
+2026-01-23 23:43:15 [INFO]   [Newton iter 61] Error = 9.085044e+01, phi_SiC = [-0.001, 15.281] V, α_max = 3.94e+05
+2026-01-23 23:43:15 [INFO]   [Newton iter 71] Error = 3.341419e+02, phi_SiC = [-0.001, 15.243] V, α_max = 3.94e+05
+2026-01-23 23:43:15 [INFO]   [Newton iter 81] Error = 1.010906e+02, phi_SiC = [-0.001, 15.286] V, α_max = 3.94e+05
+2026-01-23 23:43:16 [INFO]   [Newton iter 91] Error = 4.089208e+02, phi_SiC = [-0.001, 15.259] V, α_max = 3.94e+05
+2026-01-23 23:43:16 [INFO]   [Newton iter 101] Error = 9.393757e+01, phi_SiC = [-0.001, 15.357] V, α_max = 3.94e+05
+2026-01-23 23:43:16 [INFO]   [Newton iter 111] Error = 2.503339e+00, phi_SiC = [-0.001, 15.434] V, α_max = 3.94e+05
+2026-01-23 23:43:16 [INFO]   [Newton iter 121] Error = 3.585755e-01, phi_SiC = [-0.001, 15.442] V, α_max = 3.94e+05
+2026-01-23 23:43:17 [INFO]   [Newton iter 131] Error = 9.489583e-02, phi_SiC = [-0.001, 15.445] V, α_max = 3.94e+05
+2026-01-23 23:43:17 [INFO]   [Newton iter 141] Error = 2.508220e-02, phi_SiC = [-0.001, 15.446] V, α_max = 3.94e+05
+2026-01-23 23:43:17 [INFO]   [Newton iter 151] Error = 6.587429e-03, phi_SiC = [-0.001, 15.446] V, α_max = 3.94e+05
+2026-01-23 23:43:18 [INFO]   [Newton iter 161] Error = 1.727081e-03, phi_SiC = [-0.001, 15.446] V, α_max = 3.94e+05
+2026-01-23 23:43:18 [INFO]   [Newton iter 171] Error = 4.518553e-04, phi_SiC = [-0.001, 15.446] V, α_max = 3.94e+05
+2026-01-23 23:43:18 [INFO]   [Newton iter 181] Error = 1.182104e-04, phi_SiC = [-0.001, 15.446] V, α_max = 3.94e+05
+2026-01-23 23:43:18 [INFO]   [Newton iter 191] Error = 3.092493e-05, phi_SiC = [-0.001, 15.446] V, α_max = 3.94e+05
+2026-01-23 23:43:19 [WARNING]   [Newton] Did not converge after 200 iterations (err = 9.251169e-06)
+2026-01-23 23:43:19 [WARNING] Stabilized Newton did not converge for V_tip = 3.0
+2026-01-23 23:43:19 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+3.00V
+2026-01-23 23:43:19 [INFO] ============================================================
+2026-01-23 23:43:19 [INFO] Solving for V_tip = 3.200 V (17/41)
+2026-01-23 23:43:19 [INFO] ============================================================
+2026-01-23 23:43:19 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:43:19 [INFO]   [Newton iter 1] Error = 3.477382e+03, phi_SiC = [0.000, 1.259] V, α_max = 7.00e-03
+2026-01-23 23:43:19 [INFO]   [Newton iter 11] Error = 7.386440e+01, phi_SiC = [-0.000, 1.004] V, α_max = 9.24e+03
+2026-01-23 23:43:19 [INFO]   [Newton iter 21] Error = 6.482514e+01, phi_SiC = [-0.001, 0.755] V, α_max = 4.08e+03
+2026-01-23 23:43:20 [INFO]   [Newton iter 31] Error = 2.624568e+02, phi_SiC = [-0.001, 15.615] V, α_max = 3.94e+05
+2026-01-23 23:43:20 [INFO]   [Newton iter 41] Error = 3.247385e+01, phi_SiC = [-0.001, 15.576] V, α_max = 3.94e+05
+2026-01-23 23:43:20 [INFO]   [Newton iter 51] Error = 1.292713e+01, phi_SiC = [-0.001, 15.561] V, α_max = 3.94e+05
+2026-01-23 23:43:20 [INFO]   [Newton iter 61] Error = 3.721961e+01, phi_SiC = [-0.001, 15.529] V, α_max = 3.94e+05
+2026-01-23 23:43:21 [INFO]   [Newton iter 71] Error = 2.063233e+02, phi_SiC = [-0.001, 15.116] V, α_max = 3.94e+05
+2026-01-23 23:43:21 [INFO]   [Newton iter 81] Error = 2.317650e+02, phi_SiC = [-0.001, 15.312] V, α_max = 3.94e+05
+2026-01-23 23:43:21 [INFO]   [Newton iter 91] Error = 1.283425e+02, phi_SiC = [-0.001, 15.246] V, α_max = 3.94e+05
+2026-01-23 23:43:21 [INFO]   [Newton iter 101] Error = 4.699156e+01, phi_SiC = [-0.001, 14.881] V, α_max = 3.94e+05
+2026-01-23 23:43:22 [INFO]   [Newton iter 111] Error = 2.626977e+02, phi_SiC = [-0.001, 14.539] V, α_max = 3.94e+05
+2026-01-23 23:43:22 [INFO]   [Newton iter 121] Error = 4.468727e+01, phi_SiC = [-0.001, 14.715] V, α_max = 3.94e+05
+2026-01-23 23:43:22 [INFO]   [Newton iter 131] Error = 9.622656e+01, phi_SiC = [-0.001, 15.055] V, α_max = 3.94e+05
+2026-01-23 23:43:23 [INFO]   [Newton iter 141] Error = 3.874543e+01, phi_SiC = [-0.001, 15.340] V, α_max = 3.94e+05
+2026-01-23 23:43:23 [INFO]   [Newton iter 151] Error = 2.295244e+02, phi_SiC = [-0.001, 15.534] V, α_max = 3.94e+05
+2026-01-23 23:43:23 [INFO]   [Newton iter 161] Error = 1.617986e+01, phi_SiC = [-0.001, 15.560] V, α_max = 3.94e+05
+2026-01-23 23:43:23 [INFO]   [Newton iter 171] Error = 1.882752e+02, phi_SiC = [-0.001, 15.541] V, α_max = 3.94e+05
+2026-01-23 23:43:24 [INFO]   [Newton iter 181] Error = 4.133975e+01, phi_SiC = [-0.001, 15.532] V, α_max = 3.94e+05
+2026-01-23 23:43:24 [INFO]   [Newton iter 191] Error = 2.073388e+01, phi_SiC = [-0.001, 15.542] V, α_max = 3.94e+05
+2026-01-23 23:43:24 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.308448e+00)
+2026-01-23 23:43:24 [WARNING] Stabilized Newton did not converge for V_tip = 3.2
+2026-01-23 23:43:24 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+3.20V
+2026-01-23 23:43:24 [INFO] ============================================================
+2026-01-23 23:43:24 [INFO] Solving for V_tip = 3.400 V (18/41)
+2026-01-23 23:43:24 [INFO] ============================================================
+2026-01-23 23:43:24 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:43:24 [INFO]   [Newton iter 1] Error = 3.614352e+03, phi_SiC = [0.000, 1.304] V, α_max = 7.00e-03
+2026-01-23 23:43:24 [INFO]   [Newton iter 11] Error = 7.386500e+01, phi_SiC = [-0.000, 1.049] V, α_max = 1.03e+04
+2026-01-23 23:43:25 [INFO]   [Newton iter 21] Error = 6.497729e+01, phi_SiC = [-0.001, 0.800] V, α_max = 4.78e+03
+2026-01-23 23:43:25 [INFO]   [Newton iter 31] Error = 3.369152e+02, phi_SiC = [-0.001, 15.603] V, α_max = 3.94e+05
+2026-01-23 23:43:25 [INFO]   [Newton iter 41] Error = 2.531006e+02, phi_SiC = [-0.001, 15.576] V, α_max = 3.94e+05
+2026-01-23 23:43:25 [INFO]   [Newton iter 51] Error = 1.235011e+01, phi_SiC = [-0.001, 15.560] V, α_max = 3.94e+05
+2026-01-23 23:43:26 [INFO]   [Newton iter 61] Error = 2.152315e+01, phi_SiC = [-0.001, 15.527] V, α_max = 3.94e+05
+2026-01-23 23:43:26 [INFO]   [Newton iter 71] Error = 2.377526e+02, phi_SiC = [-0.001, 15.194] V, α_max = 3.94e+05
+2026-01-23 23:43:26 [INFO]   [Newton iter 81] Error = 1.320834e+01, phi_SiC = [-0.001, 15.286] V, α_max = 3.94e+05
+2026-01-23 23:43:27 [INFO]   [Newton iter 91] Error = 9.424697e+00, phi_SiC = [-0.001, 15.297] V, α_max = 3.94e+05
+2026-01-23 23:43:27 [INFO]   [Newton iter 101] Error = 1.322950e+02, phi_SiC = [-0.001, 15.329] V, α_max = 3.94e+05
+2026-01-23 23:43:27 [INFO]   [Newton iter 111] Error = 1.462769e+02, phi_SiC = [-0.001, 15.467] V, α_max = 3.94e+05
+2026-01-23 23:43:28 [INFO]   [Newton iter 121] Error = 4.011149e+02, phi_SiC = [-0.001, 15.402] V, α_max = 3.94e+05
+2026-01-23 23:43:28 [INFO]   [Newton iter 131] Error = 1.852475e+01, phi_SiC = [-0.001, 15.477] V, α_max = 3.94e+05
+2026-01-23 23:43:28 [INFO]   [Newton iter 141] Error = 4.961597e+01, phi_SiC = [-0.001, 15.414] V, α_max = 3.94e+05
+2026-01-23 23:43:29 [INFO]   [Newton iter 151] Error = 1.634829e+02, phi_SiC = [-0.001, 15.236] V, α_max = 3.94e+05
+2026-01-23 23:43:29 [INFO]   [Newton iter 161] Error = 1.888456e+02, phi_SiC = [-0.001, 15.190] V, α_max = 3.94e+05
+2026-01-23 23:43:29 [INFO]   [Newton iter 171] Error = 3.704764e+02, phi_SiC = [-0.001, 15.242] V, α_max = 3.94e+05
+2026-01-23 23:43:29 [INFO]   [Newton iter 181] Error = 8.192803e+00, phi_SiC = [-0.001, 15.361] V, α_max = 3.94e+05
+2026-01-23 23:43:30 [INFO]   [Newton iter 191] Error = 1.412498e+02, phi_SiC = [-0.001, 15.627] V, α_max = 3.94e+05
+2026-01-23 23:43:30 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.597059e+00)
+2026-01-23 23:43:30 [WARNING] Stabilized Newton did not converge for V_tip = 3.4
+2026-01-23 23:43:30 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+3.40V
+2026-01-23 23:43:30 [INFO] ============================================================
+2026-01-23 23:43:30 [INFO] Solving for V_tip = 3.600 V (19/41)
+2026-01-23 23:43:30 [INFO] ============================================================
+2026-01-23 23:43:30 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:43:30 [INFO]   [Newton iter 1] Error = 3.753180e+03, phi_SiC = [0.000, 1.349] V, α_max = 7.00e-03
+2026-01-23 23:43:30 [INFO]   [Newton iter 11] Error = 7.386812e+01, phi_SiC = [-0.000, 1.094] V, α_max = 1.12e+04
+2026-01-23 23:43:31 [INFO]   [Newton iter 21] Error = 6.511592e+01, phi_SiC = [-0.001, 0.846] V, α_max = 5.57e+03
+2026-01-23 23:43:31 [INFO]   [Newton iter 31] Error = 3.843797e+02, phi_SiC = [-0.001, 15.597] V, α_max = 3.94e+05
+2026-01-23 23:43:31 [INFO]   [Newton iter 41] Error = 1.016678e+02, phi_SiC = [-0.001, 15.577] V, α_max = 3.94e+05
+2026-01-23 23:43:31 [INFO]   [Newton iter 51] Error = 1.966878e+02, phi_SiC = [-0.001, 15.562] V, α_max = 3.94e+05
+2026-01-23 23:43:32 [INFO]   [Newton iter 61] Error = 1.738815e+01, phi_SiC = [-0.001, 15.510] V, α_max = 3.94e+05
+2026-01-23 23:43:32 [INFO]   [Newton iter 71] Error = 2.900774e+02, phi_SiC = [-0.001, 15.185] V, α_max = 3.94e+05
+2026-01-23 23:43:32 [INFO]   [Newton iter 81] Error = 2.178757e+02, phi_SiC = [-0.001, 15.188] V, α_max = 3.94e+05
+2026-01-23 23:43:33 [INFO]   [Newton iter 91] Error = 6.729564e+01, phi_SiC = [-0.001, 15.199] V, α_max = 3.94e+05
+2026-01-23 23:43:33 [INFO]   [Newton iter 101] Error = 1.125569e+02, phi_SiC = [-0.001, 15.403] V, α_max = 3.94e+05
+2026-01-23 23:43:33 [INFO]   [Newton iter 111] Error = 2.264378e+02, phi_SiC = [-0.001, 15.468] V, α_max = 3.94e+05
+2026-01-23 23:43:33 [INFO]   [Newton iter 121] Error = 9.355318e+00, phi_SiC = [-0.001, 15.378] V, α_max = 3.94e+05
+2026-01-23 23:43:34 [INFO]   [Newton iter 131] Error = 1.300819e+01, phi_SiC = [-0.001, 15.219] V, α_max = 3.94e+05
+2026-01-23 23:43:34 [INFO]   [Newton iter 141] Error = 2.406554e+01, phi_SiC = [-0.001, 15.329] V, α_max = 3.94e+05
+2026-01-23 23:43:34 [INFO]   [Newton iter 151] Error = 2.927703e+02, phi_SiC = [-0.001, 15.447] V, α_max = 3.94e+05
+2026-01-23 23:43:34 [INFO]   [Newton iter 161] Error = 5.476712e+01, phi_SiC = [-0.001, 15.455] V, α_max = 3.94e+05
+2026-01-23 23:43:35 [INFO]   [Newton iter 171] Error = 1.891084e+00, phi_SiC = [-0.001, 15.461] V, α_max = 3.94e+05
+2026-01-23 23:43:35 [INFO]   [Newton iter 181] Error = 2.605515e-02, phi_SiC = [-0.001, 15.461] V, α_max = 3.94e+05
+2026-01-23 23:43:35 [INFO]   [Newton iter 191] Error = 6.738292e-03, phi_SiC = [-0.001, 15.461] V, α_max = 3.94e+05
+2026-01-23 23:43:36 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.992841e-03)
+2026-01-23 23:43:36 [WARNING] Stabilized Newton did not converge for V_tip = 3.6
+2026-01-23 23:43:36 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+3.60V
+2026-01-23 23:43:36 [INFO] ============================================================
+2026-01-23 23:43:36 [INFO] Solving for V_tip = 3.800 V (20/41)
+2026-01-23 23:43:36 [INFO] ============================================================
+2026-01-23 23:43:36 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:43:36 [INFO]   [Newton iter 1] Error = 3.893666e+03, phi_SiC = [0.000, 1.394] V, α_max = 7.00e-03
+2026-01-23 23:43:36 [INFO]   [Newton iter 11] Error = 7.387365e+01, phi_SiC = [-0.000, 1.139] V, α_max = 1.19e+04
+2026-01-23 23:43:36 [INFO]   [Newton iter 21] Error = 6.525071e+01, phi_SiC = [-0.001, 0.891] V, α_max = 6.47e+03
+2026-01-23 23:43:36 [INFO]   [Newton iter 31] Error = 3.657933e+02, phi_SiC = [-0.001, 15.591] V, α_max = 3.94e+05
+2026-01-23 23:43:37 [INFO]   [Newton iter 41] Error = 1.675180e+01, phi_SiC = [-0.001, 15.578] V, α_max = 3.94e+05
+2026-01-23 23:43:37 [INFO]   [Newton iter 51] Error = 1.771410e+01, phi_SiC = [-0.001, 15.560] V, α_max = 3.94e+05
+2026-01-23 23:43:37 [INFO]   [Newton iter 61] Error = 2.154771e+01, phi_SiC = [-0.001, 15.496] V, α_max = 3.94e+05
+2026-01-23 23:43:37 [INFO]   [Newton iter 71] Error = 1.297364e+01, phi_SiC = [-0.001, 15.139] V, α_max = 3.94e+05
+2026-01-23 23:43:38 [INFO]   [Newton iter 81] Error = 3.166851e+02, phi_SiC = [-0.001, 15.271] V, α_max = 3.94e+05
+2026-01-23 23:43:38 [INFO]   [Newton iter 91] Error = 4.595521e+02, phi_SiC = [-0.001, 15.352] V, α_max = 3.94e+05
+2026-01-23 23:43:38 [INFO]   [Newton iter 101] Error = 1.083964e+01, phi_SiC = [-0.001, 15.386] V, α_max = 3.94e+05
+2026-01-23 23:43:39 [INFO]   [Newton iter 111] Error = 4.093651e+01, phi_SiC = [-0.001, 15.374] V, α_max = 3.94e+05
+2026-01-23 23:43:39 [INFO]   [Newton iter 121] Error = 7.227386e+01, phi_SiC = [-0.001, 15.097] V, α_max = 3.94e+05
+2026-01-23 23:43:39 [INFO]   [Newton iter 131] Error = 1.238740e+02, phi_SiC = [-0.001, 14.532] V, α_max = 3.94e+05
+2026-01-23 23:43:40 [INFO]   [Newton iter 141] Error = 5.599248e+01, phi_SiC = [-0.001, 13.641] V, α_max = 3.94e+05
+2026-01-23 23:43:40 [INFO]   [Newton iter 151] Error = 3.999958e+01, phi_SiC = [-0.001, 12.980] V, α_max = 3.94e+05
+2026-01-23 23:43:40 [INFO]   [Newton iter 161] Error = 1.047687e+02, phi_SiC = [-0.001, 12.561] V, α_max = 3.94e+05
+2026-01-23 23:43:40 [INFO]   [Newton iter 171] Error = 3.144526e+01, phi_SiC = [-0.001, 12.864] V, α_max = 3.94e+05
+2026-01-23 23:43:41 [INFO]   [Newton iter 181] Error = 3.365836e+01, phi_SiC = [-0.001, 12.117] V, α_max = 3.94e+05
+2026-01-23 23:43:41 [INFO]   [Newton iter 191] Error = 1.172019e+02, phi_SiC = [-0.001, 11.988] V, α_max = 3.94e+05
+2026-01-23 23:43:41 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.009777e+02)
+2026-01-23 23:43:41 [WARNING] Stabilized Newton did not converge for V_tip = 3.8
+2026-01-23 23:43:41 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+3.80V
+2026-01-23 23:43:41 [INFO] ============================================================
+2026-01-23 23:43:41 [INFO] Solving for V_tip = 4.000 V (21/41)
+2026-01-23 23:43:41 [INFO] ============================================================
+2026-01-23 23:43:41 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:43:41 [INFO]   [Newton iter 1] Error = 4.035639e+03, phi_SiC = [0.000, 1.440] V, α_max = 7.00e-03
+2026-01-23 23:43:42 [INFO]   [Newton iter 11] Error = 7.387925e+01, phi_SiC = [-0.000, 1.184] V, α_max = 1.24e+04
+2026-01-23 23:43:42 [INFO]   [Newton iter 21] Error = 6.543365e+01, phi_SiC = [-0.001, 0.936] V, α_max = 7.51e+03
+2026-01-23 23:43:42 [INFO]   [Newton iter 31] Error = 4.229234e+02, phi_SiC = [-0.001, 15.557] V, α_max = 3.94e+05
+2026-01-23 23:43:42 [INFO]   [Newton iter 41] Error = 3.836170e+01, phi_SiC = [-0.001, 15.522] V, α_max = 3.94e+05
+2026-01-23 23:43:43 [INFO]   [Newton iter 51] Error = 1.572081e+02, phi_SiC = [-0.001, 15.400] V, α_max = 3.94e+05
+2026-01-23 23:43:43 [INFO]   [Newton iter 61] Error = 2.267160e+02, phi_SiC = [-0.001, 15.282] V, α_max = 3.94e+05
+2026-01-23 23:43:43 [INFO]   [Newton iter 71] Error = 1.644786e+02, phi_SiC = [-0.001, 15.194] V, α_max = 3.94e+05
+2026-01-23 23:43:44 [INFO]   [Newton iter 81] Error = 2.528776e+02, phi_SiC = [-0.001, 15.203] V, α_max = 3.94e+05
+2026-01-23 23:43:44 [INFO]   [Newton iter 91] Error = 6.891741e+01, phi_SiC = [-0.001, 15.307] V, α_max = 3.94e+05
+2026-01-23 23:43:44 [INFO]   [Newton iter 101] Error = 1.687198e+01, phi_SiC = [-0.001, 15.333] V, α_max = 3.94e+05
+2026-01-23 23:43:45 [INFO]   [Newton iter 111] Error = 3.333945e+01, phi_SiC = [-0.001, 15.350] V, α_max = 3.94e+05
+2026-01-23 23:43:45 [INFO]   [Newton iter 121] Error = 8.308737e+00, phi_SiC = [-0.001, 15.361] V, α_max = 3.94e+05
+2026-01-23 23:43:45 [INFO]   [Newton iter 131] Error = 1.340667e+02, phi_SiC = [-0.001, 15.368] V, α_max = 3.94e+05
+2026-01-23 23:43:46 [INFO]   [Newton iter 141] Error = 1.133948e+01, phi_SiC = [-0.001, 15.376] V, α_max = 3.94e+05
+2026-01-23 23:43:46 [INFO]   [Newton iter 151] Error = 3.565001e+00, phi_SiC = [-0.001, 15.383] V, α_max = 3.94e+05
+2026-01-23 23:43:46 [INFO]   [Newton iter 161] Error = 1.672856e+02, phi_SiC = [-0.001, 15.411] V, α_max = 3.94e+05
+2026-01-23 23:43:46 [INFO]   [Newton iter 171] Error = 2.010811e+00, phi_SiC = [-0.001, 15.404] V, α_max = 3.94e+05
+2026-01-23 23:43:47 [INFO]   [Newton iter 181] Error = 5.976499e+01, phi_SiC = [-0.001, 15.406] V, α_max = 3.94e+05
+2026-01-23 23:43:47 [INFO]   [Newton iter 191] Error = 2.409436e-01, phi_SiC = [-0.001, 15.408] V, α_max = 3.94e+05
+2026-01-23 23:43:47 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.186894e-01)
+2026-01-23 23:43:47 [WARNING] Stabilized Newton did not converge for V_tip = 4.0
+2026-01-23 23:43:47 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+4.00V
+2026-01-23 23:43:47 [INFO] ============================================================
+2026-01-23 23:43:47 [INFO] Solving for V_tip = 4.200 V (22/41)
+2026-01-23 23:43:47 [INFO] ============================================================
+2026-01-23 23:43:47 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:43:47 [INFO]   [Newton iter 1] Error = 4.178946e+03, phi_SiC = [0.000, 1.485] V, α_max = 7.00e-03
+2026-01-23 23:43:47 [INFO]   [Newton iter 11] Error = 7.388433e+01, phi_SiC = [-0.000, 1.231] V, α_max = 1.28e+04
+2026-01-23 23:43:48 [INFO]   [Newton iter 21] Error = 6.574499e+01, phi_SiC = [-0.001, 0.980] V, α_max = 8.62e+03
+2026-01-23 23:43:48 [INFO]   [Newton iter 31] Error = 3.651987e+02, phi_SiC = [-0.001, 15.578] V, α_max = 3.94e+05
+2026-01-23 23:43:48 [INFO]   [Newton iter 41] Error = 2.322332e+01, phi_SiC = [-0.001, 15.499] V, α_max = 3.94e+05
+2026-01-23 23:43:48 [INFO]   [Newton iter 51] Error = 6.520923e+01, phi_SiC = [-0.001, 15.440] V, α_max = 3.94e+05
+2026-01-23 23:43:49 [INFO]   [Newton iter 61] Error = 1.238301e+02, phi_SiC = [-0.001, 15.352] V, α_max = 3.94e+05
+2026-01-23 23:43:49 [INFO]   [Newton iter 71] Error = 2.495572e+02, phi_SiC = [-0.001, 15.335] V, α_max = 3.94e+05
+2026-01-23 23:43:49 [INFO]   [Newton iter 81] Error = 3.670723e+02, phi_SiC = [-0.001, 15.286] V, α_max = 3.94e+05
+2026-01-23 23:43:49 [INFO]   [Newton iter 91] Error = 2.584543e+02, phi_SiC = [-0.001, 15.276] V, α_max = 3.94e+05
+2026-01-23 23:43:50 [INFO]   [Newton iter 101] Error = 4.619912e+01, phi_SiC = [-0.001, 15.300] V, α_max = 3.94e+05
+2026-01-23 23:43:50 [INFO]   [Newton iter 111] Error = 1.527939e+00, phi_SiC = [-0.001, 15.310] V, α_max = 3.94e+05
+2026-01-23 23:43:50 [INFO]   [Newton iter 121] Error = 1.714278e+01, phi_SiC = [-0.001, 15.310] V, α_max = 3.94e+05
+2026-01-23 23:43:51 [INFO]   [Newton iter 131] Error = 3.179274e+00, phi_SiC = [-0.001, 15.310] V, α_max = 3.94e+05
+2026-01-23 23:43:51 [INFO]   [Newton iter 141] Error = 1.675326e+00, phi_SiC = [-0.001, 15.305] V, α_max = 3.94e+05
+2026-01-23 23:43:51 [INFO]   [Newton iter 151] Error = 2.290790e+01, phi_SiC = [-0.001, 15.301] V, α_max = 3.94e+05
+2026-01-23 23:43:51 [INFO]   [Newton iter 161] Error = 3.991065e+00, phi_SiC = [-0.001, 15.300] V, α_max = 3.94e+05
+2026-01-23 23:43:52 [INFO]   [Newton iter 171] Error = 6.732247e+00, phi_SiC = [-0.001, 15.298] V, α_max = 3.94e+05
+2026-01-23 23:43:52 [INFO]   [Newton iter 181] Error = 5.030101e+00, phi_SiC = [-0.001, 15.291] V, α_max = 3.94e+05
+2026-01-23 23:43:52 [INFO]   [Newton iter 191] Error = 1.880637e-01, phi_SiC = [-0.001, 15.300] V, α_max = 3.94e+05
+2026-01-23 23:43:52 [WARNING]   [Newton] Did not converge after 200 iterations (err = 2.565018e-02)
+2026-01-23 23:43:52 [WARNING] Stabilized Newton did not converge for V_tip = 4.2
+2026-01-23 23:43:52 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+4.20V
+2026-01-23 23:43:52 [INFO] ============================================================
+2026-01-23 23:43:52 [INFO] Solving for V_tip = 4.400 V (23/41)
+2026-01-23 23:43:52 [INFO] ============================================================
+2026-01-23 23:43:52 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:43:53 [INFO]   [Newton iter 1] Error = 4.323455e+03, phi_SiC = [0.000, 1.530] V, α_max = 7.00e-03
+2026-01-23 23:43:53 [INFO]   [Newton iter 11] Error = 7.388859e+01, phi_SiC = [-0.000, 1.277] V, α_max = 1.33e+04
+2026-01-23 23:43:53 [INFO]   [Newton iter 21] Error = 6.623759e+01, phi_SiC = [-0.001, 1.025] V, α_max = 9.75e+03
+2026-01-23 23:43:53 [INFO]   [Newton iter 31] Error = 3.500012e+02, phi_SiC = [-0.001, 15.575] V, α_max = 3.94e+05
+2026-01-23 23:43:54 [INFO]   [Newton iter 41] Error = 3.186708e+01, phi_SiC = [-0.001, 15.492] V, α_max = 3.94e+05
+2026-01-23 23:43:54 [INFO]   [Newton iter 51] Error = 4.192799e+01, phi_SiC = [-0.001, 15.425] V, α_max = 3.94e+05
+2026-01-23 23:43:54 [INFO]   [Newton iter 61] Error = 1.008950e+02, phi_SiC = [-0.001, 15.358] V, α_max = 3.94e+05
+2026-01-23 23:43:54 [INFO]   [Newton iter 71] Error = 2.709964e+02, phi_SiC = [-0.001, 15.368] V, α_max = 3.94e+05
+2026-01-23 23:43:55 [INFO]   [Newton iter 81] Error = 2.555840e+02, phi_SiC = [-0.001, 15.334] V, α_max = 3.94e+05
+2026-01-23 23:43:55 [INFO]   [Newton iter 91] Error = 6.336775e+01, phi_SiC = [-0.001, 15.312] V, α_max = 3.94e+05
+2026-01-23 23:43:55 [INFO]   [Newton iter 101] Error = 9.735695e+01, phi_SiC = [-0.001, 15.290] V, α_max = 3.94e+05
+2026-01-23 23:43:55 [INFO]   [Newton iter 111] Error = 4.692024e+00, phi_SiC = [-0.001, 15.280] V, α_max = 3.94e+05
+2026-01-23 23:43:56 [INFO]   [Newton iter 121] Error = 2.903941e+01, phi_SiC = [-0.001, 15.274] V, α_max = 3.94e+05
+2026-01-23 23:43:56 [INFO]   [Newton iter 131] Error = 2.757643e+00, phi_SiC = [-0.001, 15.271] V, α_max = 3.94e+05
+2026-01-23 23:43:56 [INFO]   [Newton iter 141] Error = 1.849106e+00, phi_SiC = [-0.001, 15.267] V, α_max = 3.94e+05
+2026-01-23 23:43:56 [INFO]   [Newton iter 151] Error = 1.190405e+02, phi_SiC = [-0.001, 15.269] V, α_max = 3.94e+05
+2026-01-23 23:43:57 [INFO]   [Newton iter 161] Error = 2.864160e+00, phi_SiC = [-0.001, 15.271] V, α_max = 3.94e+05
+2026-01-23 23:43:57 [INFO]   [Newton iter 171] Error = 3.018921e+00, phi_SiC = [-0.001, 15.272] V, α_max = 3.94e+05
+2026-01-23 23:43:57 [INFO]   [Newton iter 181] Error = 1.130240e+01, phi_SiC = [-0.001, 15.275] V, α_max = 3.94e+05
+2026-01-23 23:43:58 [INFO]   [Newton iter 191] Error = 4.340789e+00, phi_SiC = [-0.001, 15.281] V, α_max = 3.94e+05
+2026-01-23 23:43:58 [WARNING]   [Newton] Did not converge after 200 iterations (err = 4.745594e-01)
+2026-01-23 23:43:58 [WARNING] Stabilized Newton did not converge for V_tip = 4.4
+2026-01-23 23:43:58 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+4.40V
+2026-01-23 23:43:58 [INFO] ============================================================
+2026-01-23 23:43:58 [INFO] Solving for V_tip = 4.600 V (24/41)
+2026-01-23 23:43:58 [INFO] ============================================================
+2026-01-23 23:43:58 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:43:58 [INFO]   [Newton iter 1] Error = 4.469049e+03, phi_SiC = [0.000, 1.575] V, α_max = 7.00e-03
+2026-01-23 23:43:58 [INFO]   [Newton iter 11] Error = 7.388991e+01, phi_SiC = [-0.000, 1.324] V, α_max = 1.39e+04
+2026-01-23 23:43:58 [INFO]   [Newton iter 21] Error = 6.694919e+01, phi_SiC = [-0.001, 1.071] V, α_max = 1.08e+04
+2026-01-23 23:43:59 [INFO]   [Newton iter 31] Error = 3.270628e+02, phi_SiC = [-0.001, 15.567] V, α_max = 3.94e+05
+2026-01-23 23:43:59 [INFO]   [Newton iter 41] Error = 9.091121e+01, phi_SiC = [-0.001, 15.487] V, α_max = 3.94e+05
+2026-01-23 23:43:59 [INFO]   [Newton iter 51] Error = 9.013586e+01, phi_SiC = [-0.001, 15.413] V, α_max = 3.94e+05
+2026-01-23 23:44:00 [INFO]   [Newton iter 61] Error = 2.334683e+01, phi_SiC = [-0.001, 15.374] V, α_max = 3.94e+05
+2026-01-23 23:44:00 [INFO]   [Newton iter 71] Error = 1.820179e+02, phi_SiC = [-0.001, 15.309] V, α_max = 3.94e+05
+2026-01-23 23:44:00 [INFO]   [Newton iter 81] Error = 5.259015e+01, phi_SiC = [-0.001, 15.310] V, α_max = 3.94e+05
+2026-01-23 23:44:00 [INFO]   [Newton iter 91] Error = 3.002610e+01, phi_SiC = [-0.001, 15.305] V, α_max = 3.94e+05
+2026-01-23 23:44:01 [INFO]   [Newton iter 101] Error = 1.083882e+02, phi_SiC = [-0.001, 15.323] V, α_max = 3.94e+05
+2026-01-23 23:44:01 [INFO]   [Newton iter 111] Error = 3.403991e+02, phi_SiC = [-0.001, 15.325] V, α_max = 3.94e+05
+2026-01-23 23:44:01 [INFO]   [Newton iter 121] Error = 8.071558e+01, phi_SiC = [-0.001, 15.353] V, α_max = 3.94e+05
+2026-01-23 23:44:01 [INFO]   [Newton iter 131] Error = 3.463007e+00, phi_SiC = [-0.001, 15.478] V, α_max = 3.94e+05
+2026-01-23 23:44:02 [INFO]   [Newton iter 141] Error = 4.605746e-01, phi_SiC = [-0.001, 15.480] V, α_max = 3.94e+05
+2026-01-23 23:44:02 [INFO]   [Newton iter 151] Error = 2.083325e-01, phi_SiC = [-0.001, 15.480] V, α_max = 3.94e+05
+2026-01-23 23:44:02 [INFO]   [Newton iter 161] Error = 1.125495e-01, phi_SiC = [-0.001, 15.479] V, α_max = 3.94e+05
+2026-01-23 23:44:02 [INFO]   [Newton iter 171] Error = 9.126076e-02, phi_SiC = [-0.001, 15.479] V, α_max = 3.94e+05
+2026-01-23 23:44:03 [INFO]   [Newton iter 181] Error = 1.253439e-01, phi_SiC = [-0.001, 15.479] V, α_max = 3.94e+05
+2026-01-23 23:44:03 [INFO]   [Newton iter 191] Error = 2.813608e-01, phi_SiC = [-0.001, 15.479] V, α_max = 3.94e+05
+2026-01-23 23:44:03 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.426127e+00)
+2026-01-23 23:44:03 [WARNING] Stabilized Newton did not converge for V_tip = 4.6
+2026-01-23 23:44:03 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+4.60V
+2026-01-23 23:44:03 [INFO] ============================================================
+2026-01-23 23:44:03 [INFO] Solving for V_tip = 4.800 V (25/41)
+2026-01-23 23:44:03 [INFO] ============================================================
+2026-01-23 23:44:03 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:44:03 [INFO]   [Newton iter 1] Error = 4.615626e+03, phi_SiC = [0.000, 1.621] V, α_max = 7.00e-03
+2026-01-23 23:44:04 [INFO]   [Newton iter 11] Error = 7.388943e+01, phi_SiC = [-0.000, 1.370] V, α_max = 1.48e+04
+2026-01-23 23:44:04 [INFO]   [Newton iter 21] Error = 6.786974e+01, phi_SiC = [-0.001, 1.261] V, α_max = 1.16e+04
+2026-01-23 23:44:04 [INFO]   [Newton iter 31] Error = 2.984474e+02, phi_SiC = [-0.001, 15.551] V, α_max = 3.94e+05
+2026-01-23 23:44:04 [INFO]   [Newton iter 41] Error = 1.766153e+02, phi_SiC = [-0.001, 15.483] V, α_max = 3.94e+05
+2026-01-23 23:44:05 [INFO]   [Newton iter 51] Error = 3.317204e+02, phi_SiC = [-0.001, 15.410] V, α_max = 3.94e+05
+2026-01-23 23:44:05 [INFO]   [Newton iter 61] Error = 1.224623e+02, phi_SiC = [-0.001, 15.373] V, α_max = 3.94e+05
+2026-01-23 23:44:05 [INFO]   [Newton iter 71] Error = 1.104422e+02, phi_SiC = [-0.001, 15.319] V, α_max = 3.94e+05
+2026-01-23 23:44:06 [INFO]   [Newton iter 81] Error = 5.707066e+01, phi_SiC = [-0.001, 15.326] V, α_max = 3.94e+05
+2026-01-23 23:44:06 [INFO]   [Newton iter 91] Error = 1.052141e+02, phi_SiC = [-0.001, 15.311] V, α_max = 3.94e+05
+2026-01-23 23:44:06 [INFO]   [Newton iter 101] Error = 2.914926e+01, phi_SiC = [-0.001, 15.319] V, α_max = 3.94e+05
+2026-01-23 23:44:06 [INFO]   [Newton iter 111] Error = 6.254217e+01, phi_SiC = [-0.001, 15.306] V, α_max = 3.94e+05
+2026-01-23 23:44:07 [INFO]   [Newton iter 121] Error = 3.917014e+02, phi_SiC = [-0.001, 15.307] V, α_max = 3.94e+05
+2026-01-23 23:44:07 [INFO]   [Newton iter 131] Error = 7.706819e+01, phi_SiC = [-0.001, 15.274] V, α_max = 3.94e+05
+2026-01-23 23:44:07 [INFO]   [Newton iter 141] Error = 4.223472e-01, phi_SiC = [-0.001, 15.275] V, α_max = 3.94e+05
+2026-01-23 23:44:07 [INFO]   [Newton iter 151] Error = 7.883523e-01, phi_SiC = [-0.001, 15.276] V, α_max = 3.94e+05
+2026-01-23 23:44:08 [INFO]   [Newton iter 161] Error = 1.346176e+02, phi_SiC = [-0.001, 15.393] V, α_max = 3.94e+05
+2026-01-23 23:44:08 [INFO]   [Newton iter 171] Error = 3.409294e-01, phi_SiC = [-0.001, 15.404] V, α_max = 3.94e+05
+2026-01-23 23:44:08 [INFO]   [Newton iter 181] Error = 1.122829e-01, phi_SiC = [-0.001, 15.406] V, α_max = 3.94e+05
+2026-01-23 23:44:09 [INFO]   [Newton iter 191] Error = 3.885295e-02, phi_SiC = [-0.001, 15.406] V, α_max = 3.94e+05
+2026-01-23 23:44:09 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.529510e-02)
+2026-01-23 23:44:09 [WARNING] Stabilized Newton did not converge for V_tip = 4.8
+2026-01-23 23:44:09 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+4.80V
+2026-01-23 23:44:09 [INFO] ============================================================
+2026-01-23 23:44:09 [INFO] Solving for V_tip = 5.000 V (26/41)
+2026-01-23 23:44:09 [INFO] ============================================================
+2026-01-23 23:44:09 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:44:09 [INFO]   [Newton iter 1] Error = 4.763094e+03, phi_SiC = [0.000, 1.666] V, α_max = 7.00e-03
+2026-01-23 23:44:09 [INFO]   [Newton iter 11] Error = 7.388741e+01, phi_SiC = [-0.000, 1.416] V, α_max = 1.58e+04
+2026-01-23 23:44:09 [INFO]   [Newton iter 21] Error = 6.896743e+01, phi_SiC = [-0.001, 1.467] V, α_max = 1.22e+04
+2026-01-23 23:44:10 [INFO]   [Newton iter 31] Error = 3.310023e+02, phi_SiC = [-0.001, 15.534] V, α_max = 3.94e+05
+2026-01-23 23:44:10 [INFO]   [Newton iter 41] Error = 2.192207e+02, phi_SiC = [-0.001, 15.549] V, α_max = 3.94e+05
+2026-01-23 23:44:10 [INFO]   [Newton iter 51] Error = 2.730874e+01, phi_SiC = [-0.001, 15.538] V, α_max = 3.94e+05
+2026-01-23 23:44:11 [INFO]   [Newton iter 61] Error = 6.038845e+01, phi_SiC = [-0.001, 15.521] V, α_max = 3.94e+05
+2026-01-23 23:44:11 [INFO]   [Newton iter 71] Error = 1.715864e+02, phi_SiC = [-0.001, 15.432] V, α_max = 3.94e+05
+2026-01-23 23:44:11 [INFO]   [Newton iter 81] Error = 3.599360e+01, phi_SiC = [-0.001, 15.429] V, α_max = 3.94e+05
+2026-01-23 23:44:12 [INFO]   [Newton iter 91] Error = 2.926072e+02, phi_SiC = [-0.001, 15.267] V, α_max = 3.94e+05
+2026-01-23 23:44:12 [INFO]   [Newton iter 101] Error = 7.570108e+01, phi_SiC = [-0.001, 15.105] V, α_max = 3.94e+05
+2026-01-23 23:44:12 [INFO]   [Newton iter 111] Error = 7.116323e+01, phi_SiC = [-0.001, 14.915] V, α_max = 3.94e+05
+2026-01-23 23:44:12 [INFO]   [Newton iter 121] Error = 6.464653e+01, phi_SiC = [-0.001, 14.325] V, α_max = 3.94e+05
+2026-01-23 23:44:13 [INFO]   [Newton iter 131] Error = 4.910034e+01, phi_SiC = [-0.001, 13.576] V, α_max = 3.94e+05
+2026-01-23 23:44:13 [INFO]   [Newton iter 141] Error = 4.144032e+01, phi_SiC = [-0.001, 12.828] V, α_max = 3.94e+05
+2026-01-23 23:44:13 [INFO]   [Newton iter 151] Error = 6.669119e+01, phi_SiC = [-0.001, 12.300] V, α_max = 3.94e+05
+2026-01-23 23:44:13 [INFO]   [Newton iter 161] Error = 3.879926e+01, phi_SiC = [-0.001, 11.947] V, α_max = 3.94e+05
+2026-01-23 23:44:14 [INFO]   [Newton iter 171] Error = 6.070260e+01, phi_SiC = [-0.001, 11.659] V, α_max = 3.94e+05
+2026-01-23 23:44:14 [INFO]   [Newton iter 181] Error = 4.207926e+01, phi_SiC = [-0.001, 11.337] V, α_max = 3.94e+05
+2026-01-23 23:44:14 [INFO]   [Newton iter 191] Error = 8.906940e+01, phi_SiC = [-0.001, 11.119] V, α_max = 3.94e+05
+2026-01-23 23:44:15 [WARNING]   [Newton] Did not converge after 200 iterations (err = 7.868258e+01)
+2026-01-23 23:44:15 [WARNING] Stabilized Newton did not converge for V_tip = 5.0
+2026-01-23 23:44:15 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+5.00V
+2026-01-23 23:44:15 [INFO] ============================================================
+2026-01-23 23:44:15 [INFO] Solving for V_tip = 5.200 V (27/41)
+2026-01-23 23:44:15 [INFO] ============================================================
+2026-01-23 23:44:15 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:44:15 [INFO]   [Newton iter 1] Error = 4.911374e+03, phi_SiC = [0.000, 1.711] V, α_max = 7.00e-03
+2026-01-23 23:44:15 [INFO]   [Newton iter 11] Error = 7.388329e+01, phi_SiC = [-0.000, 1.462] V, α_max = 1.71e+04
+2026-01-23 23:44:15 [INFO]   [Newton iter 21] Error = 7.011278e+01, phi_SiC = [-0.001, 1.651] V, α_max = 1.26e+04
+2026-01-23 23:44:16 [INFO]   [Newton iter 31] Error = 2.688797e+02, phi_SiC = [-0.001, 15.558] V, α_max = 3.94e+05
+2026-01-23 23:44:16 [INFO]   [Newton iter 41] Error = 1.716029e+02, phi_SiC = [-0.001, 15.559] V, α_max = 3.94e+05
+2026-01-23 23:44:16 [INFO]   [Newton iter 51] Error = 4.691657e+01, phi_SiC = [-0.001, 15.542] V, α_max = 3.94e+05
+2026-01-23 23:44:17 [INFO]   [Newton iter 61] Error = 2.004466e+02, phi_SiC = [-0.001, 15.566] V, α_max = 3.94e+05
+2026-01-23 23:44:17 [INFO]   [Newton iter 71] Error = 1.610427e+02, phi_SiC = [-0.001, 15.490] V, α_max = 3.94e+05
+2026-01-23 23:44:17 [INFO]   [Newton iter 81] Error = 6.262049e+01, phi_SiC = [-0.001, 15.459] V, α_max = 3.94e+05
+2026-01-23 23:44:18 [INFO]   [Newton iter 91] Error = 3.480522e+01, phi_SiC = [-0.001, 15.426] V, α_max = 3.94e+05
+2026-01-23 23:44:18 [INFO]   [Newton iter 101] Error = 8.135106e+01, phi_SiC = [-0.001, 15.394] V, α_max = 3.94e+05
+2026-01-23 23:44:18 [INFO]   [Newton iter 111] Error = 1.340492e+01, phi_SiC = [-0.001, 15.329] V, α_max = 3.94e+05
+2026-01-23 23:44:18 [INFO]   [Newton iter 121] Error = 1.102516e+01, phi_SiC = [-0.001, 15.220] V, α_max = 3.94e+05
+2026-01-23 23:44:19 [INFO]   [Newton iter 131] Error = 6.679952e+00, phi_SiC = [-0.001, 15.362] V, α_max = 3.94e+05
+2026-01-23 23:44:19 [INFO]   [Newton iter 141] Error = 2.307976e+02, phi_SiC = [-0.001, 15.427] V, α_max = 3.94e+05
+2026-01-23 23:44:19 [INFO]   [Newton iter 151] Error = 9.844380e-01, phi_SiC = [-0.001, 15.448] V, α_max = 3.94e+05
+2026-01-23 23:44:20 [INFO]   [Newton iter 161] Error = 2.250486e-01, phi_SiC = [-0.001, 15.453] V, α_max = 3.94e+05
+2026-01-23 23:44:20 [INFO]   [Newton iter 171] Error = 1.800311e-01, phi_SiC = [-0.001, 15.454] V, α_max = 3.94e+05
+2026-01-23 23:44:20 [INFO]   [Newton iter 181] Error = 1.418864e-01, phi_SiC = [-0.001, 15.454] V, α_max = 3.94e+05
+2026-01-23 23:44:21 [INFO]   [Newton iter 191] Error = 1.065588e-01, phi_SiC = [-0.001, 15.454] V, α_max = 3.94e+05
+2026-01-23 23:44:21 [WARNING]   [Newton] Did not converge after 200 iterations (err = 8.090079e-02)
+2026-01-23 23:44:21 [WARNING] Stabilized Newton did not converge for V_tip = 5.2
+2026-01-23 23:44:21 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+5.20V
+2026-01-23 23:44:21 [INFO] ============================================================
+2026-01-23 23:44:21 [INFO] Solving for V_tip = 5.400 V (28/41)
+2026-01-23 23:44:21 [INFO] ============================================================
+2026-01-23 23:44:21 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:44:21 [INFO]   [Newton iter 1] Error = 5.060394e+03, phi_SiC = [0.000, 1.756] V, α_max = 7.00e-03
+2026-01-23 23:44:21 [INFO]   [Newton iter 11] Error = 7.387743e+01, phi_SiC = [-0.000, 1.507] V, α_max = 1.87e+04
+2026-01-23 23:44:22 [INFO]   [Newton iter 21] Error = 7.127819e+01, phi_SiC = [-0.001, 1.796] V, α_max = 1.31e+04
+2026-01-23 23:44:22 [INFO]   [Newton iter 31] Error = 2.754487e+02, phi_SiC = [-0.001, 15.556] V, α_max = 3.94e+05
+2026-01-23 23:44:22 [INFO]   [Newton iter 41] Error = 4.949686e+02, phi_SiC = [-0.001, 15.520] V, α_max = 3.94e+05
+2026-01-23 23:44:23 [INFO]   [Newton iter 51] Error = 2.259587e+02, phi_SiC = [-0.001, 15.541] V, α_max = 3.94e+05
+2026-01-23 23:44:23 [INFO]   [Newton iter 61] Error = 1.835268e+01, phi_SiC = [-0.001, 15.569] V, α_max = 3.94e+05
+2026-01-23 23:44:23 [INFO]   [Newton iter 71] Error = 1.939820e+02, phi_SiC = [-0.001, 15.492] V, α_max = 3.94e+05
+2026-01-23 23:44:24 [INFO]   [Newton iter 81] Error = 3.072575e+02, phi_SiC = [-0.001, 15.470] V, α_max = 3.94e+05
+2026-01-23 23:44:24 [INFO]   [Newton iter 91] Error = 3.830268e+02, phi_SiC = [-0.001, 15.473] V, α_max = 3.94e+05
+2026-01-23 23:44:24 [INFO]   [Newton iter 101] Error = 2.438669e+02, phi_SiC = [-0.001, 15.472] V, α_max = 3.94e+05
+2026-01-23 23:44:24 [INFO]   [Newton iter 111] Error = 2.479699e+02, phi_SiC = [-0.001, 15.381] V, α_max = 3.94e+05
+2026-01-23 23:44:25 [INFO]   [Newton iter 121] Error = 2.481910e+00, phi_SiC = [-0.001, 15.442] V, α_max = 3.94e+05
+2026-01-23 23:44:25 [INFO]   [Newton iter 131] Error = 1.606808e+01, phi_SiC = [-0.001, 15.467] V, α_max = 3.94e+05
+2026-01-23 23:44:25 [INFO]   [Newton iter 141] Error = 3.076922e+00, phi_SiC = [-0.001, 15.473] V, α_max = 3.94e+05
+2026-01-23 23:44:26 [INFO]   [Newton iter 151] Error = 1.256046e+00, phi_SiC = [-0.001, 15.472] V, α_max = 3.94e+05
+2026-01-23 23:44:26 [INFO]   [Newton iter 161] Error = 8.176281e-01, phi_SiC = [-0.001, 15.471] V, α_max = 3.94e+05
+2026-01-23 23:44:26 [INFO]   [Newton iter 171] Error = 2.576019e+01, phi_SiC = [-0.001, 15.470] V, α_max = 3.94e+05
+2026-01-23 23:44:27 [INFO]   [Newton iter 181] Error = 7.935215e-01, phi_SiC = [-0.001, 15.467] V, α_max = 3.94e+05
+2026-01-23 23:44:27 [INFO]   [Newton iter 191] Error = 4.819207e-02, phi_SiC = [-0.001, 15.466] V, α_max = 3.94e+05
+2026-01-23 23:44:27 [WARNING]   [Newton] Did not converge after 200 iterations (err = 5.671233e-03)
+2026-01-23 23:44:27 [WARNING] Stabilized Newton did not converge for V_tip = 5.4
+2026-01-23 23:44:27 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+5.40V
+2026-01-23 23:44:27 [INFO] ============================================================
+2026-01-23 23:44:27 [INFO] Solving for V_tip = 5.600 V (29/41)
+2026-01-23 23:44:27 [INFO] ============================================================
+2026-01-23 23:44:27 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:44:27 [INFO]   [Newton iter 1] Error = 5.210091e+03, phi_SiC = [0.000, 1.802] V, α_max = 7.00e-03
+2026-01-23 23:44:28 [INFO]   [Newton iter 11] Error = 7.386713e+01, phi_SiC = [-0.000, 1.553] V, α_max = 2.06e+04
+2026-01-23 23:44:28 [INFO]   [Newton iter 21] Error = 7.243580e+01, phi_SiC = [-0.001, 1.897] V, α_max = 1.37e+04
+2026-01-23 23:44:28 [INFO]   [Newton iter 31] Error = 2.892030e+02, phi_SiC = [-0.001, 15.549] V, α_max = 3.94e+05
+2026-01-23 23:44:28 [INFO]   [Newton iter 41] Error = 5.283634e+02, phi_SiC = [-0.001, 15.520] V, α_max = 3.94e+05
+2026-01-23 23:44:29 [INFO]   [Newton iter 51] Error = 2.511223e+02, phi_SiC = [-0.001, 15.540] V, α_max = 3.94e+05
+2026-01-23 23:44:29 [INFO]   [Newton iter 61] Error = 1.281360e+01, phi_SiC = [-0.001, 15.569] V, α_max = 3.94e+05
+2026-01-23 23:44:29 [INFO]   [Newton iter 71] Error = 6.702779e+00, phi_SiC = [-0.001, 15.487] V, α_max = 3.94e+05
+2026-01-23 23:44:30 [INFO]   [Newton iter 81] Error = 1.083902e+02, phi_SiC = [-0.001, 15.453] V, α_max = 3.94e+05
+2026-01-23 23:44:30 [INFO]   [Newton iter 91] Error = 1.599567e+02, phi_SiC = [-0.001, 15.434] V, α_max = 3.94e+05
+2026-01-23 23:44:30 [INFO]   [Newton iter 101] Error = 2.026281e+01, phi_SiC = [-0.001, 15.427] V, α_max = 3.94e+05
+2026-01-23 23:44:30 [INFO]   [Newton iter 111] Error = 9.471146e+01, phi_SiC = [-0.001, 15.442] V, α_max = 3.94e+05
+2026-01-23 23:44:31 [INFO]   [Newton iter 121] Error = 2.191742e+02, phi_SiC = [-0.001, 15.434] V, α_max = 3.94e+05
+2026-01-23 23:44:31 [INFO]   [Newton iter 131] Error = 1.202991e+02, phi_SiC = [-0.001, 15.341] V, α_max = 3.94e+05
+2026-01-23 23:44:31 [INFO]   [Newton iter 141] Error = 1.358869e+02, phi_SiC = [-0.001, 15.155] V, α_max = 3.94e+05
+2026-01-23 23:44:32 [INFO]   [Newton iter 151] Error = 2.063549e+02, phi_SiC = [-0.001, 15.185] V, α_max = 3.94e+05
+2026-01-23 23:44:32 [INFO]   [Newton iter 161] Error = 6.778994e+00, phi_SiC = [-0.001, 15.326] V, α_max = 3.94e+05
+2026-01-23 23:44:32 [INFO]   [Newton iter 171] Error = 1.246828e+02, phi_SiC = [-0.001, 15.604] V, α_max = 3.94e+05
+2026-01-23 23:44:33 [INFO]   [Newton iter 181] Error = 1.130597e+00, phi_SiC = [-0.001, 15.612] V, α_max = 3.94e+05
+2026-01-23 23:44:33 [INFO]   [Newton iter 191] Error = 3.169645e-01, phi_SiC = [-0.001, 15.616] V, α_max = 3.94e+05
+2026-01-23 23:44:33 [WARNING]   [Newton] Did not converge after 200 iterations (err = 9.791230e-02)
+2026-01-23 23:44:33 [WARNING] Stabilized Newton did not converge for V_tip = 5.6
+2026-01-23 23:44:33 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+5.60V
+2026-01-23 23:44:33 [INFO] ============================================================
+2026-01-23 23:44:33 [INFO] Solving for V_tip = 5.800 V (30/41)
+2026-01-23 23:44:33 [INFO] ============================================================
+2026-01-23 23:44:33 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:44:33 [INFO]   [Newton iter 1] Error = 5.360407e+03, phi_SiC = [0.000, 1.847] V, α_max = 7.00e-03
+2026-01-23 23:44:33 [INFO]   [Newton iter 11] Error = 7.385781e+01, phi_SiC = [-0.000, 1.597] V, α_max = 2.26e+04
+2026-01-23 23:44:34 [INFO]   [Newton iter 21] Error = 7.351728e+01, phi_SiC = [-0.001, 1.961] V, α_max = 1.44e+04
+2026-01-23 23:44:34 [INFO]   [Newton iter 31] Error = 3.109875e+02, phi_SiC = [-0.001, 15.540] V, α_max = 3.94e+05
+2026-01-23 23:44:34 [INFO]   [Newton iter 41] Error = 4.985115e+02, phi_SiC = [-0.001, 15.519] V, α_max = 3.94e+05
+2026-01-23 23:44:35 [INFO]   [Newton iter 51] Error = 2.905292e+02, phi_SiC = [-0.001, 15.540] V, α_max = 3.94e+05
+2026-01-23 23:44:35 [INFO]   [Newton iter 61] Error = 1.325837e+01, phi_SiC = [-0.001, 15.569] V, α_max = 3.94e+05
+2026-01-23 23:44:35 [INFO]   [Newton iter 71] Error = 6.439832e+00, phi_SiC = [-0.001, 15.486] V, α_max = 3.94e+05
+2026-01-23 23:44:35 [INFO]   [Newton iter 81] Error = 2.232256e+02, phi_SiC = [-0.001, 15.452] V, α_max = 3.94e+05
+2026-01-23 23:44:36 [INFO]   [Newton iter 91] Error = 1.480537e+02, phi_SiC = [-0.001, 15.430] V, α_max = 3.94e+05
+2026-01-23 23:44:36 [INFO]   [Newton iter 101] Error = 5.369273e+01, phi_SiC = [-0.001, 15.423] V, α_max = 3.94e+05
+2026-01-23 23:44:36 [INFO]   [Newton iter 111] Error = 1.859169e+02, phi_SiC = [-0.001, 15.435] V, α_max = 3.94e+05
+2026-01-23 23:44:37 [INFO]   [Newton iter 121] Error = 2.376835e+02, phi_SiC = [-0.001, 15.438] V, α_max = 3.94e+05
+2026-01-23 23:44:37 [INFO]   [Newton iter 131] Error = 9.450689e+01, phi_SiC = [-0.001, 15.354] V, α_max = 3.94e+05
+2026-01-23 23:44:37 [INFO]   [Newton iter 141] Error = 4.201016e+01, phi_SiC = [-0.001, 15.215] V, α_max = 3.94e+05
+2026-01-23 23:44:38 [INFO]   [Newton iter 151] Error = 1.348517e+02, phi_SiC = [-0.001, 15.182] V, α_max = 3.94e+05
+2026-01-23 23:44:38 [INFO]   [Newton iter 161] Error = 4.285472e+01, phi_SiC = [-0.001, 15.319] V, α_max = 3.94e+05
+2026-01-23 23:44:38 [INFO]   [Newton iter 171] Error = 4.652620e+00, phi_SiC = [-0.001, 15.603] V, α_max = 3.94e+05
+2026-01-23 23:44:38 [INFO]   [Newton iter 181] Error = 1.904319e+00, phi_SiC = [-0.001, 15.608] V, α_max = 3.94e+05
+2026-01-23 23:44:39 [INFO]   [Newton iter 191] Error = 4.151478e-01, phi_SiC = [-0.001, 15.614] V, α_max = 3.94e+05
+2026-01-23 23:44:39 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.310822e-01)
+2026-01-23 23:44:39 [WARNING] Stabilized Newton did not converge for V_tip = 5.8
+2026-01-23 23:44:39 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+5.80V
+2026-01-23 23:44:39 [INFO] ============================================================
+2026-01-23 23:44:39 [INFO] Solving for V_tip = 6.000 V (31/41)
+2026-01-23 23:44:39 [INFO] ============================================================
+2026-01-23 23:44:39 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:44:39 [INFO]   [Newton iter 1] Error = 5.511293e+03, phi_SiC = [0.000, 1.892] V, α_max = 7.00e-03
+2026-01-23 23:44:39 [INFO]   [Newton iter 11] Error = 7.385256e+01, phi_SiC = [-0.000, 1.642] V, α_max = 2.45e+04
+2026-01-23 23:44:40 [INFO]   [Newton iter 21] Error = 7.440858e+01, phi_SiC = [-0.001, 1.988] V, α_max = 1.54e+04
+2026-01-23 23:44:40 [INFO]   [Newton iter 31] Error = 2.910008e+02, phi_SiC = [-0.001, 15.535] V, α_max = 3.94e+05
+2026-01-23 23:44:40 [INFO]   [Newton iter 41] Error = 5.063906e+02, phi_SiC = [-0.001, 15.519] V, α_max = 3.94e+05
+2026-01-23 23:44:40 [INFO]   [Newton iter 51] Error = 7.606600e+01, phi_SiC = [-0.001, 15.544] V, α_max = 3.94e+05
+2026-01-23 23:44:41 [INFO]   [Newton iter 61] Error = 1.430496e+01, phi_SiC = [-0.001, 15.518] V, α_max = 3.94e+05
+2026-01-23 23:44:41 [INFO]   [Newton iter 71] Error = 9.251247e+00, phi_SiC = [-0.001, 15.478] V, α_max = 3.94e+05
+2026-01-23 23:44:41 [INFO]   [Newton iter 81] Error = 1.882490e+02, phi_SiC = [-0.001, 15.456] V, α_max = 3.94e+05
+2026-01-23 23:44:42 [INFO]   [Newton iter 91] Error = 2.004091e+02, phi_SiC = [-0.001, 15.445] V, α_max = 3.94e+05
+2026-01-23 23:44:42 [INFO]   [Newton iter 101] Error = 1.787568e+01, phi_SiC = [-0.001, 15.454] V, α_max = 3.94e+05
+2026-01-23 23:44:42 [INFO]   [Newton iter 111] Error = 1.876522e+01, phi_SiC = [-0.001, 15.479] V, α_max = 3.94e+05
+2026-01-23 23:44:43 [INFO]   [Newton iter 121] Error = 1.075162e+02, phi_SiC = [-0.001, 15.472] V, α_max = 3.94e+05
+2026-01-23 23:44:43 [INFO]   [Newton iter 131] Error = 5.220358e+00, phi_SiC = [-0.001, 15.485] V, α_max = 3.94e+05
+2026-01-23 23:44:43 [INFO]   [Newton iter 141] Error = 4.038448e+00, phi_SiC = [-0.001, 15.497] V, α_max = 3.94e+05
+2026-01-23 23:44:43 [INFO]   [Newton iter 151] Error = 4.350786e+00, phi_SiC = [-0.001, 15.434] V, α_max = 3.94e+05
+2026-01-23 23:44:44 [INFO]   [Newton iter 161] Error = 7.286331e-01, phi_SiC = [-0.001, 15.472] V, α_max = 3.94e+05
+2026-01-23 23:44:44 [INFO]   [Newton iter 171] Error = 1.742570e-01, phi_SiC = [-0.001, 15.480] V, α_max = 3.94e+05
+2026-01-23 23:44:44 [INFO]   [Newton iter 181] Error = 1.574624e-01, phi_SiC = [-0.001, 15.481] V, α_max = 3.94e+05
+2026-01-23 23:44:45 [INFO]   [Newton iter 191] Error = 6.952197e-01, phi_SiC = [-0.001, 15.482] V, α_max = 3.94e+05
+2026-01-23 23:44:45 [WARNING]   [Newton] Did not converge after 200 iterations (err = 6.574267e+01)
+2026-01-23 23:44:45 [WARNING] Stabilized Newton did not converge for V_tip = 6.0
+2026-01-23 23:44:45 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+6.00V
+2026-01-23 23:44:45 [INFO] ============================================================
+2026-01-23 23:44:45 [INFO] Solving for V_tip = 6.200 V (32/41)
+2026-01-23 23:44:45 [INFO] ============================================================
+2026-01-23 23:44:45 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:44:45 [INFO]   [Newton iter 1] Error = 5.662703e+03, phi_SiC = [0.000, 1.937] V, α_max = 7.00e-03
+2026-01-23 23:44:45 [INFO]   [Newton iter 11] Error = 7.385067e+01, phi_SiC = [-0.000, 1.687] V, α_max = 2.62e+04
+2026-01-23 23:44:45 [INFO]   [Newton iter 21] Error = 7.518839e+01, phi_SiC = [-0.001, 1.986] V, α_max = 1.66e+04
+2026-01-23 23:44:46 [INFO]   [Newton iter 31] Error = 2.505897e+02, phi_SiC = [-0.001, 15.534] V, α_max = 3.94e+05
+2026-01-23 23:44:46 [INFO]   [Newton iter 41] Error = 4.459043e+02, phi_SiC = [-0.001, 15.519] V, α_max = 3.94e+05
+2026-01-23 23:44:46 [INFO]   [Newton iter 51] Error = 2.795769e+02, phi_SiC = [-0.001, 15.541] V, α_max = 3.94e+05
+2026-01-23 23:44:47 [INFO]   [Newton iter 61] Error = 1.156503e+02, phi_SiC = [-0.001, 15.523] V, α_max = 3.94e+05
+2026-01-23 23:44:47 [INFO]   [Newton iter 71] Error = 9.555039e+00, phi_SiC = [-0.001, 15.480] V, α_max = 3.94e+05
+2026-01-23 23:44:47 [INFO]   [Newton iter 81] Error = 2.647094e+02, phi_SiC = [-0.001, 15.459] V, α_max = 3.94e+05
+2026-01-23 23:44:48 [INFO]   [Newton iter 91] Error = 5.495066e+01, phi_SiC = [-0.001, 15.450] V, α_max = 3.94e+05
+2026-01-23 23:44:48 [INFO]   [Newton iter 101] Error = 1.770170e+01, phi_SiC = [-0.001, 15.458] V, α_max = 3.94e+05
+2026-01-23 23:44:48 [INFO]   [Newton iter 111] Error = 1.603128e+01, phi_SiC = [-0.001, 15.482] V, α_max = 3.94e+05
+2026-01-23 23:44:49 [INFO]   [Newton iter 121] Error = 7.945533e+00, phi_SiC = [-0.001, 15.478] V, α_max = 3.94e+05
+2026-01-23 23:44:49 [INFO]   [Newton iter 131] Error = 4.613736e+00, phi_SiC = [-0.001, 15.490] V, α_max = 3.94e+05
+2026-01-23 23:44:50 [INFO]   [Newton iter 141] Error = 2.473240e+00, phi_SiC = [-0.001, 15.497] V, α_max = 3.94e+05
+2026-01-23 23:44:51 [INFO]   [Newton iter 151] Error = 1.207246e+00, phi_SiC = [-0.001, 15.496] V, α_max = 3.94e+05
+2026-01-23 23:44:51 [INFO]   [Newton iter 161] Error = 5.478570e-01, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:44:53 [INFO]   [Newton iter 171] Error = 2.799738e-01, phi_SiC = [-0.001, 15.492] V, α_max = 3.94e+05
+2026-01-23 23:44:54 [INFO]   [Newton iter 181] Error = 1.423297e-01, phi_SiC = [-0.001, 15.491] V, α_max = 3.94e+05
+2026-01-23 23:44:55 [INFO]   [Newton iter 191] Error = 7.411196e-02, phi_SiC = [-0.001, 15.490] V, α_max = 3.94e+05
+2026-01-23 23:44:55 [WARNING]   [Newton] Did not converge after 200 iterations (err = 4.298497e-02)
+2026-01-23 23:44:55 [WARNING] Stabilized Newton did not converge for V_tip = 6.2
+2026-01-23 23:44:55 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+6.20V
+2026-01-23 23:44:55 [INFO] ============================================================
+2026-01-23 23:44:55 [INFO] Solving for V_tip = 6.400 V (33/41)
+2026-01-23 23:44:55 [INFO] ============================================================
+2026-01-23 23:44:55 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:44:55 [INFO]   [Newton iter 1] Error = 5.814595e+03, phi_SiC = [0.000, 1.982] V, α_max = 7.00e-03
+2026-01-23 23:44:56 [INFO]   [Newton iter 11] Error = 7.385090e+01, phi_SiC = [-0.000, 1.733] V, α_max = 2.77e+04
+2026-01-23 23:44:57 [INFO]   [Newton iter 21] Error = 7.570248e+01, phi_SiC = [-0.001, 1.938] V, α_max = 1.81e+04
+2026-01-23 23:44:58 [INFO]   [Newton iter 31] Error = 2.205265e+02, phi_SiC = [-0.001, 15.533] V, α_max = 3.94e+05
+2026-01-23 23:44:58 [INFO]   [Newton iter 41] Error = 3.234355e+02, phi_SiC = [-0.001, 15.529] V, α_max = 3.94e+05
+2026-01-23 23:44:59 [INFO]   [Newton iter 51] Error = 2.756188e+02, phi_SiC = [-0.001, 15.582] V, α_max = 3.94e+05
+2026-01-23 23:44:59 [INFO]   [Newton iter 61] Error = 2.419867e+02, phi_SiC = [-0.001, 15.490] V, α_max = 3.94e+05
+2026-01-23 23:44:59 [INFO]   [Newton iter 71] Error = 1.228719e+02, phi_SiC = [-0.001, 15.431] V, α_max = 3.94e+05
+2026-01-23 23:44:59 [INFO]   [Newton iter 81] Error = 2.280326e+02, phi_SiC = [-0.001, 15.404] V, α_max = 3.94e+05
+2026-01-23 23:45:00 [INFO]   [Newton iter 91] Error = 8.552812e+01, phi_SiC = [-0.001, 15.423] V, α_max = 3.94e+05
+2026-01-23 23:45:00 [INFO]   [Newton iter 101] Error = 1.865835e+02, phi_SiC = [-0.001, 15.474] V, α_max = 3.94e+05
+2026-01-23 23:45:00 [INFO]   [Newton iter 111] Error = 1.634218e+01, phi_SiC = [-0.001, 15.444] V, α_max = 3.94e+05
+2026-01-23 23:45:00 [INFO]   [Newton iter 121] Error = 1.100460e+01, phi_SiC = [-0.001, 15.439] V, α_max = 3.94e+05
+2026-01-23 23:45:01 [INFO]   [Newton iter 131] Error = 9.759859e+01, phi_SiC = [-0.001, 15.439] V, α_max = 3.94e+05
+2026-01-23 23:45:01 [INFO]   [Newton iter 141] Error = 5.944046e+00, phi_SiC = [-0.001, 15.450] V, α_max = 3.94e+05
+2026-01-23 23:45:01 [INFO]   [Newton iter 151] Error = 1.454378e+00, phi_SiC = [-0.001, 15.500] V, α_max = 3.94e+05
+2026-01-23 23:45:02 [INFO]   [Newton iter 161] Error = 5.199522e-01, phi_SiC = [-0.001, 15.494] V, α_max = 3.94e+05
+2026-01-23 23:45:02 [INFO]   [Newton iter 171] Error = 1.979525e-01, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:45:02 [INFO]   [Newton iter 181] Error = 7.481080e-02, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:45:02 [INFO]   [Newton iter 191] Error = 2.812060e-02, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:45:03 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.168510e-02)
+2026-01-23 23:45:03 [WARNING] Stabilized Newton did not converge for V_tip = 6.4
+2026-01-23 23:45:03 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+6.40V
+2026-01-23 23:45:03 [INFO] ============================================================
+2026-01-23 23:45:03 [INFO] Solving for V_tip = 6.600 V (34/41)
+2026-01-23 23:45:03 [INFO] ============================================================
+2026-01-23 23:45:03 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:45:03 [INFO]   [Newton iter 1] Error = 5.966933e+03, phi_SiC = [0.000, 2.028] V, α_max = 7.00e-03
+2026-01-23 23:45:03 [INFO]   [Newton iter 11] Error = 7.384965e+01, phi_SiC = [-0.000, 1.778] V, α_max = 2.92e+04
+2026-01-23 23:45:03 [INFO]   [Newton iter 21] Error = 7.594509e+01, phi_SiC = [-0.001, 1.869] V, α_max = 2.00e+04
+2026-01-23 23:45:03 [INFO]   [Newton iter 31] Error = 2.052233e+02, phi_SiC = [-0.001, 15.532] V, α_max = 3.94e+05
+2026-01-23 23:45:04 [INFO]   [Newton iter 41] Error = 3.096613e+02, phi_SiC = [-0.001, 15.540] V, α_max = 3.94e+05
+2026-01-23 23:45:04 [INFO]   [Newton iter 51] Error = 4.613924e+02, phi_SiC = [-0.001, 15.574] V, α_max = 3.94e+05
+2026-01-23 23:45:04 [INFO]   [Newton iter 61] Error = 2.048755e+02, phi_SiC = [-0.001, 15.460] V, α_max = 3.94e+05
+2026-01-23 23:45:05 [INFO]   [Newton iter 71] Error = 2.181228e+02, phi_SiC = [-0.001, 15.443] V, α_max = 3.94e+05
+2026-01-23 23:45:05 [INFO]   [Newton iter 81] Error = 1.305030e+02, phi_SiC = [-0.001, 15.400] V, α_max = 3.94e+05
+2026-01-23 23:45:05 [INFO]   [Newton iter 91] Error = 1.276538e+02, phi_SiC = [-0.001, 15.425] V, α_max = 3.94e+05
+2026-01-23 23:45:05 [INFO]   [Newton iter 101] Error = 1.719793e+01, phi_SiC = [-0.001, 15.465] V, α_max = 3.94e+05
+2026-01-23 23:45:06 [INFO]   [Newton iter 111] Error = 1.610568e+01, phi_SiC = [-0.001, 15.442] V, α_max = 3.94e+05
+2026-01-23 23:45:06 [INFO]   [Newton iter 121] Error = 1.051332e+01, phi_SiC = [-0.001, 15.439] V, α_max = 3.94e+05
+2026-01-23 23:45:06 [INFO]   [Newton iter 131] Error = 1.526472e+02, phi_SiC = [-0.001, 15.439] V, α_max = 3.94e+05
+2026-01-23 23:45:06 [INFO]   [Newton iter 141] Error = 1.361039e+01, phi_SiC = [-0.001, 15.463] V, α_max = 3.94e+05
+2026-01-23 23:45:07 [INFO]   [Newton iter 151] Error = 1.321954e+00, phi_SiC = [-0.001, 15.498] V, α_max = 3.94e+05
+2026-01-23 23:45:07 [INFO]   [Newton iter 161] Error = 4.947124e-01, phi_SiC = [-0.001, 15.494] V, α_max = 3.94e+05
+2026-01-23 23:45:07 [INFO]   [Newton iter 171] Error = 1.875820e-01, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:45:07 [INFO]   [Newton iter 181] Error = 7.033686e-02, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:45:08 [INFO]   [Newton iter 191] Error = 2.634885e-02, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:45:08 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.089347e-02)
+2026-01-23 23:45:08 [WARNING] Stabilized Newton did not converge for V_tip = 6.6
+2026-01-23 23:45:08 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+6.60V
+2026-01-23 23:45:08 [INFO] ============================================================
+2026-01-23 23:45:08 [INFO] Solving for V_tip = 6.800 V (35/41)
+2026-01-23 23:45:08 [INFO] ============================================================
+2026-01-23 23:45:08 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:45:08 [INFO]   [Newton iter 1] Error = 6.119684e+03, phi_SiC = [0.000, 2.073] V, α_max = 7.00e-03
+2026-01-23 23:45:08 [INFO]   [Newton iter 11] Error = 7.384688e+01, phi_SiC = [-0.000, 1.823] V, α_max = 3.07e+04
+2026-01-23 23:45:08 [INFO]   [Newton iter 21] Error = 7.630761e+01, phi_SiC = [-0.001, 1.872] V, α_max = 2.20e+04
+2026-01-23 23:45:09 [INFO]   [Newton iter 31] Error = 2.072327e+02, phi_SiC = [-0.001, 15.530] V, α_max = 3.94e+05
+2026-01-23 23:45:09 [INFO]   [Newton iter 41] Error = 2.236792e+02, phi_SiC = [-0.001, 15.546] V, α_max = 3.94e+05
+2026-01-23 23:45:09 [INFO]   [Newton iter 51] Error = 4.132788e+02, phi_SiC = [-0.001, 15.570] V, α_max = 3.94e+05
+2026-01-23 23:45:10 [INFO]   [Newton iter 61] Error = 2.188042e+02, phi_SiC = [-0.001, 15.432] V, α_max = 3.94e+05
+2026-01-23 23:45:10 [INFO]   [Newton iter 71] Error = 3.942557e+02, phi_SiC = [-0.001, 15.444] V, α_max = 3.94e+05
+2026-01-23 23:45:10 [INFO]   [Newton iter 81] Error = 1.910084e+02, phi_SiC = [-0.001, 15.400] V, α_max = 3.94e+05
+2026-01-23 23:45:10 [INFO]   [Newton iter 91] Error = 1.884143e+02, phi_SiC = [-0.001, 15.427] V, α_max = 3.94e+05
+2026-01-23 23:45:11 [INFO]   [Newton iter 101] Error = 5.384419e+01, phi_SiC = [-0.001, 15.462] V, α_max = 3.94e+05
+2026-01-23 23:45:11 [INFO]   [Newton iter 111] Error = 1.354825e+02, phi_SiC = [-0.001, 15.442] V, α_max = 3.94e+05
+2026-01-23 23:45:11 [INFO]   [Newton iter 121] Error = 1.531202e+02, phi_SiC = [-0.001, 15.439] V, α_max = 3.94e+05
+2026-01-23 23:45:11 [INFO]   [Newton iter 131] Error = 5.806940e+00, phi_SiC = [-0.001, 15.440] V, α_max = 3.94e+05
+2026-01-23 23:45:12 [INFO]   [Newton iter 141] Error = 1.136459e+01, phi_SiC = [-0.001, 15.459] V, α_max = 3.94e+05
+2026-01-23 23:45:12 [INFO]   [Newton iter 151] Error = 1.800768e+00, phi_SiC = [-0.001, 15.498] V, α_max = 3.94e+05
+2026-01-23 23:45:12 [INFO]   [Newton iter 161] Error = 7.470254e-01, phi_SiC = [-0.001, 15.494] V, α_max = 3.94e+05
+2026-01-23 23:45:12 [INFO]   [Newton iter 171] Error = 3.546715e-01, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:45:13 [INFO]   [Newton iter 181] Error = 2.055985e-01, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:45:13 [INFO]   [Newton iter 191] Error = 1.370390e-01, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:45:13 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.012037e-01)
+2026-01-23 23:45:13 [WARNING] Stabilized Newton did not converge for V_tip = 6.8
+2026-01-23 23:45:13 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+6.80V
+2026-01-23 23:45:13 [INFO] ============================================================
+2026-01-23 23:45:13 [INFO] Solving for V_tip = 7.000 V (36/41)
+2026-01-23 23:45:13 [INFO] ============================================================
+2026-01-23 23:45:13 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:45:13 [INFO]   [Newton iter 1] Error = 6.272817e+03, phi_SiC = [0.000, 2.118] V, α_max = 7.00e-03
+2026-01-23 23:45:13 [INFO]   [Newton iter 11] Error = 7.384295e+01, phi_SiC = [-0.000, 1.869] V, α_max = 3.22e+04
+2026-01-23 23:45:14 [INFO]   [Newton iter 21] Error = 7.636488e+01, phi_SiC = [-0.001, 1.974] V, α_max = 2.39e+04
+2026-01-23 23:45:14 [INFO]   [Newton iter 31] Error = 2.371224e+02, phi_SiC = [-0.001, 15.530] V, α_max = 3.94e+05
+2026-01-23 23:45:14 [INFO]   [Newton iter 41] Error = 3.855306e+02, phi_SiC = [-0.001, 15.549] V, α_max = 3.94e+05
+2026-01-23 23:45:15 [INFO]   [Newton iter 51] Error = 4.766998e+02, phi_SiC = [-0.001, 15.567] V, α_max = 3.94e+05
+2026-01-23 23:45:15 [INFO]   [Newton iter 61] Error = 2.791062e+02, phi_SiC = [-0.001, 15.411] V, α_max = 3.94e+05
+2026-01-23 23:45:15 [INFO]   [Newton iter 71] Error = 4.206618e+02, phi_SiC = [-0.001, 15.443] V, α_max = 3.94e+05
+2026-01-23 23:45:15 [INFO]   [Newton iter 81] Error = 3.166405e+02, phi_SiC = [-0.001, 15.401] V, α_max = 3.94e+05
+2026-01-23 23:45:16 [INFO]   [Newton iter 91] Error = 3.451640e+01, phi_SiC = [-0.001, 15.429] V, α_max = 3.94e+05
+2026-01-23 23:45:16 [INFO]   [Newton iter 101] Error = 1.114823e+02, phi_SiC = [-0.001, 15.460] V, α_max = 3.94e+05
+2026-01-23 23:45:16 [INFO]   [Newton iter 111] Error = 1.585595e+02, phi_SiC = [-0.001, 15.442] V, α_max = 3.94e+05
+2026-01-23 23:45:16 [INFO]   [Newton iter 121] Error = 1.113003e+01, phi_SiC = [-0.001, 15.439] V, α_max = 3.94e+05
+2026-01-23 23:45:17 [INFO]   [Newton iter 131] Error = 3.229901e+00, phi_SiC = [-0.001, 15.440] V, α_max = 3.94e+05
+2026-01-23 23:45:17 [INFO]   [Newton iter 141] Error = 2.670191e+01, phi_SiC = [-0.001, 15.479] V, α_max = 3.94e+05
+2026-01-23 23:45:17 [INFO]   [Newton iter 151] Error = 6.718674e-01, phi_SiC = [-0.001, 15.498] V, α_max = 3.94e+05
+2026-01-23 23:45:17 [INFO]   [Newton iter 161] Error = 3.334794e-01, phi_SiC = [-0.001, 15.494] V, α_max = 3.94e+05
+2026-01-23 23:45:18 [INFO]   [Newton iter 171] Error = 2.324800e-01, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:45:18 [INFO]   [Newton iter 181] Error = 3.944179e-02, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:45:18 [INFO]   [Newton iter 191] Error = 1.956900e-02, phi_SiC = [-0.001, 15.493] V, α_max = 3.94e+05
+2026-01-23 23:45:18 [WARNING]   [Newton] Did not converge after 200 iterations (err = 9.229140e-03)
+2026-01-23 23:45:18 [WARNING] Stabilized Newton did not converge for V_tip = 7.0
+2026-01-23 23:45:18 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+7.00V
+2026-01-23 23:45:18 [INFO] ============================================================
+2026-01-23 23:45:18 [INFO] Solving for V_tip = 7.200 V (37/41)
+2026-01-23 23:45:18 [INFO] ============================================================
+2026-01-23 23:45:18 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:45:19 [INFO]   [Newton iter 1] Error = 6.426306e+03, phi_SiC = [0.000, 2.163] V, α_max = 7.00e-03
+2026-01-23 23:45:19 [INFO]   [Newton iter 11] Error = 7.383797e+01, phi_SiC = [-0.000, 1.914] V, α_max = 3.38e+04
+2026-01-23 23:45:19 [INFO]   [Newton iter 21] Error = 7.629852e+01, phi_SiC = [-0.001, 2.049] V, α_max = 2.57e+04
+2026-01-23 23:45:19 [INFO]   [Newton iter 31] Error = 3.375582e+02, phi_SiC = [-0.001, 15.529] V, α_max = 3.94e+05
+2026-01-23 23:45:20 [INFO]   [Newton iter 41] Error = 5.127450e+02, phi_SiC = [-0.001, 15.550] V, α_max = 3.94e+05
+2026-01-23 23:45:20 [INFO]   [Newton iter 51] Error = 5.115959e+02, phi_SiC = [-0.001, 15.564] V, α_max = 3.94e+05
+2026-01-23 23:45:20 [INFO]   [Newton iter 61] Error = 1.515330e+02, phi_SiC = [-0.001, 15.426] V, α_max = 3.94e+05
+2026-01-23 23:45:20 [INFO]   [Newton iter 71] Error = 3.394798e+02, phi_SiC = [-0.001, 15.438] V, α_max = 3.94e+05
+2026-01-23 23:45:21 [INFO]   [Newton iter 81] Error = 4.825227e+02, phi_SiC = [-0.001, 15.398] V, α_max = 3.94e+05
+2026-01-23 23:45:21 [INFO]   [Newton iter 91] Error = 2.146607e+02, phi_SiC = [-0.001, 15.299] V, α_max = 3.94e+05
+2026-01-23 23:45:21 [INFO]   [Newton iter 101] Error = 1.413460e+02, phi_SiC = [-0.001, 15.316] V, α_max = 3.94e+05
+2026-01-23 23:45:21 [INFO]   [Newton iter 111] Error = 1.161898e+00, phi_SiC = [-0.001, 15.321] V, α_max = 3.94e+05
+2026-01-23 23:45:22 [INFO]   [Newton iter 121] Error = 7.897322e+01, phi_SiC = [-0.001, 15.345] V, α_max = 3.94e+05
+2026-01-23 23:45:22 [INFO]   [Newton iter 131] Error = 8.444261e-01, phi_SiC = [-0.001, 15.353] V, α_max = 3.94e+05
+2026-01-23 23:45:22 [INFO]   [Newton iter 141] Error = 1.115522e+00, phi_SiC = [-0.001, 15.351] V, α_max = 3.94e+05
+2026-01-23 23:45:22 [INFO]   [Newton iter 151] Error = 1.695648e+00, phi_SiC = [-0.001, 15.351] V, α_max = 3.94e+05
+2026-01-23 23:45:23 [INFO]   [Newton iter 161] Error = 2.614614e+00, phi_SiC = [-0.001, 15.351] V, α_max = 3.94e+05
+2026-01-23 23:45:23 [INFO]   [Newton iter 171] Error = 3.381802e+00, phi_SiC = [-0.001, 15.351] V, α_max = 3.94e+05
+2026-01-23 23:45:23 [INFO]   [Newton iter 181] Error = 3.846960e+00, phi_SiC = [-0.001, 15.351] V, α_max = 3.94e+05
+2026-01-23 23:45:23 [INFO]   [Newton iter 191] Error = 4.132435e+00, phi_SiC = [-0.001, 15.351] V, α_max = 3.94e+05
+2026-01-23 23:45:24 [WARNING]   [Newton] Did not converge after 200 iterations (err = 4.295097e+00)
+2026-01-23 23:45:24 [WARNING] Stabilized Newton did not converge for V_tip = 7.2
+2026-01-23 23:45:24 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+7.20V
+2026-01-23 23:45:24 [INFO] ============================================================
+2026-01-23 23:45:24 [INFO] Solving for V_tip = 7.400 V (38/41)
+2026-01-23 23:45:24 [INFO] ============================================================
+2026-01-23 23:45:24 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:45:24 [INFO]   [Newton iter 1] Error = 6.580124e+03, phi_SiC = [0.000, 2.209] V, α_max = 7.00e-03
+2026-01-23 23:45:24 [INFO]   [Newton iter 11] Error = 7.383311e+01, phi_SiC = [-0.000, 1.960] V, α_max = 3.55e+04
+2026-01-23 23:45:25 [INFO]   [Newton iter 21] Error = 7.652786e+01, phi_SiC = [-0.001, 2.101] V, α_max = 2.72e+04
+2026-01-23 23:45:25 [INFO]   [Newton iter 31] Error = 3.818673e+02, phi_SiC = [-0.001, 15.530] V, α_max = 3.94e+05
+2026-01-23 23:45:26 [INFO]   [Newton iter 41] Error = 4.298310e+02, phi_SiC = [-0.001, 15.552] V, α_max = 3.94e+05
+2026-01-23 23:45:26 [INFO]   [Newton iter 51] Error = 4.614157e+02, phi_SiC = [-0.001, 15.562] V, α_max = 3.94e+05
+2026-01-23 23:45:26 [INFO]   [Newton iter 61] Error = 1.587416e+02, phi_SiC = [-0.001, 15.421] V, α_max = 3.94e+05
+2026-01-23 23:45:27 [INFO]   [Newton iter 71] Error = 2.680875e+02, phi_SiC = [-0.001, 15.437] V, α_max = 3.94e+05
+2026-01-23 23:45:27 [INFO]   [Newton iter 81] Error = 3.153635e+02, phi_SiC = [-0.001, 15.389] V, α_max = 3.94e+05
+2026-01-23 23:45:28 [INFO]   [Newton iter 91] Error = 2.151321e+02, phi_SiC = [-0.001, 15.296] V, α_max = 3.94e+05
+2026-01-23 23:45:28 [INFO]   [Newton iter 101] Error = 1.353783e+02, phi_SiC = [-0.001, 15.315] V, α_max = 3.94e+05
+2026-01-23 23:45:28 [INFO]   [Newton iter 111] Error = 1.160076e+01, phi_SiC = [-0.001, 15.321] V, α_max = 3.94e+05
+2026-01-23 23:45:28 [INFO]   [Newton iter 121] Error = 1.082821e+02, phi_SiC = [-0.001, 15.346] V, α_max = 3.94e+05
+2026-01-23 23:45:29 [INFO]   [Newton iter 131] Error = 1.328010e+01, phi_SiC = [-0.001, 15.354] V, α_max = 3.94e+05
+2026-01-23 23:45:29 [INFO]   [Newton iter 141] Error = 4.664311e+00, phi_SiC = [-0.001, 15.351] V, α_max = 3.94e+05
+2026-01-23 23:45:29 [INFO]   [Newton iter 151] Error = 2.227703e+00, phi_SiC = [-0.001, 15.348] V, α_max = 3.94e+05
+2026-01-23 23:45:30 [INFO]   [Newton iter 161] Error = 2.889290e+00, phi_SiC = [-0.001, 15.348] V, α_max = 3.94e+05
+2026-01-23 23:45:30 [INFO]   [Newton iter 171] Error = 3.792792e+00, phi_SiC = [-0.001, 15.348] V, α_max = 3.94e+05
+2026-01-23 23:45:30 [INFO]   [Newton iter 181] Error = 4.582070e+00, phi_SiC = [-0.001, 15.349] V, α_max = 3.94e+05
+2026-01-23 23:45:31 [INFO]   [Newton iter 191] Error = 5.180794e+00, phi_SiC = [-0.001, 15.349] V, α_max = 3.94e+05
+2026-01-23 23:45:31 [WARNING]   [Newton] Did not converge after 200 iterations (err = 5.648862e+00)
+2026-01-23 23:45:31 [WARNING] Stabilized Newton did not converge for V_tip = 7.4
+2026-01-23 23:45:31 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+7.40V
+2026-01-23 23:45:31 [INFO] ============================================================
+2026-01-23 23:45:31 [INFO] Solving for V_tip = 7.600 V (39/41)
+2026-01-23 23:45:31 [INFO] ============================================================
+2026-01-23 23:45:31 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:45:31 [INFO]   [Newton iter 1] Error = 6.734251e+03, phi_SiC = [0.000, 2.254] V, α_max = 7.00e-03
+2026-01-23 23:45:31 [INFO]   [Newton iter 11] Error = 7.382787e+01, phi_SiC = [-0.000, 2.006] V, α_max = 3.72e+04
+2026-01-23 23:45:32 [INFO]   [Newton iter 21] Error = 7.706218e+01, phi_SiC = [-0.001, 2.128] V, α_max = 2.87e+04
+2026-01-23 23:45:32 [INFO]   [Newton iter 31] Error = 3.309784e+02, phi_SiC = [-0.001, 15.537] V, α_max = 3.94e+05
+2026-01-23 23:45:32 [INFO]   [Newton iter 41] Error = 2.606350e+02, phi_SiC = [-0.001, 15.557] V, α_max = 3.94e+05
+2026-01-23 23:45:33 [INFO]   [Newton iter 51] Error = 3.576262e+02, phi_SiC = [-0.001, 15.555] V, α_max = 3.94e+05
+2026-01-23 23:45:33 [INFO]   [Newton iter 61] Error = 1.396169e+02, phi_SiC = [-0.001, 15.414] V, α_max = 3.94e+05
+2026-01-23 23:45:33 [INFO]   [Newton iter 71] Error = 3.043123e+02, phi_SiC = [-0.001, 15.404] V, α_max = 3.94e+05
+2026-01-23 23:45:33 [INFO]   [Newton iter 81] Error = 3.310875e+02, phi_SiC = [-0.001, 15.359] V, α_max = 3.94e+05
+2026-01-23 23:45:34 [INFO]   [Newton iter 91] Error = 4.302190e+02, phi_SiC = [-0.001, 15.262] V, α_max = 3.94e+05
+2026-01-23 23:45:34 [INFO]   [Newton iter 101] Error = 2.237693e+02, phi_SiC = [-0.001, 15.302] V, α_max = 3.94e+05
+2026-01-23 23:45:34 [INFO]   [Newton iter 111] Error = 9.664396e+00, phi_SiC = [-0.001, 15.323] V, α_max = 3.94e+05
+2026-01-23 23:45:35 [INFO]   [Newton iter 121] Error = 3.000817e+02, phi_SiC = [-0.001, 15.368] V, α_max = 3.94e+05
+2026-01-23 23:45:35 [INFO]   [Newton iter 131] Error = 5.012002e+01, phi_SiC = [-0.001, 15.355] V, α_max = 3.94e+05
+2026-01-23 23:45:35 [INFO]   [Newton iter 141] Error = 4.090255e+00, phi_SiC = [-0.001, 15.353] V, α_max = 3.94e+05
+2026-01-23 23:45:36 [INFO]   [Newton iter 151] Error = 3.766828e+00, phi_SiC = [-0.001, 15.353] V, α_max = 3.94e+05
+2026-01-23 23:45:36 [INFO]   [Newton iter 161] Error = 4.776939e+00, phi_SiC = [-0.001, 15.352] V, α_max = 3.94e+05
+2026-01-23 23:45:36 [INFO]   [Newton iter 171] Error = 5.462601e+00, phi_SiC = [-0.001, 15.352] V, α_max = 3.94e+05
+2026-01-23 23:45:37 [INFO]   [Newton iter 181] Error = 5.923197e+00, phi_SiC = [-0.001, 15.351] V, α_max = 3.94e+05
+2026-01-23 23:45:37 [INFO]   [Newton iter 191] Error = 6.292957e+00, phi_SiC = [-0.001, 15.351] V, α_max = 3.94e+05
+2026-01-23 23:45:37 [WARNING]   [Newton] Did not converge after 200 iterations (err = 6.586824e+00)
+2026-01-23 23:45:37 [WARNING] Stabilized Newton did not converge for V_tip = 7.6
+2026-01-23 23:45:37 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+7.60V
+2026-01-23 23:45:37 [INFO] ============================================================
+2026-01-23 23:45:37 [INFO] Solving for V_tip = 7.800 V (40/41)
+2026-01-23 23:45:37 [INFO] ============================================================
+2026-01-23 23:45:37 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:45:37 [INFO]   [Newton iter 1] Error = 6.888664e+03, phi_SiC = [0.000, 2.299] V, α_max = 7.00e-03
+2026-01-23 23:45:37 [INFO]   [Newton iter 11] Error = 7.382166e+01, phi_SiC = [-0.000, 2.052] V, α_max = 3.90e+04
+2026-01-23 23:45:38 [INFO]   [Newton iter 21] Error = 7.719419e+01, phi_SiC = [-0.001, 2.136] V, α_max = 3.02e+04
+2026-01-23 23:45:38 [INFO]   [Newton iter 31] Error = 3.013516e+02, phi_SiC = [-0.001, 15.598] V, α_max = 3.94e+05
+2026-01-23 23:45:38 [INFO]   [Newton iter 41] Error = 1.844604e+02, phi_SiC = [-0.001, 15.585] V, α_max = 3.94e+05
+2026-01-23 23:45:39 [INFO]   [Newton iter 51] Error = 4.686313e+02, phi_SiC = [-0.001, 15.572] V, α_max = 3.94e+05
+2026-01-23 23:45:39 [INFO]   [Newton iter 61] Error = 2.533611e+02, phi_SiC = [-0.001, 15.431] V, α_max = 3.94e+05
+2026-01-23 23:45:39 [INFO]   [Newton iter 71] Error = 1.684130e+02, phi_SiC = [-0.001, 15.472] V, α_max = 3.94e+05
+2026-01-23 23:45:40 [INFO]   [Newton iter 81] Error = 4.170624e+02, phi_SiC = [-0.001, 15.370] V, α_max = 3.94e+05
+2026-01-23 23:45:40 [INFO]   [Newton iter 91] Error = 2.541033e+02, phi_SiC = [-0.001, 15.381] V, α_max = 3.94e+05
+2026-01-23 23:45:41 [INFO]   [Newton iter 101] Error = 6.527277e+01, phi_SiC = [-0.001, 15.338] V, α_max = 3.94e+05
+2026-01-23 23:45:41 [INFO]   [Newton iter 111] Error = 1.144987e+01, phi_SiC = [-0.001, 15.284] V, α_max = 3.94e+05
+2026-01-23 23:45:42 [INFO]   [Newton iter 121] Error = 1.508960e+02, phi_SiC = [-0.001, 15.296] V, α_max = 3.94e+05
+2026-01-23 23:45:42 [INFO]   [Newton iter 131] Error = 1.603455e+01, phi_SiC = [-0.001, 15.284] V, α_max = 3.94e+05
+2026-01-23 23:45:43 [INFO]   [Newton iter 141] Error = 6.578223e+01, phi_SiC = [-0.001, 15.258] V, α_max = 3.94e+05
+2026-01-23 23:45:43 [INFO]   [Newton iter 151] Error = 7.388117e+01, phi_SiC = [-0.001, 15.308] V, α_max = 3.94e+05
+2026-01-23 23:45:43 [INFO]   [Newton iter 161] Error = 9.442129e+00, phi_SiC = [-0.001, 15.277] V, α_max = 3.94e+05
+2026-01-23 23:45:43 [INFO]   [Newton iter 171] Error = 7.634126e+01, phi_SiC = [-0.001, 15.335] V, α_max = 3.94e+05
+2026-01-23 23:45:44 [INFO]   [Newton iter 181] Error = 1.078476e+02, phi_SiC = [-0.001, 15.255] V, α_max = 3.94e+05
+2026-01-23 23:45:44 [INFO]   [Newton iter 191] Error = 2.211379e+02, phi_SiC = [-0.001, 15.255] V, α_max = 3.94e+05
+2026-01-23 23:45:45 [WARNING]   [Newton] Did not converge after 200 iterations (err = 1.680712e+02)
+2026-01-23 23:45:45 [WARNING] Stabilized Newton did not converge for V_tip = 7.8
+2026-01-23 23:45:45 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+7.80V
+2026-01-23 23:45:45 [INFO] ============================================================
+2026-01-23 23:45:45 [INFO] Solving for V_tip = 8.000 V (41/41)
+2026-01-23 23:45:45 [INFO] ============================================================
+2026-01-23 23:45:45 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:45:45 [INFO]   [Newton iter 1] Error = 7.043346e+03, phi_SiC = [0.000, 2.344] V, α_max = 7.00e-03
+2026-01-23 23:45:45 [INFO]   [Newton iter 11] Error = 7.381607e+01, phi_SiC = [-0.000, 2.098] V, α_max = 4.09e+04
+2026-01-23 23:45:45 [INFO]   [Newton iter 21] Error = 7.782875e+01, phi_SiC = [-0.001, 2.124] V, α_max = 3.18e+04
+2026-01-23 23:45:46 [INFO]   [Newton iter 31] Error = 3.875732e+02, phi_SiC = [-0.001, 15.610] V, α_max = 3.94e+05
+2026-01-23 23:45:46 [INFO]   [Newton iter 41] Error = 1.386990e+02, phi_SiC = [-0.001, 15.513] V, α_max = 3.94e+05
+2026-01-23 23:45:46 [INFO]   [Newton iter 51] Error = 4.534926e+02, phi_SiC = [-0.001, 15.525] V, α_max = 3.94e+05
+2026-01-23 23:45:47 [INFO]   [Newton iter 61] Error = 3.346330e+01, phi_SiC = [-0.001, 15.522] V, α_max = 3.94e+05
+2026-01-23 23:45:47 [INFO]   [Newton iter 71] Error = 7.866694e+01, phi_SiC = [-0.001, 15.473] V, α_max = 3.94e+05
+2026-01-23 23:45:47 [INFO]   [Newton iter 81] Error = 4.537563e+02, phi_SiC = [-0.001, 15.395] V, α_max = 3.94e+05
+2026-01-23 23:45:48 [INFO]   [Newton iter 91] Error = 1.084778e+02, phi_SiC = [-0.001, 15.284] V, α_max = 3.94e+05
+2026-01-23 23:45:48 [INFO]   [Newton iter 101] Error = 2.500389e+02, phi_SiC = [-0.001, 15.226] V, α_max = 3.94e+05
+2026-01-23 23:45:48 [INFO]   [Newton iter 111] Error = 1.539663e+02, phi_SiC = [-0.001, 15.201] V, α_max = 3.94e+05
+2026-01-23 23:45:49 [INFO]   [Newton iter 121] Error = 2.047783e+01, phi_SiC = [-0.001, 15.209] V, α_max = 3.94e+05
+2026-01-23 23:45:49 [INFO]   [Newton iter 131] Error = 1.209972e+02, phi_SiC = [-0.001, 15.210] V, α_max = 3.94e+05
+2026-01-23 23:45:49 [INFO]   [Newton iter 141] Error = 3.432959e+01, phi_SiC = [-0.001, 15.179] V, α_max = 3.94e+05
+2026-01-23 23:45:50 [INFO]   [Newton iter 151] Error = 6.361159e+01, phi_SiC = [-0.001, 15.063] V, α_max = 3.94e+05
+2026-01-23 23:45:50 [INFO]   [Newton iter 161] Error = 7.542595e+01, phi_SiC = [-0.001, 14.955] V, α_max = 3.94e+05
+2026-01-23 23:45:50 [INFO]   [Newton iter 171] Error = 2.869200e+01, phi_SiC = [-0.001, 14.872] V, α_max = 3.94e+05
+2026-01-23 23:45:51 [INFO]   [Newton iter 181] Error = 4.081143e+01, phi_SiC = [-0.001, 14.830] V, α_max = 3.94e+05
+2026-01-23 23:45:51 [INFO]   [Newton iter 191] Error = 2.245794e+02, phi_SiC = [-0.001, 14.670] V, α_max = 3.94e+05
+2026-01-23 23:45:51 [WARNING]   [Newton] Did not converge after 200 iterations (err = 4.759909e+01)
+2026-01-23 23:45:51 [WARNING] Stabilized Newton did not converge for V_tip = 8.0
+2026-01-23 23:45:51 [INFO] Saved results to DOS_comparison/DOS_QE/R40_H4/V_tip_+8.00V
+2026-01-23 23:45:51 [INFO] Finished simulation at 2026-01-23 23:45:51.629564, duration: 0:03:28.369875

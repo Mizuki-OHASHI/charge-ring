@@ -24,8 +24,13 @@ from main_fast_dos import main
 NUM_PROCESSES = 2
 BASE_DIR = "DOS_comparison"
 
-# DOS CSV ファイルパス (AFLOW)
-DOS_CSV_PATH = "/Users/m_ohashi/Projects/sugimoto-lab/mp_api/dos_csv/carrier_vs_phi_aflow.csv"
+# DOS CSV ファイルパス
+DOS_CSV_DIR = "/Users/m_ohashi/Projects/sugimoto-lab/mp_api/dos_csv"
+DOS_CSV_PATHS = {
+    "MP": f"{DOS_CSV_DIR}/carrier_vs_phi_mp.csv",
+    "QE": f"{DOS_CSV_DIR}/carrier_vs_phi_qe.csv",
+    "AFLOW": f"{DOS_CSV_DIR}/carrier_vs_phi_aflow.csv",
+}
 
 # 物性値 (job_controller.py から)
 BASE_PARAMS = {
@@ -33,7 +38,7 @@ BASE_PARAMS = {
     "tip_height": 4.0,
     "l_sio2": 5.0,
     "Nd": 1e16,
-    "sigma_s": 5e11,
+    "sigma_s": 1e12,
     "T": 300.0,
     "plot_fermi": False,
     "assume_full_ionization": False,
@@ -48,22 +53,28 @@ BASE_PARAMS = {
 # V_tip 範囲 (負と正を分けて実行)
 V_TIP_RANGES = ["-8:0:0.2", "0:8:0.2"]
 
-# モデル定義
+# モデル定義 (4モデル × 2範囲 = 8ジョブ)
+# Feenstra (放物線近似) + 3種類のDOS
 MODELS = {
     "Feenstra": {
         "model": "Feenstra",
         "assume_full_ionization": False,
         "dos_csv": None,
     },
-    "Boltzmann": {
-        "model": "Boltzmann",
-        "assume_full_ionization": True,  # Boltzmann は完全イオン化
-        "dos_csv": None,
-    },
-    "DOS": {
+    "DOS_MP": {
         "model": "DOS",
         "assume_full_ionization": False,
-        "dos_csv": DOS_CSV_PATH,
+        "dos_csv": DOS_CSV_PATHS["MP"],
+    },
+    "DOS_QE": {
+        "model": "DOS",
+        "assume_full_ionization": False,
+        "dos_csv": DOS_CSV_PATHS["QE"],
+    },
+    "DOS_AFLOW": {
+        "model": "DOS",
+        "assume_full_ionization": False,
+        "dos_csv": DOS_CSV_PATHS["AFLOW"],
     },
 }
 
@@ -80,32 +91,30 @@ def get_output_dir(model_name: str) -> str:
     return os.path.join(BASE_DIR, model_name, params_str)
 
 
-def is_job_completed(out_dir: str) -> bool:
-    """ジョブが完了しているか確認"""
+def is_job_completed(out_dir: str, v_tip_range: str) -> bool:
+    """ジョブが完了しているか確認
+
+    Args:
+        out_dir: Output directory
+        v_tip_range: V_tip range string (e.g., "-8:0:0.2")
+    """
     if not os.path.isdir(out_dir):
         return False
 
-    params_file = os.path.join(out_dir, "parameters.json")
-    if not os.path.isfile(params_file):
+    # Parse V_tip range to get expected values
+    from main_fast_dos import parse_range_input
+    try:
+        expected_vtips = parse_range_input(v_tip_range)
+    except Exception:
         return False
 
-    try:
-        with open(params_file, "r") as f:
-            params = json.load(f)
-
-        v_tips = params.get("simulation", {}).get("V_tips", [])
-        if not v_tips:
+    # Check if all expected V_tip directories exist
+    for v_tip in expected_vtips:
+        v_tip_dir = os.path.join(out_dir, f"V_tip_{v_tip:+.2f}V")
+        if not os.path.isdir(v_tip_dir):
             return False
 
-        for v_tip in v_tips:
-            v_tip_dir = os.path.join(out_dir, f"V_tip_{v_tip:+.2f}V")
-            if not os.path.isdir(v_tip_dir):
-                return False
-
-        return True
-
-    except (json.JSONDecodeError, KeyError, TypeError):
-        return False
+    return True
 
 
 def run_single_job(args):
@@ -141,22 +150,13 @@ def filter_incomplete_jobs(args_list: list[dict]) -> tuple[list[dict], int, int]
     incomplete = []
     completed_count = 0
 
-    # out_dir ごとにグループ化して確認
-    seen_dirs = set()
     for args in args_list:
         out_dir = args["out_dir"]
-        if out_dir in seen_dirs:
-            # 同じ out_dir は既にチェック済み
-            if is_job_completed(out_dir):
-                completed_count += 1
-            else:
-                incomplete.append(args)
+        v_tip_range = args["V_tip"]
+        if is_job_completed(out_dir, v_tip_range):
+            completed_count += 1
         else:
-            seen_dirs.add(out_dir)
-            if is_job_completed(out_dir):
-                completed_count += 1
-            else:
-                incomplete.append(args)
+            incomplete.append(args)
 
     return incomplete, completed_count, len(args_list)
 
@@ -275,8 +275,8 @@ def run_plot(vtip_str: str):
     if n_plots == 1:
         axes = [axes]
 
-    colors = {"Feenstra": "C0", "Boltzmann": "C1", "DOS": "C2"}
-    linestyles = {"Feenstra": "-", "Boltzmann": "--", "DOS": ":"}
+    colors = {"Feenstra": "C0", "DOS_MP": "C1", "DOS_QE": "C2", "DOS_AFLOW": "C3"}
+    linestyles = {"Feenstra": "-", "DOS_MP": "--", "DOS_QE": "-.", "DOS_AFLOW": ":"}
 
     for i, vtip in enumerate(vtip_plot):
         ax = axes[i]

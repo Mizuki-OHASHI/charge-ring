@@ -200,6 +200,399 @@ def subsample_for_interpolation(phi, values, n_target=50):
     return phi[indices], values[indices]
 
 
+def update_rho_from_interpolators(
+    u_gf, rho_gf, fes, msh, dos_interpolators, V_c, C0, assume_full_ionization, phys
+):
+    """Update charge density GridFunction using DOS interpolators
+
+    Only updates DOFs in SiC region. DOFs outside SiC remain zero.
+
+    Args:
+        u_gf: Current potential GridFunction (dimensionless)
+        rho_gf: Charge density GridFunction to update (dimensionless)
+        fes: Finite element space
+        msh: Mesh
+        dos_interpolators: (n_interp, p_interp, Ndp_interp)
+        V_c: Characteristic voltage [V]
+        C0: Charge density coefficient
+        assume_full_ionization: If True, use Nd instead of Ndp
+        phys: Physical parameters
+
+    Raises:
+        ValueError: If phi values in SiC region are outside interpolation range
+    """
+    n_interp, p_interp, Ndp_interp = dos_interpolators
+
+    # Get DOFs in SiC region only
+    sic_dofs = fes.GetDofs(msh.Materials("sic"))
+    sic_indices = np.where(sic_dofs)[0]
+
+    # Get potential values at SiC DOFs
+    u_vec = u_gf.vec.FV().NumPy()
+    u_sic = u_vec[sic_indices]
+
+    # Convert dimensionless u to phi [V]
+    phi_V = u_sic * V_c
+
+    # Check if phi is within interpolation range and clamp
+    phi_min = n_interp.x.min()
+    phi_max = n_interp.x.max()
+    phi_V = np.clip(phi_V, phi_min, phi_max)
+
+    # Evaluate n, p, Ndp using interpolation (cm^-3)
+    n_cm3 = n_interp(phi_V)
+    p_cm3 = p_interp(phi_V)
+
+    if assume_full_ionization:
+        Ndp_cm3 = np.full_like(phi_V, phys.Nd / 1e6)  # m^-3 -> cm^-3
+    else:
+        Ndp_cm3 = Ndp_interp(phi_V)
+
+    # Convert to m^-3 and compute rho
+    n_m3 = n_cm3 * 1e6
+    p_m3 = p_cm3 * 1e6
+    Ndp_m3 = Ndp_cm3 * 1e6
+
+    # rho = p + Ndp - n (in m^-3), then multiply by C0 for dimensionless
+    rho_sic = C0 * (p_m3 + Ndp_m3 - n_m3)
+
+    # Initialize rho to zero everywhere, then set SiC values
+    rho_gf.vec.FV().NumPy()[:] = 0.0
+    rho_gf.vec.FV().NumPy()[sic_indices] = rho_sic
+
+
+def setup_dos_picard_forms(fes, epsilon_r, phys, V_c, L_c, geom, msh):
+    """Set up weak forms for DOS Picard iteration
+
+    Returns:
+        a_lin: BilinearForm (left-hand side, linear part)
+        f_rho: LinearForm placeholder (will be updated with rho)
+        rho_gf: GridFunction for charge density
+        sigma_s_dimless: Surface charge density (dimensionless)
+        C0: Charge density coefficient
+    """
+    w = fes.TrialFunction()
+    v = fes.TestFunction()
+    r = ng.x
+
+    # Coefficients
+    C0 = (const.e * L_c**2) / (const.epsilon_0 * V_c)
+    lambda_ff = 1 / (geom.region_radius * 1e-9 / L_c)
+    sigma_s_dimless = (phys.sigma_s * const.e * L_c) / (const.epsilon_0 * V_c)
+
+    # Create GridFunction for charge density (defined on SiC region)
+    rho_gf = ng.GridFunction(fes, name="rho_dimless")
+    rho_gf.vec[:] = 0.0
+
+    # Bilinear form (linear in u)
+    a_lin = ng.BilinearForm(fes)
+    a_lin += epsilon_r * ng.grad(w) * ng.grad(v) * r * ng.dx
+    a_lin += epsilon_r * lambda_ff * w * v * r * ng.ds("far-field")
+
+    # Linear form (right-hand side with rho and sigma_s)
+    f_rho = ng.LinearForm(fes)
+    f_rho += rho_gf * v * r * ng.dx(definedon=msh.Materials("sic"))
+    f_rho += sigma_s_dimless * v * r * ng.ds("sic/sio2")
+
+    return a_lin, f_rho, rho_gf, C0
+
+
+def solve_with_picard_dos(
+    fes, u, msh, epsilon_r, phys, V_c, L_c, geom,
+    dos_interpolators, assume_full_ionization,
+    V_tip, maxerr=1e-10, maxit=200, omega=0.3
+):
+    """Solve Poisson equation with DOS charge density using Picard iteration
+
+    Args:
+        fes: Finite element space
+        u: GridFunction for potential (will be modified)
+        msh: Mesh
+        epsilon_r: Relative permittivity CoefficientFunction
+        phys: Physical parameters
+        V_c: Characteristic voltage [V]
+        L_c: Characteristic length [m]
+        geom: Geometric parameters
+        dos_interpolators: (n_interp, p_interp, Ndp_interp)
+        assume_full_ionization: If True, use Nd instead of Ndp
+        V_tip: Tip voltage [V]
+        maxerr: Convergence tolerance
+        maxit: Maximum iterations
+        omega: Underrelaxation factor (0 < omega <= 1)
+
+    Returns:
+        converged: True if converged
+        iterations: Number of iterations
+    """
+    logger.info(f"--- Starting Picard iteration for DOS mode (omega={omega}) ---")
+
+    # Set up forms
+    a_lin, f_rho, rho_gf, C0 = setup_dos_picard_forms(
+        fes, epsilon_r, phys, V_c, L_c, geom, msh
+    )
+
+    # Determine free DOFs (excluding Dirichlet boundaries)
+    freedofs = fes.FreeDofs()
+    freedofs &= ~fes.GetDofs(msh.Boundaries("ground"))
+    freedofs &= ~fes.GetDofs(msh.Boundaries("tip"))
+
+    # Assemble bilinear form (constant throughout iteration)
+    a_lin.Assemble()
+
+    # Create temporary GridFunctions
+    u_old = ng.GridFunction(fes)
+    u_new = ng.GridFunction(fes)
+
+    for iteration in range(maxit):
+        # Save old solution
+        u_old.vec.data = u.vec
+
+        # Update rho based on current u
+        update_rho_from_interpolators(
+            u, rho_gf, fes, msh, dos_interpolators, V_c, C0,
+            assume_full_ionization, phys
+        )
+
+        # Assemble right-hand side
+        f_rho.Assemble()
+
+        # Create temporary GridFunction with BCs
+        u_bc = ng.GridFunction(fes)
+        u_bc.Set(0, definedon=msh.Boundaries("ground"))
+        u_bc.Set(V_tip / V_c, definedon=msh.Boundaries("tip"))
+
+        # Compute residual r = f - A*u_bc
+        res = f_rho.vec.CreateVector()
+        res.data = f_rho.vec - a_lin.mat * u_bc.vec
+
+        # Solve for correction: A * delta_u = res
+        u_new.vec.data = u_bc.vec
+        u_new.vec.data += a_lin.mat.Inverse(freedofs, inverse="sparsecholesky") * res
+
+        # Apply underrelaxation: u = omega * u_new + (1 - omega) * u_old
+        u.vec.data = omega * u_new.vec + (1 - omega) * u_old.vec
+
+        # Check convergence
+        diff = u.vec.CreateVector()
+        diff.data = u.vec - u_old.vec
+        err = ng.sqrt(ng.InnerProduct(diff, diff))
+
+        if iteration % 20 == 0 or err < maxerr:
+            # Also log phi range in SiC for debugging
+            sic_dofs = fes.GetDofs(msh.Materials("sic"))
+            sic_indices = np.where(sic_dofs)[0]
+            phi_sic = u.vec.FV().NumPy()[sic_indices] * V_c
+            logger.info(f"  [Picard iter {iteration + 1}] Error = {err:.6e}, phi_SiC = [{phi_sic.min():.3f}, {phi_sic.max():.3f}] V")
+
+        if err < maxerr:
+            logger.info(f"  [Picard] Converged in {iteration + 1} iterations (err = {err:.6e})")
+            return True, iteration + 1
+
+    logger.warning(f"  [Picard] Did not converge after {maxit} iterations (err = {err:.6e})")
+    return False, maxit
+
+
+def update_newton_coefficients(
+    u_gf, alpha_gf, beta_gf, fes, msh, dos_interpolators, V_c, C0, assume_full_ionization, phys
+):
+    """Update α and β coefficients for stabilized Newton iteration
+
+    The linearized equation is:
+        ∫ ε∇u·∇v dx + ∫ α * u * v dx = ∫ β * v dx + surface terms
+
+    where:
+        α = (n + p) / kT * C0 * V_c  (stabilization coefficient)
+        β = ρ_k + α * u_k            (source term including linearization correction)
+
+    This is derived from linearizing ρ(φ) ≈ ρ(φ_k) + dρ/dφ|_k * (φ - φ_k)
+    where dρ/dφ ≈ -(n + p) / kT (non-degenerate approximation)
+
+    Args:
+        u_gf: Current potential GridFunction (dimensionless)
+        alpha_gf: Stabilization coefficient GridFunction (dimensionless, to be updated)
+        beta_gf: Source term GridFunction (dimensionless, to be updated)
+        fes: Finite element space
+        msh: Mesh
+        dos_interpolators: (n_interp, p_interp, Ndp_interp)
+        V_c: Characteristic voltage [V]
+        C0: Charge density coefficient
+        assume_full_ionization: If True, use Nd instead of Ndp
+        phys: Physical parameters
+    """
+    n_interp, p_interp, Ndp_interp = dos_interpolators
+    kT_V = phys.kTeV  # kT in [eV] = [V]
+
+    # Get DOFs in SiC region only
+    sic_dofs = fes.GetDofs(msh.Materials("sic"))
+    sic_indices = np.where(sic_dofs)[0]
+
+    # Get potential values at SiC DOFs
+    u_vec = u_gf.vec.FV().NumPy()
+    u_sic = u_vec[sic_indices]
+
+    # Convert dimensionless u to phi [V]
+    phi_V = u_sic * V_c
+
+    # Clamp to interpolation range
+    phi_min = n_interp.x.min()
+    phi_max = n_interp.x.max()
+    phi_V_clipped = np.clip(phi_V, phi_min, phi_max)
+
+    # Evaluate n, p, Ndp using interpolation (cm^-3)
+    n_cm3 = n_interp(phi_V_clipped)
+    p_cm3 = p_interp(phi_V_clipped)
+
+    if assume_full_ionization:
+        Ndp_cm3 = np.full_like(phi_V_clipped, phys.Nd / 1e6)  # m^-3 -> cm^-3
+    else:
+        Ndp_cm3 = Ndp_interp(phi_V_clipped)
+
+    # Convert to m^-3
+    n_m3 = n_cm3 * 1e6
+    p_m3 = p_cm3 * 1e6
+    Ndp_m3 = Ndp_cm3 * 1e6
+
+    # ρ = p + Ndp - n (in m^-3)
+    rho_m3 = p_m3 + Ndp_m3 - n_m3
+
+    # α = (n + p) / kT * C0 * V_c (dimensionless stabilization)
+    # Note: C0 has units [m^-3]^{-1} (approximately), so α is dimensionless
+    alpha_sic = C0 * (n_m3 + p_m3) / kT_V * V_c
+
+    # ρ_dimless = C0 * rho_m3
+    rho_dimless = C0 * rho_m3
+
+    # β = ρ_k + α * u_k (linearization correction)
+    # Use clipped u for consistency (rho and alpha are computed from clipped phi)
+    u_sic_clipped = phi_V_clipped / V_c
+    beta_sic = rho_dimless + alpha_sic * u_sic_clipped
+
+    # Update GridFunctions (zero outside SiC)
+    alpha_gf.vec.FV().NumPy()[:] = 0.0
+    alpha_gf.vec.FV().NumPy()[sic_indices] = alpha_sic
+
+    beta_gf.vec.FV().NumPy()[:] = 0.0
+    beta_gf.vec.FV().NumPy()[sic_indices] = beta_sic
+
+
+def solve_with_stabilized_newton_dos(
+    fes, u, msh, epsilon_r, phys, V_c, L_c, geom,
+    dos_interpolators, assume_full_ionization,
+    V_tip, maxerr=1e-10, maxit=100, omega=1.0
+):
+    """Solve Poisson equation with DOS charge density using stabilized Newton iteration
+
+    Uses linearization of ρ(φ) to add a stabilization term to the bilinear form.
+    This prevents the oscillations seen in plain Picard iteration.
+
+    Args:
+        fes: Finite element space
+        u: GridFunction for potential (will be modified)
+        msh: Mesh
+        epsilon_r: Relative permittivity CoefficientFunction
+        phys: Physical parameters
+        V_c: Characteristic voltage [V]
+        L_c: Characteristic length [m]
+        geom: Geometric parameters
+        dos_interpolators: (n_interp, p_interp, Ndp_interp)
+        assume_full_ionization: If True, use Nd instead of Ndp
+        V_tip: Tip voltage [V]
+        maxerr: Convergence tolerance
+        maxit: Maximum iterations
+        omega: Relaxation factor (default 1.0, no relaxation)
+
+    Returns:
+        converged: True if converged
+        iterations: Number of iterations
+    """
+    logger.info(f"--- Starting stabilized Newton iteration for DOS mode ---")
+
+    w = fes.TrialFunction()
+    v = fes.TestFunction()
+    r = ng.x
+
+    # Coefficients
+    C0 = (const.e * L_c**2) / (const.epsilon_0 * V_c)
+    lambda_ff = 1 / (geom.region_radius * 1e-9 / L_c)
+    sigma_s_dimless = (phys.sigma_s * const.e * L_c) / (const.epsilon_0 * V_c)
+
+    # Create GridFunctions for linearization coefficients
+    alpha_gf = ng.GridFunction(fes, name="alpha")  # Stabilization coefficient
+    beta_gf = ng.GridFunction(fes, name="beta")    # Source term
+    alpha_gf.vec[:] = 0.0
+    beta_gf.vec[:] = 0.0
+
+    # Determine free DOFs
+    freedofs = fes.FreeDofs()
+    freedofs &= ~fes.GetDofs(msh.Boundaries("ground"))
+    freedofs &= ~fes.GetDofs(msh.Boundaries("tip"))
+
+    # GridFunctions for iteration
+    u_old = ng.GridFunction(fes)
+    u_new = ng.GridFunction(fes)
+
+    for iteration in range(maxit):
+        u_old.vec.data = u.vec
+
+        # Update α and β based on current u
+        update_newton_coefficients(
+            u, alpha_gf, beta_gf, fes, msh, dos_interpolators, V_c, C0,
+            assume_full_ionization, phys
+        )
+
+        # Set up bilinear form with stabilization term
+        # ∫ ε∇u·∇v dx + ∫ α * u * v dx (only in SiC region)
+        a_stab = ng.BilinearForm(fes)
+        a_stab += epsilon_r * ng.grad(w) * ng.grad(v) * r * ng.dx
+        a_stab += epsilon_r * lambda_ff * w * v * r * ng.ds("far-field")
+        a_stab += alpha_gf * w * v * r * ng.dx(definedon=msh.Materials("sic"))
+        a_stab.Assemble()
+
+        # Set up linear form (right-hand side)
+        # ∫ β * v dx + ∫ σ_s * v ds
+        f_stab = ng.LinearForm(fes)
+        f_stab += beta_gf * v * r * ng.dx(definedon=msh.Materials("sic"))
+        f_stab += sigma_s_dimless * v * r * ng.ds("sic/sio2")
+        f_stab.Assemble()
+
+        # Apply Dirichlet BCs
+        u_bc = ng.GridFunction(fes)
+        u_bc.Set(0, definedon=msh.Boundaries("ground"))
+        u_bc.Set(V_tip / V_c, definedon=msh.Boundaries("tip"))
+
+        # Solve: A * u_new = f - A * u_bc|_Dirichlet
+        res = f_stab.vec.CreateVector()
+        res.data = f_stab.vec - a_stab.mat * u_bc.vec
+        u_new.vec.data = u_bc.vec
+        u_new.vec.data += a_stab.mat.Inverse(freedofs, inverse="sparsecholesky") * res
+
+        # Apply relaxation
+        u.vec.data = omega * u_new.vec + (1 - omega) * u_old.vec
+
+        # Check convergence
+        diff = u.vec.CreateVector()
+        diff.data = u.vec - u_old.vec
+        err = ng.sqrt(ng.InnerProduct(diff, diff))
+
+        if iteration % 10 == 0 or err < maxerr:
+            sic_dofs = fes.GetDofs(msh.Materials("sic"))
+            sic_indices = np.where(sic_dofs)[0]
+            phi_sic = u.vec.FV().NumPy()[sic_indices] * V_c
+            alpha_sic = alpha_gf.vec.FV().NumPy()[sic_indices]
+            logger.info(
+                f"  [Newton iter {iteration + 1}] Error = {err:.6e}, "
+                f"phi_SiC = [{phi_sic.min():.3f}, {phi_sic.max():.3f}] V, "
+                f"α_max = {alpha_sic.max():.2e}"
+            )
+
+        if err < maxerr:
+            logger.info(f"  [Newton] Converged in {iteration + 1} iterations (err = {err:.6e})")
+            return True, iteration + 1
+
+    logger.warning(f"  [Newton] Did not converge after {maxit} iterations (err = {err:.6e})")
+    return False, maxit
+
+
 def find_fermi_level(
     params: PhysicalParameters, out_dir: str, plot: bool = False
 ) -> float:
@@ -466,26 +859,30 @@ def run_fem_simulation(
 
     # Load DOS interpolators if in DOS mode
     dos_interpolators = None
+    use_picard_dos = False
     if dos_csv is not None:
         logger.info(f"Loading DOS interpolators from {dos_csv}")
         dos_interpolators = load_carrier_interpolators(dos_csv)
         logger.info("DOS interpolators loaded successfully")
+        use_picard_dos = True
 
-    # Define weak form (once, will be reused)
-    a = _setup_weak_form(
-        fes,
-        epsilon_r,
-        phys,
-        V_c,
-        L_c,
-        homotopy_charge,
-        homotopy_sigma,
-        geom,
-        msh,
-        Feenstra,
-        assume_full_ionization,
-        dos_interpolators=dos_interpolators,
-    )
+    # Define weak form (for non-DOS modes)
+    a = None
+    if not use_picard_dos:
+        a = _setup_weak_form(
+            fes,
+            epsilon_r,
+            phys,
+            V_c,
+            L_c,
+            homotopy_charge,
+            homotopy_sigma,
+            geom,
+            msh,
+            Feenstra,
+            assume_full_ionization,
+            dos_interpolators=None,
+        )
 
     # Loop through V_tip values
     for i, V_tip in enumerate(V_tip_sorted):
@@ -497,19 +894,35 @@ def run_fem_simulation(
         u.Set(0, definedon=msh.Boundaries("ground"))  # type: ignore
         u.Set(V_tip / V_c, definedon=msh.Boundaries("tip"))  # type: ignore
 
-        if i == 0 and abs(V_tip) > 1e-6:
-            # First voltage: full procedure (linear warm-start + homotopy)
-            logger.info("First V_tip: performing full initialization...")
-            _warm_start_with_linear_solve(fes, u, epsilon_r, V_tip, V_c, geom, msh)
-            solve_with_homotopy(
-                a, u, fes, msh, homotopy_charge, homotopy_sigma, maxerr=maxerr
+        if use_picard_dos:
+            # DOS mode: use stabilized Newton iteration
+            if i == 0 and abs(V_tip) > 1e-6:
+                # First voltage: warm start with linear solve
+                logger.info("First V_tip: performing linear warm-start...")
+                _warm_start_with_linear_solve(fes, u, epsilon_r, V_tip, V_c, geom, msh)
+
+            converged, iters = solve_with_stabilized_newton_dos(
+                fes, u, msh, epsilon_r, phys, V_c, L_c, geom,
+                dos_interpolators, assume_full_ionization,
+                V_tip, maxerr=maxerr, maxit=200
             )
+            if not converged:
+                logger.warning(f"Stabilized Newton did not converge for V_tip = {V_tip}")
         else:
-            # Subsequent voltages: try direct Newton with fallback
-            logger.info("Using previous solution as warm start...")
-            solve_with_direct_newton(
-                a, u, fes, msh, homotopy_charge, homotopy_sigma, maxerr=maxerr
-            )
+            # Non-DOS mode: use Newton with homotopy
+            if i == 0 and abs(V_tip) > 1e-6:
+                # First voltage: full procedure (linear warm-start + homotopy)
+                logger.info("First V_tip: performing full initialization...")
+                _warm_start_with_linear_solve(fes, u, epsilon_r, V_tip, V_c, geom, msh)
+                solve_with_homotopy(
+                    a, u, fes, msh, homotopy_charge, homotopy_sigma, maxerr=maxerr
+                )
+            else:
+                # Subsequent voltages: try direct Newton with fallback
+                logger.info("Using previous solution as warm start...")
+                solve_with_direct_newton(
+                    a, u, fes, msh, homotopy_charge, homotopy_sigma, maxerr=maxerr
+                )
 
         # Save results in subdirectory
         out_subdir = os.path.join(out_dir, f"V_tip_{V_tip:+.2f}V")

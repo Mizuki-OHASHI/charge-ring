@@ -1,0 +1,121 @@
+2026-01-23 22:52:15 [INFO] Started simulation at 2026-01-23 22:52:15.263849
+2026-01-23 22:52:15 [INFO] Processing V_tip values in order: [0.0, 0.2, 0.4, 0.6, 0.8, 1.0]
+2026-01-23 22:52:15 [INFO] Creating mesh (this will be reused for all V_tip values)...
+2026-01-23 22:52:15 [INFO] Geometry defined with:
+2026-01-23 22:52:15 [INFO]   - Domain radius: 500.00
+2026-01-23 22:52:15 [INFO]   - SiC depth: 195.00
+2026-01-23 22:52:15 [INFO]   - SiO2 thickness: 5.00
+2026-01-23 22:52:15 [INFO]   - Vacuum height: 200.00
+2026-01-23 22:52:15 [INFO]   - Tip radius: 40.00
+2026-01-23 22:52:15 [INFO]   - Tip height: 4.00
+2026-01-23 22:52:15 [INFO] Checking geometry integrity...
+2026-01-23 22:52:15 [INFO]   - Number of points defined: 17
+2026-01-23 22:52:15 [INFO] Starting mesh generation...
+2026-01-23 22:52:15 [INFO]   (This may take a while for complex geometries...)
+2026-01-23 22:52:15 [INFO] Mesh generation completed
+2026-01-23 22:52:15 [INFO] Mesh generated with 15327 elements and 7833 vertices
+2026-01-23 22:52:15 [INFO] Loading DOS interpolators from /Users/m_ohashi/Projects/sugimoto-lab/mp_api/dos_csv/carrier_vs_phi_aflow.csv
+2026-01-23 22:52:15 [INFO] DOS interpolators loaded successfully
+2026-01-23 22:52:15 [INFO] ============================================================
+2026-01-23 22:52:15 [INFO] Solving for V_tip = 0.000 V (1/6)
+2026-01-23 22:52:15 [INFO] ============================================================
+2026-01-23 22:52:15 [INFO] --- Starting Picard iteration for DOS mode (omega=0.3) ---
+2026-01-23 22:52:15 [INFO]   [Picard iter 1] Error = 3.014543e+03, phi_SiC = [0.000, 1.058] V
+2026-01-23 22:52:16 [INFO]   [Picard iter 21] Error = 6.122952e+04, phi_SiC = [-46.331, 0.000] V
+2026-01-23 22:52:16 [INFO]   [Picard iter 41] Error = 4.423459e+05, phi_SiC = [-358.607, 0.000] V
+2026-01-23 22:52:16 [INFO]   [Picard iter 61] Error = 4.531274e+05, phi_SiC = [-571.633, 0.000] V
+2026-01-23 22:52:17 [INFO]   [Picard iter 81] Error = 3.098716e+06, phi_SiC = [-3578.717, 0.000] V
+2026-01-23 22:52:17 [INFO]   [Picard iter 101] Error = 5.166179e+05, phi_SiC = [-1028.339, 0.000] V
+2026-01-23 22:52:17 [INFO]   [Picard iter 121] Error = 2.438943e+04, phi_SiC = [-37.590, 0.000] V
+2026-01-23 22:52:17 [INFO]   [Picard iter 141] Error = 6.109184e+05, phi_SiC = [-1216.681, 0.000] V
+2026-01-23 22:52:18 [INFO]   [Picard iter 161] Error = 8.356118e+04, phi_SiC = [-139.189, 0.000] V
+2026-01-23 22:52:18 [INFO]   [Picard iter 181] Error = 9.898292e+04, phi_SiC = [-177.080, 0.000] V
+2026-01-23 22:52:18 [WARNING]   [Picard] Did not converge after 200 iterations (err = 3.747898e+04)
+2026-01-23 22:52:18 [WARNING] Picard iteration did not converge for V_tip = 0.0
+2026-01-23 22:52:18 [INFO] Saved results to test_dos_aflow/V_tip_+0.00V
+2026-01-23 22:52:18 [INFO] ============================================================
+2026-01-23 22:52:18 [INFO] Solving for V_tip = 0.200 V (2/6)
+2026-01-23 22:52:18 [INFO] ============================================================
+2026-01-23 22:52:18 [INFO] --- Starting Picard iteration for DOS mode (omega=0.3) ---
+2026-01-23 22:52:18 [INFO]   [Picard iter 1] Error = 3.031239e+03, phi_SiC = [0.000, 1.059] V
+2026-01-23 22:52:19 [INFO]   [Picard iter 21] Error = 6.150322e+04, phi_SiC = [-46.456, 0.000] V
+2026-01-23 22:52:19 [INFO]   [Picard iter 41] Error = 4.351600e+05, phi_SiC = [-352.683, 0.000] V
+2026-01-23 22:52:19 [INFO]   [Picard iter 61] Error = 6.786178e+05, phi_SiC = [-830.515, 0.000] V
+2026-01-23 22:52:20 [INFO]   [Picard iter 81] Error = 1.210155e+06, phi_SiC = [-1593.901, 0.000] V
+2026-01-23 22:52:20 [INFO]   [Picard iter 101] Error = 6.509497e+04, phi_SiC = [-123.133, 0.000] V
+2026-01-23 22:52:20 [INFO]   [Picard iter 121] Error = 1.882837e+06, phi_SiC = [-2358.226, 0.000] V
+2026-01-23 22:52:20 [INFO]   [Picard iter 141] Error = 4.710042e+04, phi_SiC = [-108.534, 0.246] V
+2026-01-23 22:52:21 [INFO]   [Picard iter 161] Error = 1.126372e+05, phi_SiC = [-166.255, 0.000] V
+2026-01-23 22:52:21 [INFO]   [Picard iter 181] Error = 4.229334e+04, phi_SiC = [-64.073, 0.000] V
+2026-01-23 22:52:21 [WARNING]   [Picard] Did not converge after 200 iterations (err = 1.259905e+06)
+2026-01-23 22:52:21 [WARNING] Picard iteration did not converge for V_tip = 0.2
+2026-01-23 22:52:21 [INFO] Saved results to test_dos_aflow/V_tip_+0.20V
+2026-01-23 22:52:21 [INFO] ============================================================
+2026-01-23 22:52:21 [INFO] Solving for V_tip = 0.400 V (3/6)
+2026-01-23 22:52:21 [INFO] ============================================================
+2026-01-23 22:52:21 [INFO] --- Starting Picard iteration for DOS mode (omega=0.3) ---
+2026-01-23 22:52:21 [INFO]   [Picard iter 1] Error = 3.048720e+03, phi_SiC = [0.000, 1.060] V
+2026-01-23 22:52:22 [INFO]   [Picard iter 21] Error = 6.177649e+04, phi_SiC = [-46.582, 0.000] V
+2026-01-23 22:52:22 [INFO]   [Picard iter 41] Error = 4.249956e+05, phi_SiC = [-343.595, 0.000] V
+2026-01-23 22:52:22 [INFO]   [Picard iter 61] Error = 1.018888e+06, phi_SiC = [-1197.532, 0.000] V
+2026-01-23 22:52:23 [INFO]   [Picard iter 81] Error = 1.737212e+05, phi_SiC = [-360.286, 0.000] V
+2026-01-23 22:52:23 [INFO]   [Picard iter 101] Error = 1.948894e+04, phi_SiC = [-30.363, 0.000] V
+2026-01-23 22:52:23 [INFO]   [Picard iter 121] Error = 2.364998e+04, phi_SiC = [-66.536, 0.371] V
+2026-01-23 22:52:24 [INFO]   [Picard iter 141] Error = 5.474418e+04, phi_SiC = [-68.536, 0.000] V
+2026-01-23 22:52:24 [INFO]   [Picard iter 161] Error = 3.512480e+04, phi_SiC = [-54.412, 0.000] V
+2026-01-23 22:52:24 [INFO]   [Picard iter 181] Error = 1.728271e+06, phi_SiC = [-2701.985, 0.000] V
+2026-01-23 22:52:24 [WARNING]   [Picard] Did not converge after 200 iterations (err = 1.292673e+06)
+2026-01-23 22:52:24 [WARNING] Picard iteration did not converge for V_tip = 0.4
+2026-01-23 22:52:24 [INFO] Saved results to test_dos_aflow/V_tip_+0.40V
+2026-01-23 22:52:24 [INFO] ============================================================
+2026-01-23 22:52:24 [INFO] Solving for V_tip = 0.600 V (4/6)
+2026-01-23 22:52:24 [INFO] ============================================================
+2026-01-23 22:52:24 [INFO] --- Starting Picard iteration for DOS mode (omega=0.3) ---
+2026-01-23 22:52:24 [INFO]   [Picard iter 1] Error = 3.066974e+03, phi_SiC = [0.000, 1.061] V
+2026-01-23 22:52:25 [INFO]   [Picard iter 21] Error = 6.204915e+04, phi_SiC = [-46.708, 0.000] V
+2026-01-23 22:52:25 [INFO]   [Picard iter 41] Error = 4.071762e+05, phi_SiC = [-327.061, 0.000] V
+2026-01-23 22:52:25 [INFO]   [Picard iter 61] Error = 1.672664e+06, phi_SiC = [-1814.002, 0.000] V
+2026-01-23 22:52:26 [INFO]   [Picard iter 81] Error = 1.910595e+05, phi_SiC = [-388.267, 0.000] V
+2026-01-23 22:52:26 [INFO]   [Picard iter 101] Error = 6.686494e+04, phi_SiC = [-83.606, 0.000] V
+2026-01-23 22:52:26 [INFO]   [Picard iter 121] Error = 1.233817e+05, phi_SiC = [-227.906, 0.000] V
+2026-01-23 22:52:27 [INFO]   [Picard iter 141] Error = 8.868189e+03, phi_SiC = [-9.325, 0.650] V
+2026-01-23 22:52:27 [INFO]   [Picard iter 161] Error = 3.747412e+04, phi_SiC = [-58.875, 0.000] V
+2026-01-23 22:52:27 [INFO]   [Picard iter 181] Error = 3.496160e+04, phi_SiC = [-46.438, 0.000] V
+2026-01-23 22:52:27 [WARNING]   [Picard] Did not converge after 200 iterations (err = 3.760814e+05)
+2026-01-23 22:52:27 [WARNING] Picard iteration did not converge for V_tip = 0.6
+2026-01-23 22:52:27 [INFO] Saved results to test_dos_aflow/V_tip_+0.60V
+2026-01-23 22:52:27 [INFO] ============================================================
+2026-01-23 22:52:27 [INFO] Solving for V_tip = 0.800 V (5/6)
+2026-01-23 22:52:27 [INFO] ============================================================
+2026-01-23 22:52:27 [INFO] --- Starting Picard iteration for DOS mode (omega=0.3) ---
+2026-01-23 22:52:27 [INFO]   [Picard iter 1] Error = 3.085986e+03, phi_SiC = [0.000, 1.063] V
+2026-01-23 22:52:28 [INFO]   [Picard iter 21] Error = 6.232095e+04, phi_SiC = [-46.834, 0.000] V
+2026-01-23 22:52:28 [INFO]   [Picard iter 41] Error = 3.753390e+05, phi_SiC = [-301.099, 0.000] V
+2026-01-23 22:52:28 [INFO]   [Picard iter 61] Error = 1.680239e+06, phi_SiC = [-1971.498, 0.000] V
+2026-01-23 22:52:29 [INFO]   [Picard iter 81] Error = 7.121346e+04, phi_SiC = [-173.521, 0.000] V
+2026-01-23 22:52:29 [INFO]   [Picard iter 101] Error = 9.209536e+03, phi_SiC = [-10.612, 1.098] V
+2026-01-23 22:52:29 [INFO]   [Picard iter 121] Error = 1.057446e+04, phi_SiC = [-11.078, 0.000] V
+2026-01-23 22:52:30 [INFO]   [Picard iter 141] Error = 2.890185e+05, phi_SiC = [-406.839, 0.000] V
+2026-01-23 22:52:30 [INFO]   [Picard iter 161] Error = 1.517353e+05, phi_SiC = [-210.416, 0.000] V
+2026-01-23 22:52:30 [INFO]   [Picard iter 181] Error = 1.107676e+05, phi_SiC = [-179.618, 0.000] V
+2026-01-23 22:52:30 [WARNING]   [Picard] Did not converge after 200 iterations (err = 2.440359e+05)
+2026-01-23 22:52:30 [WARNING] Picard iteration did not converge for V_tip = 0.8
+2026-01-23 22:52:30 [INFO] Saved results to test_dos_aflow/V_tip_+0.80V
+2026-01-23 22:52:30 [INFO] ============================================================
+2026-01-23 22:52:30 [INFO] Solving for V_tip = 1.000 V (6/6)
+2026-01-23 22:52:30 [INFO] ============================================================
+2026-01-23 22:52:30 [INFO] --- Starting Picard iteration for DOS mode (omega=0.3) ---
+2026-01-23 22:52:31 [INFO]   [Picard iter 1] Error = 3.105743e+03, phi_SiC = [0.000, 1.064] V
+2026-01-23 22:52:31 [INFO]   [Picard iter 21] Error = 6.259175e+04, phi_SiC = [-46.959, 0.000] V
+2026-01-23 22:52:31 [INFO]   [Picard iter 41] Error = 3.310243e+05, phi_SiC = [-277.075, 0.000] V
+2026-01-23 22:52:31 [INFO]   [Picard iter 61] Error = 5.038886e+06, phi_SiC = [-4450.882, 0.000] V
+2026-01-23 22:52:32 [INFO]   [Picard iter 81] Error = 1.630745e+06, phi_SiC = [-1699.374, 0.000] V
+2026-01-23 22:52:32 [INFO]   [Picard iter 101] Error = 1.092159e+06, phi_SiC = [-1339.904, 0.000] V
+2026-01-23 22:52:32 [INFO]   [Picard iter 121] Error = 1.243807e+06, phi_SiC = [-2085.007, 0.000] V
+2026-01-23 22:52:33 [INFO]   [Picard iter 141] Error = 1.003146e+07, phi_SiC = [-5576.258, 0.000] V
+2026-01-23 22:52:33 [INFO]   [Picard iter 161] Error = 6.130932e+04, phi_SiC = [-113.720, 0.000] V
+2026-01-23 22:52:33 [INFO]   [Picard iter 181] Error = 1.686305e+05, phi_SiC = [-237.823, 0.000] V
+2026-01-23 22:52:34 [WARNING]   [Picard] Did not converge after 200 iterations (err = 1.911272e+07)
+2026-01-23 22:52:34 [WARNING] Picard iteration did not converge for V_tip = 1.0
+2026-01-23 22:52:34 [INFO] Saved results to test_dos_aflow/V_tip_+1.00V
+2026-01-23 22:52:34 [INFO] Finished simulation at 2026-01-23 22:52:34.046721, duration: 0:00:18.782872

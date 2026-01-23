@@ -1,0 +1,51 @@
+2026-01-23 23:06:51 [INFO] Started simulation at 2026-01-23 23:06:51.702435
+2026-01-23 23:06:51 [INFO] Processing V_tip values in order: [-1.0]
+2026-01-23 23:06:51 [INFO] Creating mesh (this will be reused for all V_tip values)...
+2026-01-23 23:06:51 [INFO] Geometry defined with:
+2026-01-23 23:06:51 [INFO]   - Domain radius: 500.00
+2026-01-23 23:06:51 [INFO]   - SiC depth: 195.00
+2026-01-23 23:06:51 [INFO]   - SiO2 thickness: 5.00
+2026-01-23 23:06:51 [INFO]   - Vacuum height: 200.00
+2026-01-23 23:06:51 [INFO]   - Tip radius: 45.00
+2026-01-23 23:06:51 [INFO]   - Tip height: 8.00
+2026-01-23 23:06:51 [INFO] Checking geometry integrity...
+2026-01-23 23:06:51 [INFO]   - Number of points defined: 17
+2026-01-23 23:06:51 [INFO] Starting mesh generation...
+2026-01-23 23:06:51 [INFO]   (This may take a while for complex geometries...)
+2026-01-23 23:06:52 [INFO] Mesh generation completed
+2026-01-23 23:06:52 [INFO] Mesh generated with 15615 elements and 7984 vertices
+2026-01-23 23:06:52 [INFO] Loading DOS interpolators from /Users/m_ohashi/Projects/sugimoto-lab/mp_api/dos_csv/carrier_vs_phi_aflow.csv
+2026-01-23 23:06:52 [INFO] DOS interpolators loaded successfully
+2026-01-23 23:06:52 [INFO] ============================================================
+2026-01-23 23:06:52 [INFO] Solving for V_tip = -1.000 V (1/1)
+2026-01-23 23:06:52 [INFO] ============================================================
+2026-01-23 23:06:52 [INFO] First V_tip: performing linear warm-start...
+2026-01-23 23:06:52 [INFO] Performing warm-start with linear Poisson equation...
+2026-01-23 23:06:52 [INFO]   [Linear Warm-up] Solved at V_tip = -0.25 V
+2026-01-23 23:06:52 [INFO]   [Linear Warm-up] Solved at V_tip = -0.50 V
+2026-01-23 23:06:52 [INFO]   [Linear Warm-up] Solved at V_tip = -0.75 V
+2026-01-23 23:06:52 [INFO]   [Linear Warm-up] Solved at V_tip = -1.00 V
+2026-01-23 23:06:52 [INFO] --- Starting stabilized Newton iteration for DOS mode ---
+2026-01-23 23:06:52 [INFO]   [Newton iter 1] Error = 4.001174e+03, phi_SiC = [0.000, 1.728] V, α_max = 6.92e-03
+2026-01-23 23:06:52 [INFO]   [Newton iter 11] Error = 7.751651e+01, phi_SiC = [0.000, 0.760] V, α_max = 3.54e+03
+2026-01-23 23:06:52 [INFO]   [Newton iter 21] Error = 7.924746e+01, phi_SiC = [0.000, 1.313] V, α_max = 3.82e+03
+2026-01-23 23:06:53 [INFO]   [Newton iter 31] Error = 8.110901e+01, phi_SiC = [0.000, 1.725] V, α_max = 5.60e+03
+2026-01-23 23:06:53 [INFO]   [Newton iter 41] Error = 2.051042e+00, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:53 [INFO]   [Newton iter 51] Error = 1.113069e-01, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:53 [INFO]   [Newton iter 61] Error = 1.659073e-02, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:54 [INFO]   [Newton iter 71] Error = 2.931151e-03, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:54 [INFO]   [Newton iter 81] Error = 5.521272e-04, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:54 [INFO]   [Newton iter 91] Error = 1.063010e-04, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:54 [INFO]   [Newton iter 101] Error = 2.057722e-05, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:54 [INFO]   [Newton iter 111] Error = 3.988478e-06, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:55 [INFO]   [Newton iter 121] Error = 7.733359e-07, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:55 [INFO]   [Newton iter 131] Error = 1.499563e-07, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:55 [INFO]   [Newton iter 141] Error = 2.907839e-08, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:55 [INFO]   [Newton iter 151] Error = 5.638822e-09, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:56 [INFO]   [Newton iter 161] Error = 1.093445e-09, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:56 [INFO]   [Newton iter 171] Error = 2.119854e-10, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:56 [INFO]   [Newton iter 181] Error = 4.144819e-11, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:56 [INFO]   [Newton iter 191] Error = 9.107433e-12, phi_SiC = [0.000, 1.732] V, α_max = 5.60e+03
+2026-01-23 23:06:56 [INFO]   [Newton] Converged in 191 iterations (err = 9.107433e-12)
+2026-01-23 23:06:56 [INFO] Saved results to test_dos_newton/V_tip_-1.00V
+2026-01-23 23:06:56 [INFO] Finished simulation at 2026-01-23 23:06:56.850394, duration: 0:00:05.147959
