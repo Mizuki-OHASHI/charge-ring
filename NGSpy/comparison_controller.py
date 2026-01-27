@@ -275,8 +275,9 @@ def run_plot(vtip_str: str):
     if n_plots == 1:
         axes = [axes]
 
-    colors = {"Feenstra": "C0", "DOS_MP": "C1", "DOS_QE": "C2", "DOS_AFLOW": "C3"}
+    colors = {"Feenstra": "k", "DOS_MP": "b", "DOS_QE": "g", "DOS_AFLOW": "r"}
     linestyles = {"Feenstra": "-", "DOS_MP": "--", "DOS_QE": "-.", "DOS_AFLOW": ":"}
+    labels = {"Feenstra": "Feenstra", "DOS_MP": "Material Proj.", "DOS_QE": "Quantum Espresso", "DOS_AFLOW": "AFLOW"}
 
     for i, vtip in enumerate(vtip_plot):
         ax = axes[i]
@@ -284,6 +285,7 @@ def run_plot(vtip_str: str):
         # 仕事関数補正: FEM結果は vtip - offset を使用
         vtip_fem = vtip - WORK_FUNCTION_OFFSET
 
+        all_potentials = []
         for model_name in MODELS.keys():
             out_dir = get_output_dir(model_name)
             result = load_line_profile(out_dir, vtip_fem)
@@ -293,23 +295,43 @@ def run_plot(vtip_str: str):
                 continue
 
             r_nm, potential_V = result
+            potential_mV = potential_V * 1000  # V -> mV
+            all_potentials.append(potential_mV)
             ax.plot(
                 r_nm,
-                potential_V,
-                label=model_name,
+                potential_mV,
+                label=labels[model_name],
                 color=colors[model_name],
                 linestyle=linestyles[model_name],
                 linewidth=1.5,
             )
 
-        ax.set_ylabel(f"Potential [V]\n(V_tip={vtip:+.1f}V)")
-        ax.legend(loc="upper right", fontsize=9)
+        # 右側で最適な位置を自動選択
+        if all_potentials:
+            # 右端 (r > 300nm) での平均ポテンシャルを取得
+            right_vals = [p[r_nm > 300].mean() for p in all_potentials]
+            avg_right = np.mean(right_vals)
+            y_min, y_max = ax.get_ylim()
+            y_range = y_max - y_min
+            relative_pos = (avg_right - y_min) / y_range if y_range > 0 else 0.5
+            # 上1/3にあれば lower right, 下1/3にあれば upper right, 中央なら center right
+            if relative_pos > 0.67:
+                legend_loc = "lower right"
+            elif relative_pos < 0.33:
+                legend_loc = "upper right"
+            else:
+                legend_loc = "center right"
+        else:
+            legend_loc = "upper right"
+
+        ax.set_ylabel(f"Potential / mV\n" + r"($V_\mathrm{tip}$" + f" = ${vtip:+.1f}$ V)")
+        ax.legend(loc=legend_loc, fontsize=9, ncol=2, frameon=False)
         ax.grid(True, alpha=0.3)
         ax.axhline(0, color="gray", linestyle=":", linewidth=0.5)
 
-    axes[-1].set_xlabel("r [nm]")
+    axes[-1].set_xlabel(r"lateral position / nm")
     axes[0].set_title(
-        f"Line Profile Comparison at z = -l_SiO2 (Work function offset: {WORK_FUNCTION_OFFSET} V)"
+        r"Line Profile Comparison at SiO$_2$/SiC interface"
     )
 
     plt.tight_layout()

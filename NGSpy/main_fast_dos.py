@@ -478,7 +478,7 @@ def update_newton_coefficients(
 def solve_with_stabilized_newton_dos(
     fes, u, msh, epsilon_r, phys, V_c, L_c, geom,
     dos_interpolators, assume_full_ionization,
-    V_tip, maxerr=1e-10, maxit=100, omega=1.0
+    V_tip, maxerr=1e-10, maxit=200, omega=1.0
 ):
     """Solve Poisson equation with DOS charge density using stabilized Newton iteration
 
@@ -566,8 +566,19 @@ def solve_with_stabilized_newton_dos(
         u_new.vec.data = u_bc.vec
         u_new.vec.data += a_stab.mat.Inverse(freedofs, inverse="sparsecholesky") * res
 
-        # Apply relaxation
-        u.vec.data = omega * u_new.vec + (1 - omega) * u_old.vec
+        # Adaptive relaxation: reduce omega when phi changes too much
+        sic_dofs = fes.GetDofs(msh.Materials("sic"))
+        sic_indices = np.where(sic_dofs)[0]
+        phi_new_max = u_new.vec.FV().NumPy()[sic_indices].max() * V_c
+        phi_old_max = u_old.vec.FV().NumPy()[sic_indices].max() * V_c
+        delta_phi = abs(phi_new_max - phi_old_max)
+
+        if delta_phi > 1.0:
+            omega_adaptive = min(omega, 0.3 / delta_phi)
+        else:
+            omega_adaptive = omega
+
+        u.vec.data = omega_adaptive * u_new.vec + (1 - omega_adaptive) * u_old.vec
 
         # Check convergence
         diff = u.vec.CreateVector()
@@ -575,8 +586,6 @@ def solve_with_stabilized_newton_dos(
         err = ng.sqrt(ng.InnerProduct(diff, diff))
 
         if iteration % 10 == 0 or err < maxerr:
-            sic_dofs = fes.GetDofs(msh.Materials("sic"))
-            sic_indices = np.where(sic_dofs)[0]
             phi_sic = u.vec.FV().NumPy()[sic_indices] * V_c
             alpha_sic = alpha_gf.vec.FV().NumPy()[sic_indices]
             logger.info(
