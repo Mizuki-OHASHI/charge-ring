@@ -1,0 +1,9 @@
+/* @theme theme-3x4 */
+@import 'default';
+
+/* @size 3:4 900px 1200px */
+
+section {
+  width: 1200px;
+  height: 900px;
+}

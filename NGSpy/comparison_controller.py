@@ -53,13 +53,20 @@ BASE_PARAMS = {
 # V_tip 範囲 (負と正を分けて実行)
 V_TIP_RANGES = ["-8:0:0.2", "0:8:0.2"]
 
-# モデル定義 (4モデル × 2範囲 = 8ジョブ)
-# Feenstra (放物線近似) + 3種類のDOS
+# モデル定義 (5モデル × 2範囲 = 10ジョブ)
+# Feenstra (放物線近似) + Feenstra (計算値Nc/Nv) + 3種類のDOS
 MODELS = {
     "Feenstra": {
         "model": "Feenstra",
         "assume_full_ionization": False,
         "dos_csv": None,
+    },
+    "Feenstra_calc": {
+        "model": "Feenstra",
+        "assume_full_ionization": False,
+        "dos_csv": None,
+        "Nc": 4.898e19,  # cm^-3 (AFLOW DOS から計算)
+        "Nv": 9.306e19,  # cm^-3 (AFLOW DOS から計算)
     },
     "DOS_MP": {
         "model": "DOS",
@@ -140,6 +147,11 @@ def build_args_list() -> list[dict]:
             args["assume_full_ionization"] = model_config["assume_full_ionization"]
             args["dos_csv"] = model_config["dos_csv"]
             args["out_dir"] = out_dir
+            # Nc/Nv オーバーライド (Feenstra_calc 用)
+            if "Nc" in model_config:
+                args["Nc"] = model_config["Nc"]
+            if "Nv" in model_config:
+                args["Nv"] = model_config["Nv"]
             args_list.append(args)
 
     return args_list
@@ -254,11 +266,12 @@ def load_line_profile(out_dir: str, v_tip: float) -> tuple[np.ndarray, np.ndarra
     return r_nm, potential_V
 
 
-def run_plot(vtip_str: str):
+def run_plot(vtip_str: str, ncols: int = 2):
     """指定Vtipでのラインプロファイル比較プロット
 
     Args:
         vtip_str: カンマ区切りのVtip値 (例: "-4,-2,0,2,4")
+        ncols: レジェンドの列数 (デフォルト: 2)
     """
     # Vtip リストをパース
     vtip_plot = [float(v.strip()) for v in vtip_str.split(",")]
@@ -268,16 +281,21 @@ def run_plot(vtip_str: str):
     print("DOS Comparison Controller - Plot")
     print(f"V_tip values: {vtip_plot}")
     print(f"Work function offset: {WORK_FUNCTION_OFFSET} V")
+    print(f"Legend ncols: {ncols}")
     print("=" * 80)
 
-    # プロット作成
-    fig, axes = plt.subplots(nrows=n_plots, ncols=1, figsize=(10, 3 * n_plots), sharex=True)
-    if n_plots == 1:
-        axes = [axes]
+    # プロット作成 (4プロットの場合は2x2)
+    if n_plots == 4:
+        fig, axes = plt.subplots(nrows=2, ncols=2, figsize=(12, 8))
+        axes = axes.flatten()
+    else:
+        fig, axes = plt.subplots(nrows=n_plots, ncols=1, figsize=(10, 3 * n_plots), sharex=True)
+        if n_plots == 1:
+            axes = [axes]
 
-    colors = {"Feenstra": "k", "DOS_MP": "b", "DOS_QE": "g", "DOS_AFLOW": "r"}
-    linestyles = {"Feenstra": "-", "DOS_MP": "--", "DOS_QE": "-.", "DOS_AFLOW": ":"}
-    labels = {"Feenstra": "Feenstra", "DOS_MP": "Material Proj.", "DOS_QE": "Quantum Espresso", "DOS_AFLOW": "AFLOW"}
+    colors = {"Feenstra": "k", "Feenstra_calc": "0.5", "DOS_MP": "b", "DOS_QE": "g", "DOS_AFLOW": "r"}
+    linestyles = {"Feenstra": "-", "Feenstra_calc": "--", "DOS_MP": "--", "DOS_QE": "-.", "DOS_AFLOW": ":"}
+    labels = {"Feenstra": "Feenstra", "Feenstra_calc": "Feenstra (calc)", "DOS_MP": "Material Proj.", "DOS_QE": "Quantum Espresso", "DOS_AFLOW": "AFLOW"}
 
     for i, vtip in enumerate(vtip_plot):
         ax = axes[i]
@@ -325,7 +343,7 @@ def run_plot(vtip_str: str):
             legend_loc = "upper right"
 
         ax.set_ylabel(f"Potential / mV\n" + r"($V_\mathrm{tip}$" + f" = ${vtip:+.1f}$ V)")
-        ax.legend(loc=legend_loc, fontsize=9, ncol=2, frameon=False)
+        ax.legend(loc=legend_loc, fontsize=9, ncol=ncols, frameon=False)
         ax.grid(True, alpha=0.3)
         ax.axhline(0, color="gray", linestyle=":", linewidth=0.5)
 
@@ -351,12 +369,13 @@ def run_plot(vtip_str: str):
 def print_usage():
     print(__doc__)
     print("Commands:")
-    print("  fem              Run FEM simulations for all models")
-    print("  plot V1,V2,...   Plot line profile comparison for specified V_tip values")
+    print("  fem                    Run FEM simulations for all models")
+    print("  plot V1,V2,... [ncols] Plot line profile comparison for specified V_tip values")
     print("")
     print("Examples:")
     print("  python comparison_controller.py fem")
     print("  python comparison_controller.py plot -4,-2,0,2,4")
+    print("  python comparison_controller.py plot -4,-2,2,4 3  # legend ncols=3")
 
 
 if __name__ == "__main__":
@@ -371,9 +390,10 @@ if __name__ == "__main__":
     elif command == "plot":
         if len(sys.argv) < 3:
             print("Error: plot command requires V_tip values")
-            print("Usage: python comparison_controller.py plot -4,-2,0,2,4")
+            print("Usage: python comparison_controller.py plot -4,-2,0,2,4 [ncols]")
             sys.exit(1)
-        run_plot(sys.argv[2])
+        ncols = int(sys.argv[3]) if len(sys.argv) > 3 else 2
+        run_plot(sys.argv[2], ncols=ncols)
     else:
         print(f"Unknown command: {command}")
         print_usage()
