@@ -74,12 +74,10 @@ def load_data():
 
 
 def build_face(pts, tris, mids, mnames, u_V, theta_deg, vis_r, z_bot):
-    """PolyData for a cross-section at angle *theta_deg* (SiC+SiO2, clipped)."""
+    """PolyData for a cross-section at angle *theta_deg* (SiC+SiO2, smooth clip)."""
+    # Select only SiC + SiO2 elements (no radius/z pre-filter)
     solid = np.array([mnames[m - 1] in ("sic", "sio2") for m in mids])
-    cent_r = pts[tris, 0].mean(axis=1)
-    cent_z = pts[tris, 1].mean(axis=1)
-    mask = solid & (cent_r <= vis_r) & (cent_z >= z_bot)
-    sel = tris[mask]
+    sel = tris[solid]
     if len(sel) == 0:
         return None
 
@@ -90,6 +88,15 @@ def build_face(pts, tris, mids, mnames, u_V, theta_deg, vis_r, z_bot):
     faces = np.column_stack([np.full(len(sel), 3), sel]).ravel()
     pd = pv.PolyData(pts3, faces=faces)
     pd.point_data["potential"] = u_V
+
+    # Smooth cylindrical clip at r = vis_r
+    pd.point_data["_r"] = np.sqrt(pd.points[:, 0] ** 2 + pd.points[:, 1] ** 2)
+    pd = pd.clip_scalar(scalars="_r", value=vis_r)
+
+    # Smooth z-plane clip at z = z_bot
+    pd.point_data["_z"] = pd.points[:, 2].copy()
+    pd = pd.clip_scalar(scalars="_z", value=z_bot, invert=False)
+
     return pd
 
 
@@ -223,14 +230,10 @@ def main():
     face1 = build_face(pts, tris, mids, mnames, u_V, THETA0, VIS_R, VIS_Z_BOT)
     face2 = build_face(pts, tris, mids, mnames, u_V, THETA1, VIS_R, VIS_Z_BOT)
 
-    # Colour range from displayed SiC+SiO2 vertices
-    solid = np.array([mnames[m - 1] in ("sic", "sio2") for m in mids])
-    cent_r = pts[tris, 0].mean(axis=1)
-    cent_z = pts[tris, 1].mean(axis=1)
-    vis_verts = np.unique(
-        tris[solid & (cent_r <= VIS_R) & (cent_z >= VIS_Z_BOT)].ravel()
-    )
-    clim = [float(u_V[vis_verts].min()), float(u_V[vis_verts].max())]
+    # Colour range from clipped face data
+    pot1 = face1.point_data["potential"]
+    pot2 = face2.point_data["potential"]
+    clim = [float(min(pot1.min(), pot2.min())), float(max(pot1.max(), pot2.max()))]
 
     # ── z=0 potential disk ──
     print("Building z=0 potential surface …")
@@ -257,7 +260,7 @@ def main():
     # Shared kwargs for FEM faces
     face_kw = dict(
         scalars="potential",
-        cmap="rainbow",
+        cmap="rainbow_r",
         clim=clim,
         show_edges=False,
         ambient=0.3,
@@ -283,7 +286,7 @@ def main():
     pl.add_mesh(
         z0_disk,
         scalars="potential",
-        cmap="rainbow",
+        cmap="rainbow_r",
         clim=clim,
         show_scalar_bar=False,
         ambient=0.3,
